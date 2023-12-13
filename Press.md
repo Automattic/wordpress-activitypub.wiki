@@ -2,7 +2,7 @@
 
 * TechCrunch – [WordPress.com blogs can now be followed on Mastodon and other federated platforms](https://techcrunch.com/2023/10/11/wordpress-com-blogs-can-now-be-followed-on-mastodon-and-other-federated-platforms/)
 * WP Tavern — [Automattic Acquires ActivityPub Plugin for WordPress](https://wptavern.com/automattic-acquires-activitypub-plugin-for-wordpress)
-* HackerNews — WordPress.com Now Supports ActivityPub](https://news.ycombinator.com/item?id=37847782)
+* HackerNews — [WordPress.com Now Supports ActivityPub](https://news.ycombinator.com/item?id=37847782)
 * WP Tavern — [WordPress.com Enters the Fediverse with ActivityPub Support](https://wptavern.com/wordpress-com-enters-the-fediverse-with-activitypub-support)
 * TechCrunch — [WordPress.com owner Automattic acquires an ActivityPub plugin so blogs can join the Fediverse](https://techcrunch.com/2023/03/13/wordpress-com-owner-automattic-acquires-an-activitypub-plugin-so-blogs-can-join-the-fediverse)
 
