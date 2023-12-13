@@ -11,3 +11,7 @@
 * sylkeweb.com — [WordPress and the Fediverse](https://sylkeweb.com/2023/10/15/wordpress-and-the-fediverse/)
 * wedistribute.org — [How to Connect Your WordPress Blog to the Fediverse](https://wedistribute.org/2023/09/connect-wordpress-to-the-fediverse/)
 * wedistribute.org — [How to Follow WordPress Blogs From Anywhere on the Fediverse](https://wedistribute.org/2023/09/follow-wordpress-on-fedi/)
+
+### FR
+
+* didiermary.fr — [WordPress dans le Fediverse via ActivityPub](https://www.didiermary.fr/wordpress-fediverse-activitypub-mastodon/)
