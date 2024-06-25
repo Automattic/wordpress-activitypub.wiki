@@ -1,1 +1,3 @@
-Welcome to the wordpress-activitypub wiki!
+Welcome to the WordPress ActivityPub wiki!
+
+
