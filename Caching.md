@@ -1,0 +1,6 @@
+✅ Caching that works nicely with ActivityPub:
+
+* [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/) and [Jetpack](https://jetpack.com/support/wp-super-cache/): See https://github.com/Automattic/jetpack/pull/29456
+* [Cachify](https://wordpress.org/plugins/cachify/): See https://github.com/pluginkollektiv/cachify/issues/265
+* [Cache Enabler](https://wordpress.org/plugins/cache-enabler/): See https://github.com/keycdn/cache-enabler/pull/326
+* [Surge](https://wordpress.org/plugins/surge/): See https://dominikschilling.de/notes/http-accept-header-wordpress-cache-activitypub/
