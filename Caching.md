@@ -1,4 +1,4 @@
-✅ Caching that works nicely with ActivityPub:
+✅ Caching that plays nicely with ActivityPub:
 
 * [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/) and [Jetpack](https://jetpack.com/support/wp-super-cache/): See https://github.com/Automattic/jetpack/pull/29456
 * [Cachify](https://wordpress.org/plugins/cachify/): See https://github.com/pluginkollektiv/cachify/issues/265
