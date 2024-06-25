@@ -7,4 +7,4 @@
 
 ❌ Hosters with problems:
 
-* Sitground does not allow to add custom `.well-known` routes and that is required by most Fediverse platforms like for example Mastodon.
+* Sitground does not allow to add custom `.well-known` routes and that is required by most Fediverse platforms like for example Mastodon. See the support discussion: https://wordpress.org/support/topic/not-working-on-siteground-servers/
