@@ -1,8 +1,8 @@
 ✅ ActivityPub works on these (Shared-)Hosting environments:
 
 * WordPress.com: https://wordpress.com/support/enter-the-fediverse/
-* IONOS (Shared & WordPress) Hosting: https://www.ionos.com/hosting/web-hosting
 * Uberspace: https://uberspace.de/en/
+* IONOS (Shared & WordPress) Hosting: https://www.ionos.com/hosting/web-hosting
 
 ❌ Hosters with problems:
 
