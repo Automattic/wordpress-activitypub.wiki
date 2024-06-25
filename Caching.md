@@ -4,3 +4,11 @@
 * [Cachify](https://wordpress.org/plugins/cachify/): See https://github.com/pluginkollektiv/cachify/issues/265
 * [Cache Enabler](https://wordpress.org/plugins/cache-enabler/): See https://github.com/keycdn/cache-enabler/pull/326
 * [Surge](https://wordpress.org/plugins/surge/): See https://dominikschilling.de/notes/http-accept-header-wordpress-cache-activitypub/
+
+❌ Plugins that do not support Content-Negotiation
+
+* 
+
+ℹ️ Some further links
+
+* [I Stopped Mastodon DDoSing Me (I Think)](https://kevquirk.com/i-stopped-mastodon-ddosing-me-i-think)
