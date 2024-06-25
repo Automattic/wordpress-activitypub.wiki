@@ -5,7 +5,7 @@
 * [Cache Enabler](https://wordpress.org/plugins/cache-enabler/): See https://github.com/keycdn/cache-enabler/pull/326
 * [Surge](https://wordpress.org/plugins/surge/): See https://dominikschilling.de/notes/http-accept-header-wordpress-cache-activitypub/
 
-❌ Plugins that do not support Content-Negotiation
+❌ Plugins that do not support ActivityPub/Content-Negotiation
 
 * 
 
