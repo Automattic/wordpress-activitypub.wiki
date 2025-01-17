@@ -2,7 +2,7 @@
 
 * WordPress.com: https://wordpress.com/support/enter-the-fediverse/
 * Uberspace: https://uberspace.de/en/
-* IONOS (Shared & WordPress) Hosting: https://www.ionos.com/hosting/web-hosting
+* IONOS WordPress Hosting: https://www.ionos.com/hosting/web-hosting
 
 ❌ Hosters with problems:
 
