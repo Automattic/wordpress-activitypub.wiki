@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [includes/collection/class-outbox.php:275](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L275)
+- [includes/collection/class-outbox.php:277](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L277)
 ```php
 apply_filters( 'activitypub_get_outbox_activity', $activity, $outbox_item )
 ```
