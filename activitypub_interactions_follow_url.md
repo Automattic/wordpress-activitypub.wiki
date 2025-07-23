@@ -1,0 +1,37 @@
+
+Filters the URL used for following an ActivityPub actor.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_interactions_follow_url',
+    function (
+        string $redirect_url,
+        string $uri,
+        array $object
+    ) {
+        // Your code here
+        return $redirect_url;
+    },
+    10,
+    3
+);
+```
+
+## Parameters
+
+- *`string`* `$redirect_url` The URL to redirect to.
+- *`string`* `$uri` The URI of the actor to follow.
+- *`array`* `$object` The full actor object data.
+
+## Files
+
+- [includes/rest/class-interaction-controller.php:119](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L119)
+```php
+\apply_filters( 'activitypub_interactions_follow_url', $redirect_url, $uri, $object )
+```
+
+
+
+[Hooks](Hooks)

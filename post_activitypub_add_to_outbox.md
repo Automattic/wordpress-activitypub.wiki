@@ -1,0 +1,39 @@
+
+Action triggered after an object has been added to the outbox.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'post_activitypub_add_to_outbox',
+    function (
+        int $outbox_activity_id,
+        Activitypub\Activity $activity,
+        int $user_id,
+        string $content_visibility
+    ) {
+        // Your code here
+        return $outbox_activity_id;
+    },
+    10,
+    4
+);
+```
+
+## Parameters
+
+- *`int`* `$outbox_activity_id` The ID of the outbox item.
+- *`Activitypub\Activity`* `$activity` The activity object.
+- *`int`* `$user_id` The User-ID.
+- *`string`* `$content_visibility` The visibility of the content. See `constants.php` for possible values: `ACTIVITYPUB_CONTENT_VISIBILITY_*`.
+
+## Files
+
+- [includes/functions.php:1534](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1534)
+```php
+\do_action( 'post_activitypub_add_to_outbox', $outbox_activity_id, $activity, $user_id, $content_visibility )
+```
+
+
+
+[Hooks](Hooks)

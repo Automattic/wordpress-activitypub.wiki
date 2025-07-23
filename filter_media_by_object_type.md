@@ -1,0 +1,39 @@
+
+Filter the object type for media attachments.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'filter_media_by_object_type',
+    function (
+        string $type,
+        WP_Post $item
+    ) {
+        // Your code here
+        return $type;
+    },
+    10,
+    2
+);
+```
+
+## Parameters
+
+- *`string`* `$type` The object type.
+- *`WP_Post`* `$item` The post object.
+
+## Returns
+
+`string` The filtered object type.
+
+## Files
+
+- [includes/transformer/class-post.php:963](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L963)
+```php
+\apply_filters( 'filter_media_by_object_type', \strtolower( $type ), $item )
+```
+
+
+
+[Hooks](Hooks)

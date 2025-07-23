@@ -1,0 +1,32 @@
+
+Filter the image source URL.
+
+This can be used to modify the image source URL before it is used to
+determine the attachment ID.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_image_src',
+    function ( string $src ) {
+        // Your code here
+        return $src;
+    }
+);
+```
+
+## Parameters
+
+- *`string`* `$src` The image source URL.
+
+## Files
+
+- [includes/transformer/class-post.php:895](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L895)
+```php
+\apply_filters( 'activitypub_image_src', $tags->get_attribute( 'src' ) )
+```
+
+
+
+[Hooks](Hooks)

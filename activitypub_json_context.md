@@ -1,0 +1,33 @@
+
+Filters the ActivityPub JSON-LD context.
+
+This filter allows developers to modify or extend the JSON-LD context used
+in ActivityPub responses. The context defines the vocabulary and terms used
+in the ActivityPub JSON objects.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_json_context',
+    function ( array $context ) {
+        // Your code here
+        return $context;
+    }
+);
+```
+
+## Parameters
+
+- *`array`* `$context` The default ActivityPub JSON-LD context array.
+
+## Files
+
+- [includes/functions.php:37](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L37)
+```php
+\apply_filters( 'activitypub_json_context', $context )
+```
+
+
+
+[Hooks](Hooks)

@@ -1,0 +1,38 @@
+
+Fires after an Announce has been saved.
+
+## Auto-generated Example
+
+```php
+add_action(
+    'activitypub_handled_announce',
+    function (
+        array $activity,
+        int $user_id,
+        Activitypub\mixed $state,
+        Activitypub\mixed $reaction
+    ) {
+        // Your code here
+    },
+    10,
+    4
+);
+```
+
+## Parameters
+
+- *`array`* `$activity` The activity-object.
+- *`int`* `$user_id` The id of the local blog-user.
+- *`Activitypub\mixed`* `$state` The state of the reaction.
+- *`Activitypub\mixed`* `$reaction` The reaction.
+
+## Files
+
+- [includes/handler/class-announce.php:124](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L124)
+```php
+do_action( 'activitypub_handled_announce', $activity, $user_id, $state, $reaction )
+```
+
+
+
+[Hooks](Hooks)

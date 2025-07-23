@@ -1,0 +1,39 @@
+
+Fires after an Update activity has been handled.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_handled_update',
+    function (
+        array $activity,
+        Activitypub\null $user,
+        int|array $state,
+        WP_Comment $reaction = null
+    ) {
+        // Your code here
+        return $activity;
+    },
+    10,
+    4
+);
+```
+
+## Parameters
+
+- *`array`* `$activity` The complete Update activity data.
+- *`Activitypub\null`* `$user` Always null for Update activities.
+- *`int|array`* `$state` 1 if comment was updated successfully, error data otherwise.
+- *`WP_Comment|null`* `$reaction` The updated comment object if successful, null otherwise.
+
+## Files
+
+- [includes/handler/class-update.php:100](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L100)
+```php
+\do_action( 'activitypub_handled_update', $activity, null, $state, $reaction )
+```
+
+
+
+[Hooks](Hooks)

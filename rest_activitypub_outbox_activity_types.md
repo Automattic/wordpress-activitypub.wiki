@@ -1,0 +1,34 @@
+
+Filters the list of activity types to include in the outbox.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'rest_activitypub_outbox_activity_types',
+    function ( Activitypub\string[] $activity_types ) {
+        // Your code here
+        return $activity_types;
+    }
+);
+```
+
+## Parameters
+
+- *`Activitypub\string[]`* `$activity_types` The list of activity types.
+
+## Files
+
+- [includes/rest/class-outbox-controller.php:118](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L118)
+```php
+apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
+```
+
+- [includes/collection/class-outbox.php:327](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L327)
+```php
+\apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
+```
+
+
+
+[Hooks](Hooks)

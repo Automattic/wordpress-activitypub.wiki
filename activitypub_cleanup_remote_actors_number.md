@@ -1,0 +1,29 @@
+
+Filter the number of remote Actors to clean up.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_cleanup_remote_actors_number',
+    function ( int $number ) {
+        // Your code here
+        return $number;
+    }
+);
+```
+
+## Parameters
+
+- *`int`* `$number` The number of remote Actors to clean up.
+
+## Files
+
+- [includes/class-scheduler.php:191](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L191)
+```php
+apply_filters( 'activitypub_cleanup_remote_actors_number', $number )
+```
+
+
+
+[Hooks](Hooks)

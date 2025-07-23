@@ -1,0 +1,42 @@
+
+ActivityPub inbox action for specific activity types.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_inbox_',
+    function (
+        array $data,
+        int $user_id,
+        Activitypub\Activity|\WP_Error $activity
+    ) {
+        // Your code here
+        return $data;
+    },
+    10,
+    3
+);
+```
+
+## Parameters
+
+- *`array`* `$data` The data array.
+- *`int`* `$user_id` The user ID.
+- *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
+
+## Files
+
+- [includes/rest/class-inbox-controller.php:179](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L179)
+```php
+\do_action( 'activitypub_inbox_' . $type, $data, $actor->get__id(), $activity )
+```
+
+- [includes/rest/class-actors-inbox-controller.php:208](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L208)
+```php
+\do_action( 'activitypub_inbox_' . $type, $data, $user->get__id(), $activity )
+```
+
+
+
+[Hooks](Hooks)

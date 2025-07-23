@@ -1,0 +1,29 @@
+
+Filters the HTML markup for the ActivityPub remote comment reply container.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_comment_reply_link',
+    function ( string $block ) {
+        // Your code here
+        return $block;
+    }
+);
+```
+
+## Parameters
+
+- *`string`* `$block` The HTML markup for the remote reply container.
+
+## Files
+
+- [includes/class-comment.php:96](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L96)
+```php
+\apply_filters( 'activitypub_comment_reply_link', $block )
+```
+
+
+
+[Hooks](Hooks)

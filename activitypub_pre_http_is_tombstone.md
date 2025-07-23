@@ -1,0 +1,29 @@
+
+Fires before checking if the URL is a tombstone.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_pre_http_is_tombstone',
+    function ( string $url ) {
+        // Your code here
+        return $url;
+    }
+);
+```
+
+## Parameters
+
+- *`string`* `$url` The URL to check.
+
+## Files
+
+- [includes/class-http.php:196](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L196)
+```php
+\do_action( 'activitypub_pre_http_is_tombstone', $url )
+```
+
+
+
+[Hooks](Hooks)

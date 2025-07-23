@@ -1,0 +1,29 @@
+
+Fires before an HTTP GET request is made.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_pre_http_get',
+    function ( string $url ) {
+        // Your code here
+        return $url;
+    }
+);
+```
+
+## Parameters
+
+- *`string`* `$url` The URL endpoint.
+
+## Files
+
+- [includes/class-http.php:103](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L103)
+```php
+\do_action( 'activitypub_pre_http_get', $url )
+```
+
+
+
+[Hooks](Hooks)

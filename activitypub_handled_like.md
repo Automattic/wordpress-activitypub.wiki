@@ -1,0 +1,38 @@
+
+Fires after a Like has been handled.
+
+## Auto-generated Example
+
+```php
+add_action(
+    'activitypub_handled_like',
+    function (
+        array $like,
+        int $user_id,
+        Activitypub\mixed $state,
+        Activitypub\mixed $reaction
+    ) {
+        // Your code here
+    },
+    10,
+    4
+);
+```
+
+## Parameters
+
+- *`array`* `$like` The Activity array.
+- *`int`* `$user_id` The ID of the local blog user.
+- *`Activitypub\mixed`* `$state` The state of the reaction.
+- *`Activitypub\mixed`* `$reaction` The reaction object.
+
+## Files
+
+- [includes/handler/class-like.php:64](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-like.php#L64)
+```php
+do_action( 'activitypub_handled_like', $like, $user_id, $state, $reaction )
+```
+
+
+
+[Hooks](Hooks)

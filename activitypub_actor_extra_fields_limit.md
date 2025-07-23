@@ -1,0 +1,29 @@
+
+Filters the number of extra fields to retrieve for an ActivityPub actor.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_actor_extra_fields_limit',
+    function ( int $limit ) {
+        // Your code here
+        return $limit;
+    }
+);
+```
+
+## Parameters
+
+- *`int`* `$limit` The number of extra fields to retrieve. Default 20.
+
+## Files
+
+- [includes/collection/class-extra-fields.php:49](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L49)
+```php
+apply_filters( 'activitypub_actor_extra_fields_limit', 20 )
+```
+
+
+
+[Hooks](Hooks)

@@ -1,0 +1,34 @@
+
+Fires after a ActivityPub comment type is registered.
+
+## Auto-generated Example
+
+```php
+add_action(
+    'activitypub_registered_comment_type',
+    function (
+        string $comment_type,
+        array $args
+    ) {
+        // Your code here
+    },
+    10,
+    2
+);
+```
+
+## Parameters
+
+- *`string`* `$comment_type` Comment type.
+- *`array`* `$args` Arguments used to register the comment type.
+
+## Files
+
+- [includes/functions.php:1037](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1037)
+```php
+do_action( 'activitypub_registered_comment_type', $comment_type, $args )
+```
+
+
+
+[Hooks](Hooks)

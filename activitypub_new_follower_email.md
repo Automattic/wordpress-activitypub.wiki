@@ -1,0 +1,28 @@
+
+Fires at the bottom of the new follower email.
+
+## Auto-generated Example
+
+```php
+add_action(
+    'activitypub_new_follower_email',
+    function ( array $args ) {
+        // Your code here
+    }
+);
+```
+
+## Parameters
+
+- *`array`* `$args` The actor that followed the blog.
+
+## Files
+
+- [templates/emails/new-follower.php:156](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-follower.php#L156)
+```php
+do_action( 'activitypub_new_follower_email', $args )
+```
+
+
+
+[Hooks](Hooks)

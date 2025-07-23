@@ -1,0 +1,38 @@
+
+Fires after a new follower has been added.
+
+## Auto-generated Example
+
+```php
+add_action(
+    'activitypub_followers_post_follow',
+    function (
+        string $actor,
+        array $activity,
+        int $user_id,
+        \WP_Post|\WP_Error
+    ) {
+        // Your code here
+    },
+    10,
+    4
+);
+```
+
+## Parameters
+
+- *`string`* `$actor` The URL of the actor (follower) who initiated the follow.
+- *`array`* `$activity` The complete activity data of the follow request.
+- *`int`* `$user_id` The ID of the WordPress user being followed.
+- `\WP_Post|\WP_Error` $remote_actor The Actor object containing the new follower's data. Other variable names: `$remote_actor`
+
+## Files
+
+- [includes/handler/class-follow.php:73](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L73)
+```php
+do_action( 'activitypub_followers_post_follow', $activity['actor'], $activity, $user_id, $remote_actor )
+```
+
+
+
+[Hooks](Hooks)

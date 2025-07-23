@@ -1,0 +1,37 @@
+
+Filters the list of inboxes to send the Activity to.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'activitypub_additional_inboxes',
+    function (
+        array $inboxes,
+        int $actor_id,
+        Activitypub\Activity $activity
+    ) {
+        // Your code here
+        return $inboxes;
+    },
+    10,
+    3
+);
+```
+
+## Parameters
+
+- *`array`* `$inboxes` The list of inboxes to send to.
+- *`int`* `$actor_id` The actor ID.
+- *`Activitypub\Activity`* `$activity` The ActivityPub Activity.
+
+## Files
+
+- [includes/class-dispatcher.php:248](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L248)
+```php
+apply_filters( 'activitypub_additional_inboxes', array(), $actor_id, $activity )
+```
+
+
+
+[Hooks](Hooks)

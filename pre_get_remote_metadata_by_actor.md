@@ -1,0 +1,40 @@
+
+Filters the metadata before it is retrieved from a remote actor.
+
+Passing a non-false value will effectively short-circuit the remote request,
+returning that value instead.
+
+Default false to continue with the remote request.
+
+## Auto-generated Example
+
+```php
+add_filter(
+    'pre_get_remote_metadata_by_actor',
+    function (
+        Activitypub\mixed $pre,
+        string $actor
+    ) {
+        // Your code here
+        return $pre;
+    },
+    10,
+    2
+);
+```
+
+## Parameters
+
+- *`Activitypub\mixed`* `$pre` The value to return instead of the remote metadata.
+- *`string`* `$actor` The actor URL.
+
+## Files
+
+- [includes/functions.php:98](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L98)
+```php
+apply_filters( 'pre_get_remote_metadata_by_actor', false, $actor )
+```
+
+
+
+[Hooks](Hooks)
