@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/rest/class-interaction-controller.php:119](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L119)
+- [includes/rest/class-interaction-controller.php:133](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L133)
 ```php
 \apply_filters( 'activitypub_interactions_follow_url', $redirect_url, $uri, $object )
 ```
