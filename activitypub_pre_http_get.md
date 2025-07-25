@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-http.php:103](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L103)
+- [includes/class-http.php:100](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L100)
 ```php
 \do_action( 'activitypub_pre_http_get', $url )
 ```

@@ -25,12 +25,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-http.php:117](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L117)
+- [includes/class-http.php:114](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L114)
 ```php
 \do_action( 'activitypub_safe_remote_get_response', $response, $url )
 ```
 
-- [includes/class-http.php:170](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L170)
+- [includes/class-http.php:164](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L164)
 ```php
 \do_action( 'activitypub_safe_remote_get_response', $response, $url )
 ```

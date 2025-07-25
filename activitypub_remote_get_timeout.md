@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-http.php:138](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L138)
+- [includes/class-http.php:135](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L135)
 ```php
 \apply_filters( 'activitypub_remote_get_timeout', 100 )
 ```
