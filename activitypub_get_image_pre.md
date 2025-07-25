@@ -4,13 +4,14 @@ Hook into the image retrieval process. Before image retrieval.
 ## Auto-generated Example
 
 ```php
-add_action(
+add_filter(
     'activitypub_get_image_pre',
     function (
         int $id,
         string
     ) {
         // Your code here
+        return $id;
     },
     10,
     2
@@ -24,9 +25,9 @@ add_action(
 
 ## Files
 
-- [includes/transformer/class-post.php:1076](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1076)
+- [includes/transformer/class-base.php:573](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L573)
 ```php
-do_action( 'activitypub_get_image_pre', $id, $image_size )
+\do_action( 'activitypub_get_image_pre', $id, $image_size )
 ```
 
 

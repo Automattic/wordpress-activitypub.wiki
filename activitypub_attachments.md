@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/transformer/class-post.php:353](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L353)
+- [includes/transformer/class-post.php:352](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L352)
 ```php
 \apply_filters( 'activitypub_attachments', $attachments, $this->item )
 ```

@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/transformer/class-base.php:110](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L110)
+- [includes/transformer/class-base.php:111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L111)
 ```php
 \apply_filters( 'activitypub_transform_set', $value, $var, $this->item )
 ```

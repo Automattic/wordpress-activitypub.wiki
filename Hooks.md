@@ -30,7 +30,12 @@
 
 ## class-base.php
 
+- [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
 - [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
+- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
+- [`activitypub_get_image_post`](activitypub_get_image_post) Hook into the image retrieval process. After image retrieval.
+- [`activitypub_get_image_pre`](activitypub_get_image_pre) Hook into the image retrieval process. Before image retrieval.
+- [`activitypub_image_src`](activitypub_image_src) Filter the image source URL.
 - [`activitypub_locale`](activitypub_locale) Filter the locale of the post.
 - [`activitypub_transform_set`](activitypub_transform_set) Filter the value before it is set to the Activity-Object `$activity_object`.
 
@@ -41,7 +46,10 @@
 
 ## class-comment.php
 
+- [`activitypub_comment_attachment_ids`](activitypub_comment_attachment_ids) Filter the attachment IDs for a comment.
+- [`activitypub_comment_attachments`](activitypub_comment_attachments) Filter the attachments for a comment.
 - [`activitypub_comment_reply_link`](activitypub_comment_reply_link) Filters the HTML markup for the ActivityPub remote comment reply container.
+- [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
 - [`activitypub_the_content`](activitypub_the_content) Filters the post content before it is transformed for ActivityPub.
 
 ## class-create.php
@@ -163,15 +171,9 @@
 
 ## class-post.php
 
-- [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
 - [`activitypub_attachment_ids`](activitypub_attachment_ids) Filter the attachment IDs for a post.
 - [`activitypub_attachments`](activitypub_attachments) Filter the attachments for a post.
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
-- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
-- [`activitypub_get_image_post`](activitypub_get_image_post) Hook into the image retrieval process. After image retrieval.
-- [`activitypub_get_image_pre`](activitypub_get_image_pre) Hook into the image retrieval process. Before image retrieval.
-- [`activitypub_image_src`](activitypub_image_src) Filter the image source URL.
-- [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 

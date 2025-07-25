@@ -34,7 +34,7 @@ add_filter(
 \apply_filters( 'activitypub_the_content', $content, $comment )
 ```
 
-- [includes/transformer/class-post.php:543](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L543)
+- [includes/transformer/class-post.php:542](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L542)
 ```php
 \apply_filters( 'activitypub_the_content', $content, $post )
 ```
