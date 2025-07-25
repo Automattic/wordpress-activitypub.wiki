@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [includes/functions.php:1656](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1656)
+- [includes/functions.php:1654](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1654)
 ```php
 apply_filters( 'activitypub_actor_types', Actor::TYPES )
 ```

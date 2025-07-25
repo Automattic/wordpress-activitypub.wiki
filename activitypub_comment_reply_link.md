@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-comment.php:96](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L96)
+- [includes/class-comment.php:95](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L95)
 ```php
 \apply_filters( 'activitypub_comment_reply_link', $block )
 ```
