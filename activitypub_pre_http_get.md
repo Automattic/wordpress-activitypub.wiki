@@ -5,12 +5,14 @@ Fires before an HTTP GET request is made.
 
 ```php
 add_filter(
-    'activitypub_pre_http_get',
-    function ( string $url ) {
-        // Your code here
-        return $url;
-    }
+   'activitypub_pre_http_get',
+    'my_activitypub_pre_http_get_callback'
 );
+
+function my_activitypub_pre_http_get_callback( string $url ) {
+    // Your code here.
+    return $url;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,17 +5,19 @@ Hook into the image retrieval process. After image retrieval.
 
 ```php
 add_filter(
-    'activitypub_get_image_post',
-    function (
-        int $id,
-        string
-    ) {
-        // Your code here
-        return $id;
-    },
+   'activitypub_get_image_post',
+    'my_activitypub_get_image_post_callback',
     10,
     2
 );
+
+function my_activitypub_get_image_post_callback(
+    int $id,
+    string
+) {
+    // Your code here.
+    return $id;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

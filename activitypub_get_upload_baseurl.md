@@ -5,12 +5,14 @@ Filters the upload base URL.
 
 ```php
 add_filter(
-    'activitypub_get_upload_baseurl',
-    function ( $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl ) {
-        // Your code here
-        return $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl;
-    }
+   'activitypub_get_upload_baseurl',
+    'my_activitypub_get_upload_baseurl_callback'
 );
+
+function my_activitypub_get_upload_baseurl_callback( $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl ) {
+    // Your code here.
+    return $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_get_upload_baseurl', $upload_dir['baseurl'] )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

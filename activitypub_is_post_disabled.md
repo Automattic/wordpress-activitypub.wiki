@@ -5,17 +5,19 @@ Allow plugins to disable posts for ActivityPub.
 
 ```php
 add_filter(
-    'activitypub_is_post_disabled',
-    function (
-        Activitypub\boolean $disabled,
-        WP_Post $post
-    ) {
-        // Your code here
-        return $disabled;
-    },
+   'activitypub_is_post_disabled',
+    'my_activitypub_is_post_disabled_callback',
     10,
     2
 );
+
+function my_activitypub_is_post_disabled_callback(
+    Activitypub\boolean $disabled,
+    WP_Post $post
+) {
+    // Your code here.
+    return $disabled;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

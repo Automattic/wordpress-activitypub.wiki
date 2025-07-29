@@ -5,17 +5,19 @@ Filters the content of an extra field.
 
 ```php
 add_filter(
-    'activitypub_extra_field_content',
-    function (
-        string $content,
-        WP_Post $post
-    ) {
-        // Your code here
-        return $content;
-    },
+   'activitypub_extra_field_content',
+    'my_activitypub_extra_field_content_callback',
     10,
     2
 );
+
+function my_activitypub_extra_field_content_callback(
+    string $content,
+    WP_Post $post
+) {
+    // Your code here.
+    return $content;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

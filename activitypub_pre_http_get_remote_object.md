@@ -5,17 +5,19 @@ Filters the preemptive return value of a remote object request.
 
 ```php
 add_filter(
-    'activitypub_pre_http_get_remote_object',
-    function (
-        array|string $response = null,
-        array|string $url_or_object = null
-    ) {
-        // Your code here
-        return $response;
-    },
+   'activitypub_pre_http_get_remote_object',
+    'my_activitypub_pre_http_get_remote_object_callback',
     10,
     2
 );
+
+function my_activitypub_pre_http_get_remote_object_callback(
+    array|string $response = null,
+    array|string $url_or_object = null
+) {
+    // Your code here.
+    return null;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ apply_filters( 'activitypub_pre_http_get_remote_object', null, $url_or_object )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,12 +5,14 @@ Action triggered after the ActivityPub profile has been created and sent to the 
 
 ```php
 add_filter(
-    'activitypub_rest_outbox_post',
-    function ( WP_REST_Request $request ) {
-        // Your code here
-        return $request;
-    }
+   'activitypub_rest_outbox_post',
+    'my_activitypub_rest_outbox_post_callback'
 );
+
+function my_activitypub_rest_outbox_post_callback( WP_REST_Request $request ) {
+    // Your code here.
+    return $request;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

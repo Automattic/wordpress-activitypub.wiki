@@ -5,21 +5,23 @@ Fires when the batch of followers is complete.
 
 ```php
 add_filter(
-    'activitypub_outbox_processing_batch_complete',
-    function (
-        array $inboxes,
-        string $json,
-        int $actor_id,
-        int $outbox_item_id,
-        int $batch_size,
-        int $offset
-    ) {
-        // Your code here
-        return $inboxes;
-    },
+   'activitypub_outbox_processing_batch_complete',
+    'my_activitypub_outbox_processing_batch_complete_callback',
     10,
     6
 );
+
+function my_activitypub_outbox_processing_batch_complete_callback(
+    array $inboxes,
+    string $json,
+    int $actor_id,
+    int $outbox_item_id,
+    int $batch_size,
+    int $offset
+) {
+    // Your code here.
+    return $inboxes;
+}
 ```
 
 ## Parameters
@@ -40,4 +42,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

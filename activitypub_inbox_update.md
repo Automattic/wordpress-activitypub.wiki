@@ -5,18 +5,20 @@ Fires when a Create activity is received for an existing comment.
 
 ```php
 add_filter(
-    'activitypub_inbox_update',
-    function (
-        array $activity,
-        int $user_id,
-        Activitypub\Activity\Activity $activity_object
-    ) {
-        // Your code here
-        return $activity;
-    },
+   'activitypub_inbox_update',
+    'my_activitypub_inbox_update_callback',
     10,
     3
 );
+
+function my_activitypub_inbox_update_callback(
+    array $activity,
+    int $user_id,
+    Activitypub\Activity\Activity $activity_object
+) {
+    // Your code here.
+    return $activity;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -1,6 +1,19 @@
 
 Fires before the ActivityPub inbox is created and sent to the client.
 
+## Auto-generated Example
+
+```php
+add_filter(
+   'activitypub_rest_inbox_pre',
+    'my_activitypub_rest_inbox_pre_callback'
+);
+
+function my_activitypub_rest_inbox_pre_callback() {
+    // Your code here.
+}
+```
+
 ## Files
 
 - [includes/rest/class-actors-inbox-controller.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L125)
@@ -10,4 +23,4 @@ Fires before the ActivityPub inbox is created and sent to the client.
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

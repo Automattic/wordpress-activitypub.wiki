@@ -5,18 +5,20 @@ Fires before sending an Activity to inboxes.
 
 ```php
 add_filter(
-    'activitypub_pre_send_to_inboxes',
-    function (
-        string $json,
-        array $inboxes,
-        int $outbox_item_id
-    ) {
-        // Your code here
-        return $json;
-    },
+   'activitypub_pre_send_to_inboxes',
+    'my_activitypub_pre_send_to_inboxes_callback',
     10,
     3
 );
+
+function my_activitypub_pre_send_to_inboxes_callback(
+    string $json,
+    array $inboxes,
+    int $outbox_item_id
+) {
+    // Your code here.
+    return $json;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

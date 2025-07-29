@@ -5,18 +5,20 @@ Filters the list of inboxes to send the Activity to.
 
 ```php
 add_filter(
-    'activitypub_additional_inboxes',
-    function (
-        array $inboxes,
-        int $actor_id,
-        Activitypub\Activity $activity
-    ) {
-        // Your code here
-        return $inboxes;
-    },
+   'activitypub_additional_inboxes',
+    'my_activitypub_additional_inboxes_callback',
     10,
     3
 );
+
+function my_activitypub_additional_inboxes_callback(
+    array $inboxes,
+    int $actor_id,
+    Activitypub\Activity $activity
+) {
+    // Your code here.
+    return $inboxes;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ apply_filters( 'activitypub_additional_inboxes', array(), $actor_id, $activity )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

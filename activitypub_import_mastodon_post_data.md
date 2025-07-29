@@ -5,23 +5,25 @@ Filter the post data before inserting it into the database.
 
 ```php
 add_filter(
-    'activitypub_import_mastodon_post_data',
-    function (
-        array $post_data,
-        Activitypub\object $post
-    ) {
-        // Your code here
-        return $post_data;
-    },
+   'activitypub_import_mastodon_post_data',
+    'my_activitypub_import_mastodon_post_data_callback',
     10,
     2
 );
+
+function my_activitypub_import_mastodon_post_data_callback(
+    array $post_data,
+    object $post
+) {
+    // Your code here.
+    return $post_data;
+}
 ```
 
 ## Parameters
 
 - *`array`* `$post_data` The post data to be inserted.
-- *`Activitypub\object`* `$post` The Mastodon Create activity.
+- *`object`* `$post` The Mastodon Create activity.
 
 ## Files
 
@@ -32,4 +34,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

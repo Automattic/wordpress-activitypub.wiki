@@ -5,18 +5,20 @@ Filters the URL used for following an ActivityPub actor.
 
 ```php
 add_filter(
-    'activitypub_interactions_follow_url',
-    function (
-        string $redirect_url,
-        string $uri,
-        array $object
-    ) {
-        // Your code here
-        return $redirect_url;
-    },
+   'activitypub_interactions_follow_url',
+    'my_activitypub_interactions_follow_url_callback',
     10,
     3
 );
+
+function my_activitypub_interactions_follow_url_callback(
+    string $redirect_url,
+    string $uri,
+    array $object
+) {
+    // Your code here.
+    return $redirect_url;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

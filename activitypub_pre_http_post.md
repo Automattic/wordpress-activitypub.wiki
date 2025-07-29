@@ -5,18 +5,20 @@ Fires before an HTTP POST request is made.
 
 ```php
 add_filter(
-    'activitypub_pre_http_post',
-    function (
-        string $url,
-        string $body,
-        int $user_id
-    ) {
-        // Your code here
-        return $url;
-    },
+   'activitypub_pre_http_post',
+    'my_activitypub_pre_http_post_callback',
     10,
     3
 );
+
+function my_activitypub_pre_http_post_callback(
+    string $url,
+    string $body,
+    int $user_id
+) {
+    // Your code here.
+    return $url;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

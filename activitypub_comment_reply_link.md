@@ -5,12 +5,14 @@ Filters the HTML markup for the ActivityPub remote comment reply container.
 
 ```php
 add_filter(
-    'activitypub_comment_reply_link',
-    function ( string $block ) {
-        // Your code here
-        return $block;
-    }
+   'activitypub_comment_reply_link',
+    'my_activitypub_comment_reply_link_callback'
 );
+
+function my_activitypub_comment_reply_link_callback( string $block ) {
+    // Your code here.
+    return $block;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,19 +5,21 @@ Action to save the response of the remote POST request.
 
 ```php
 add_filter(
-    'activitypub_safe_remote_post_response',
-    function (
-        array|WP_Error $response,
-        string $url,
-        string $body,
-        int $user_id
-    ) {
-        // Your code here
-        return $response;
-    },
+   'activitypub_safe_remote_post_response',
+    'my_activitypub_safe_remote_post_response_callback',
     10,
     4
 );
+
+function my_activitypub_safe_remote_post_response_callback(
+    array|WP_Error $response,
+    string $url,
+    string $body,
+    int $user_id
+) {
+    // Your code here.
+    return $response;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

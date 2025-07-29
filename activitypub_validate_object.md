@@ -5,26 +5,28 @@ Filter the ActivityPub object validation.
 
 ```php
 add_filter(
-    'activitypub_validate_object',
-    function (
-        bool $validate,
-        array $param,
-        Activitypub\object $request,
-        string $key
-    ) {
-        // Your code here
-        return $validate;
-    },
+   'activitypub_validate_object',
+    'my_activitypub_validate_object_callback',
     10,
     4
 );
+
+function my_activitypub_validate_object_callback(
+    bool $validate,
+    array $param,
+    object $request,
+    string $key
+) {
+    // Your code here.
+    return $validate;
+}
 ```
 
 ## Parameters
 
 - *`bool`* `$validate` The validation result.
 - *`array`* `$param` The object data.
-- *`Activitypub\object`* `$request` The request object.
+- *`object`* `$request` The request object.
 - *`string`* `$key` The key.
 
 ## Files
@@ -41,4 +43,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

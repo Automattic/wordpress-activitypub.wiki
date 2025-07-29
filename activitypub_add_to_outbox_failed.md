@@ -5,20 +5,22 @@ Action triggered when adding an object to the outbox fails.
 
 ```php
 add_filter(
-    'activitypub_add_to_outbox_failed',
-    function (
-        WP_Error $activity,
-        Activitypub\mixed $data,
-        string $activity_type = null,
-        int $user_id,
-        string $content_visibility
-    ) {
-        // Your code here
-        return $activity;
-    },
+   'activitypub_add_to_outbox_failed',
+    'my_activitypub_add_to_outbox_failed_callback',
     10,
     5
 );
+
+function my_activitypub_add_to_outbox_failed_callback(
+    WP_Error $activity,
+    Activitypub\mixed $data,
+    string $activity_type = null,
+    int $user_id,
+    string $content_visibility
+) {
+    // Your code here.
+    return $activity;
+}
 ```
 
 ## Parameters
@@ -43,4 +45,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

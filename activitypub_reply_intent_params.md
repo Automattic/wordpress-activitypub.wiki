@@ -5,12 +5,14 @@ Filters the reply intent parameters.
 
 ```php
 add_filter(
-    'activitypub_reply_intent_params',
-    function ( array $params ) {
-        // Your code here
-        return $params;
-    }
+   'activitypub_reply_intent_params',
+    'my_activitypub_reply_intent_params_callback'
 );
+
+function my_activitypub_reply_intent_params_callback( array $params ) {
+    // Your code here.
+    return $params;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

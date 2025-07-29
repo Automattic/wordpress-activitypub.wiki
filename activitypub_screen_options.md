@@ -5,12 +5,14 @@ Filters Activitypub settings screen options.
 
 ```php
 add_filter(
-    'activitypub_screen_options',
-    function ( Activitypub\string[] $screen_options ) {
-        // Your code here
-        return $screen_options;
-    }
+   'activitypub_screen_options',
+    'my_activitypub_screen_options_callback'
 );
+
+function my_activitypub_screen_options_callback( Activitypub\string[] $screen_options ) {
+    // Your code here.
+    return $screen_options;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

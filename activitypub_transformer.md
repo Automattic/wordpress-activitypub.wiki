@@ -25,18 +25,20 @@ return $transformer;
 
 ```php
 add_filter(
-    'activitypub_transformer',
-    function (
-        Activitypub\null|Base $transformer,
-        Activitypub\mixed $data,
-        string $object_class
-    ) {
-        // Your code here
-        return $transformer;
-    },
+   'activitypub_transformer',
+    'my_activitypub_transformer_callback',
     10,
     3
 );
+
+function my_activitypub_transformer_callback(
+    Activitypub\null|Base $transformer,
+    Activitypub\mixed $data,
+    string $object_class
+) {
+    // Your code here.
+    return $transformer;
+}
 ```
 
 ## Parameters
@@ -58,4 +60,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

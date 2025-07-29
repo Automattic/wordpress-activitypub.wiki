@@ -5,19 +5,21 @@ Filter the array of the ActivityPub object.
 
 ```php
 add_filter(
-    'activitypub_activity_object_array',
-    function (
-        array $array,
-        string $class,
-        string $id,
-        Activitypub\Generic_Object $object
-    ) {
-        // Your code here
-        return $array;
-    },
+   'activitypub_activity_object_array',
+    'my_activitypub_activity_object_array_callback',
     10,
     4
 );
+
+function my_activitypub_activity_object_array_callback(
+    array $array,
+    string $class,
+    string $id,
+    Activitypub\Generic_Object $object
+) {
+    // Your code here.
+    return $array;
+}
 ```
 
 ## Parameters
@@ -40,4 +42,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

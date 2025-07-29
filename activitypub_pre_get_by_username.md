@@ -5,17 +5,19 @@ Filter the username before we do anything else.
 
 ```php
 add_filter(
-    'activitypub_pre_get_by_username',
-    function (
-        Activitypub\null $pre,
-        string $username
-    ) {
-        // Your code here
-        return $pre;
-    },
+   'activitypub_pre_get_by_username',
+    'my_activitypub_pre_get_by_username_callback',
     10,
     2
 );
+
+function my_activitypub_pre_get_by_username_callback(
+    Activitypub\null $pre,
+    string $username
+) {
+    // Your code here.
+    return $pre;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ apply_filters( 'activitypub_pre_get_by_username', null, $username )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

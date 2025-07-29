@@ -5,12 +5,14 @@ Filters the rel attribute for ActivityPub links.
 
 ```php
 add_filter(
-    'activitypub_link_rel',
-    function ( string string ) {
-        // Your code here
-        return string;
-    }
+   'activitypub_link_rel',
+    'my_activitypub_link_rel_callback'
 );
+
+function my_activitypub_link_rel_callback( string string ) {
+    // Your code here.
+    return string;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_link_rel', 'nofollow noopener noreferrer' )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

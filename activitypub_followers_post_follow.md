@@ -5,18 +5,20 @@ Fires after a new follower has been added.
 
 ```php
 add_action(
-    'activitypub_followers_post_follow',
-    function (
-        string $actor,
-        array $activity,
-        int $user_id,
-        \WP_Post|\WP_Error
-    ) {
-        // Your code here
-    },
+   'activitypub_followers_post_follow',
+    'my_activitypub_followers_post_follow_callback',
     10,
     4
 );
+
+function my_activitypub_followers_post_follow_callback(
+    string $actor,
+    array $activity,
+    int $user_id,
+    \WP_Post|\WP_Error
+) {
+    // Your code here.
+}
 ```
 
 ## Parameters
@@ -35,4 +37,4 @@ do_action( 'activitypub_followers_post_follow', $activity['actor'], $activity, $
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

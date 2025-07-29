@@ -5,12 +5,14 @@ Filter the template used for the ActivityPub preview.
 
 ```php
 add_filter(
-    'activitypub_preview_template',
-    function ( string $activitypub_template ) {
-        // Your code here
-        return $activitypub_template;
-    }
+   'activitypub_preview_template',
+    'my_activitypub_preview_template_callback'
 );
+
+function my_activitypub_preview_template_callback( string $activitypub_template ) {
+    // Your code here.
+    return $activitypub_template;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_preview_template', ACTIVITYPUB_PLUGIN_DIR . '/templa
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

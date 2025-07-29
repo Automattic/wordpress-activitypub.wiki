@@ -5,17 +5,19 @@ Filter the attachments for a comment.
 
 ```php
 add_filter(
-    'activitypub_comment_attachments',
-    function (
-        array $attachments,
-        WP_Comment $item
-    ) {
-        // Your code here
-        return $attachments;
-    },
+   'activitypub_comment_attachments',
+    'my_activitypub_comment_attachments_callback',
     10,
     2
 );
+
+function my_activitypub_comment_attachments_callback(
+    array $attachments,
+    WP_Comment $item
+) {
+    // Your code here.
+    return $attachments;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,12 +5,14 @@ Filters the activity types.
 
 ```php
 add_filter(
-    'activitypub_activity_types',
-    function ( array $types ) {
-        // Your code here
-        return $types;
-    }
+   'activitypub_activity_types',
+    'my_activitypub_activity_types_callback'
 );
+
+function my_activitypub_activity_types_callback( array $types ) {
+    // Your code here.
+    return $types;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_activity_types', Activity::TYPES )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

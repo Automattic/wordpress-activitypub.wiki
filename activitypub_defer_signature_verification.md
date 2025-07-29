@@ -8,17 +8,19 @@ certain Activity-Types, like "Delete".
 
 ```php
 add_filter(
-    'activitypub_defer_signature_verification',
-    function (
-        bool $defer,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $defer;
-    },
+   'activitypub_defer_signature_verification',
+    'my_activitypub_defer_signature_verification_callback',
     10,
     2
 );
+
+function my_activitypub_defer_signature_verification_callback(
+    bool $defer,
+    WP_REST_Request $request
+) {
+    // Your code here.
+    return $defer;
+}
 ```
 
 ## Parameters
@@ -39,4 +41,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,12 +5,14 @@ Options to be passed to json_encode().
 
 ```php
 add_filter(
-    'activitypub_json_encode_options',
-    function ( int $options ) {
-        // Your code here
-        return $options;
-    }
+   'activitypub_json_encode_options',
+    'my_activitypub_json_encode_options_callback'
 );
+
+function my_activitypub_json_encode_options_callback( int $options ) {
+    // Your code here.
+    return $options;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

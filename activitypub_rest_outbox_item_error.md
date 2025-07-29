@@ -5,18 +5,20 @@ Action triggered when an outbox item is not a WP_Post.
 
 ```php
 add_action(
-    'activitypub_rest_outbox_item_error',
-    function (
-        Activitypub\mixed $outbox_item,
-        array $args,
-        array $query_result,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-    },
+   'activitypub_rest_outbox_item_error',
+    'my_activitypub_rest_outbox_item_error_callback',
     10,
     4
 );
+
+function my_activitypub_rest_outbox_item_error_callback(
+    Activitypub\mixed $outbox_item,
+    array $args,
+    array $query_result,
+    WP_REST_Request $request
+) {
+    // Your code here.
+}
 ```
 
 ## Parameters
@@ -35,4 +37,4 @@ do_action( 'activitypub_rest_outbox_item_error', $outbox_item, $args, $query_res
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,17 +5,19 @@ Fires when the system has to be migrated.
 
 ```php
 add_filter(
-    'activitypub_migrate',
-    function (
-        string $version_from_db,
-        string $target_version
-    ) {
-        // Your code here
-        return $version_from_db;
-    },
+   'activitypub_migrate',
+    'my_activitypub_migrate_callback',
     10,
     2
 );
+
+function my_activitypub_migrate_callback(
+    string $version_from_db,
+    string $target_version
+) {
+    // Your code here.
+    return $version_from_db;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

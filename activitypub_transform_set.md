@@ -5,18 +5,20 @@ Filter the value before it is set to the Activity-Object `$activity_object`.
 
 ```php
 add_filter(
-    'activitypub_transform_set',
-    function (
-        Activitypub\mixed $value,
-        string $var,
-        Activitypub\mixed $item
-    ) {
-        // Your code here
-        return $value;
-    },
+   'activitypub_transform_set',
+    'my_activitypub_transform_set_callback',
     10,
     3
 );
+
+function my_activitypub_transform_set_callback(
+    Activitypub\mixed $value,
+    string $var,
+    Activitypub\mixed $item
+) {
+    // Your code here.
+    return $value;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,17 +5,19 @@ Filter the attachment IDs for a post.
 
 ```php
 add_filter(
-    'activitypub_attachment_ids',
-    function (
-        array $media,
-        WP_Post $item
-    ) {
-        // Your code here
-        return $media;
-    },
+   'activitypub_attachment_ids',
+    'my_activitypub_attachment_ids_callback',
     10,
     2
 );
+
+function my_activitypub_attachment_ids_callback(
+    array $media,
+    WP_Post $item
+) {
+    // Your code here.
+    return $media;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

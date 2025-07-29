@@ -5,18 +5,20 @@ Filter the image URL returned for each post.
 
 ```php
 add_filter(
-    'activitypub_get_image',
-    function (
-        array|false $thumbnail,
-        int $id,
-        string
-    ) {
-        // Your code here
-        return $thumbnail;
-    },
+   'activitypub_get_image',
+    'my_activitypub_get_image_callback',
     10,
     3
 );
+
+function my_activitypub_get_image_callback(
+    array|false $thumbnail,
+    int $id,
+    string
+) {
+    // Your code here.
+    return $thumbnail;
+}
 ```
 
 ## Parameters
@@ -54,4 +56,4 @@ apply_filters(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

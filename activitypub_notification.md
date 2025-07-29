@@ -5,11 +5,13 @@ Action to send ActivityPub notifications.
 
 ```php
 add_action(
-    'activitypub_notification',
-    function ( Activitypub\Notification $instance ) {
-        // Your code here
-    }
+   'activitypub_notification',
+    'my_activitypub_notification_callback'
 );
+
+function my_activitypub_notification_callback( Activitypub\Notification $instance ) {
+    // Your code here.
+}
 ```
 
 ## Parameters
@@ -25,4 +27,4 @@ do_action( 'activitypub_notification', $this )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

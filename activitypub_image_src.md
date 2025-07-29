@@ -8,12 +8,14 @@ determine the attachment ID.
 
 ```php
 add_filter(
-    'activitypub_image_src',
-    function ( string $src ) {
-        // Your code here
-        return $src;
-    }
+   'activitypub_image_src',
+    'my_activitypub_image_src_callback'
 );
+
+function my_activitypub_image_src_callback( string $src ) {
+    // Your code here.
+    return $src;
+}
 ```
 
 ## Parameters
@@ -29,4 +31,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

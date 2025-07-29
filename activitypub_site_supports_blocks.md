@@ -6,12 +6,14 @@ thus disabling blocks registered by the ActivityPub plugin.
 
 ```php
 add_filter(
-    'activitypub_site_supports_blocks',
-    function ( Activitypub\boolean $supports_blocks ) {
-        // Your code here
-        return $supports_blocks;
-    }
+   'activitypub_site_supports_blocks',
+    'my_activitypub_site_supports_blocks_callback'
 );
+
+function my_activitypub_site_supports_blocks_callback( Activitypub\boolean $supports_blocks ) {
+    // Your code here.
+    return $supports_blocks;
+}
 ```
 
 ## Parameters
@@ -27,4 +29,4 @@ apply_filters( 'activitypub_site_supports_blocks', true )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,27 +5,29 @@ ActivityPub inbox action.
 
 ```php
 add_filter(
-    'activitypub_inbox',
-    function (
-        array $object,
-        int $user_id,
-        string $type,
-        Activitypub\Activity\Activity $activity = null
-    ) {
-        // Your code here
-        return $object;
-    },
+   'activitypub_inbox',
+    'my_activitypub_inbox_callback',
     10,
     4
 );
+
+function my_activitypub_inbox_callback(
+    array $data,
+    int $user_id = null,
+    string $type,
+    Activitypub\Activity|\WP_Error $activity
+) {
+    // Your code here.
+    return $data;
+}
 ```
 
 ## Parameters
 
-- *`array`* `$object` The object.
-- *`int`* `$user_id` The id of the local blog-user.
+- *`array`* `$data` The data array.
+- *`int|null`* `$user_id` The user ID.
 - *`string`* `$type` The type of the activity.
-- *`Activitypub\Activity\Activity|null`* `$activity` The activity object.
+- *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
 
 ## Files
 
@@ -46,4 +48,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

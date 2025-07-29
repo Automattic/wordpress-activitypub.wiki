@@ -5,12 +5,14 @@ Filters the excerpt more value.
 
 ```php
 add_filter(
-    'activitypub_excerpt_more',
-    function ( string $excerpt_more ) {
-        // Your code here
-        return $excerpt_more;
-    }
+   'activitypub_excerpt_more',
+    'my_activitypub_excerpt_more_callback'
 );
+
+function my_activitypub_excerpt_more_callback( string $excerpt_more ) {
+    // Your code here.
+    return $excerpt_more;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

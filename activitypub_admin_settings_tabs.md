@@ -5,12 +5,14 @@ Filters the tabs displayed in the ActivityPub settings.
 
 ```php
 add_filter(
-    'activitypub_admin_settings_tabs',
-    function ( array $settings_tabs ) {
-        // Your code here
-        return $settings_tabs;
-    }
+   'activitypub_admin_settings_tabs',
+    'my_activitypub_admin_settings_tabs_callback'
 );
+
+function my_activitypub_admin_settings_tabs_callback( array $settings_tabs ) {
+    // Your code here.
+    return $settings_tabs;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

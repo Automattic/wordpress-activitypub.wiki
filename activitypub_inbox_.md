@@ -5,24 +5,26 @@ ActivityPub inbox action for specific activity types.
 
 ```php
 add_filter(
-    'activitypub_inbox_',
-    function (
-        array $data,
-        int $user_id,
-        Activitypub\Activity|\WP_Error $activity
-    ) {
-        // Your code here
-        return $data;
-    },
+   'activitypub_inbox_',
+    'my_activitypub_inbox__callback',
     10,
     3
 );
+
+function my_activitypub_inbox__callback(
+    array $data,
+    int $user_id = null,
+    Activitypub\Activity|\WP_Error $activity
+) {
+    // Your code here.
+    return $data;
+}
 ```
 
 ## Parameters
 
 - *`array`* `$data` The data array.
-- *`int`* `$user_id` The user ID.
+- *`int|null`* `$user_id` The user ID.
 - *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
 
 ## Files
@@ -39,4 +41,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,20 +5,22 @@ Fires after an Activity has been sent to an inbox.
 
 ```php
 add_filter(
-    'activitypub_sent_to_inbox',
-    function (
-        array $result,
-        string $inbox,
-        string $json,
-        int $actor_id,
-        int $outbox_item_id
-    ) {
-        // Your code here
-        return $result;
-    },
+   'activitypub_sent_to_inbox',
+    'my_activitypub_sent_to_inbox_callback',
     10,
     5
 );
+
+function my_activitypub_sent_to_inbox_callback(
+    array $result,
+    string $inbox,
+    string $json,
+    int $actor_id,
+    int $outbox_item_id
+) {
+    // Your code here.
+    return $result;
+}
 ```
 
 ## Parameters
@@ -38,4 +40,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

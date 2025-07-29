@@ -5,17 +5,19 @@ Filter the locale of the post.
 
 ```php
 add_filter(
-    'activitypub_locale',
-    function (
-        string $lang,
-        Activitypub\mixed $item
-    ) {
-        // Your code here
-        return $lang;
-    },
+   'activitypub_locale',
+    'my_activitypub_locale_callback',
     10,
     2
 );
+
+function my_activitypub_locale_callback(
+    string $lang,
+    Activitypub\mixed $item
+) {
+    // Your code here.
+    return $lang;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ apply_filters( 'activitypub_locale', $lang, $this->item )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

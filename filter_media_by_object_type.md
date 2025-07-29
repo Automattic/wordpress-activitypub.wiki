@@ -5,17 +5,19 @@ Filter the object type for media attachments.
 
 ```php
 add_filter(
-    'filter_media_by_object_type',
-    function (
-        string $type,
-        WP_Post $item
-    ) {
-        // Your code here
-        return $type;
-    },
+   'filter_media_by_object_type',
+    'my_filter_media_by_object_type_callback',
     10,
     2
 );
+
+function my_filter_media_by_object_type_callback(
+    string $type,
+    WP_Post $item
+) {
+    // Your code here.
+    return $type;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

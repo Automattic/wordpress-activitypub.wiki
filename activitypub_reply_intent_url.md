@@ -5,12 +5,14 @@ Filters the reply intent URL.
 
 ```php
 add_filter(
-    'activitypub_reply_intent_url',
-    function ( string $url ) {
-        // Your code here
-        return $url;
-    }
+   'activitypub_reply_intent_url',
+    'my_activitypub_reply_intent_url_callback'
 );
+
+function my_activitypub_reply_intent_url_callback( string $url ) {
+    // Your code here.
+    return $url;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

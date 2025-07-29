@@ -8,17 +8,19 @@ profile.
 
 ```php
 add_filter(
-    'activitypub_get_actor_extra_fields',
-    function (
-        WP_Post[] $fields,
-        int $user_id
-    ) {
-        // Your code here
-        return $fields;
-    },
+   'activitypub_get_actor_extra_fields',
+    'my_activitypub_get_actor_extra_fields_callback',
     10,
     2
 );
+
+function my_activitypub_get_actor_extra_fields_callback(
+    WP_Post[] $fields,
+    int $user_id
+) {
+    // Your code here.
+    return $fields;
+}
 ```
 
 ## Parameters
@@ -35,4 +37,4 @@ apply_filters( 'activitypub_get_actor_extra_fields', $fields, $user_id )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -10,17 +10,19 @@ generation.
 
 ```php
 add_filter(
-    'activitypub_object_content_template',
-    function (
-        string $template,
-        WP_Post $item
-    ) {
-        // Your code here
-        return $template;
-    },
+   'activitypub_object_content_template',
+    'my_activitypub_object_content_template_callback',
     10,
     2
 );
+
+function my_activitypub_object_content_template_callback(
+    string $template,
+    WP_Post $item
+) {
+    // Your code here.
+    return $template;
+}
 ```
 
 ## Parameters
@@ -37,4 +39,4 @@ apply_filters( 'activitypub_object_content_template', $template, $this->item )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

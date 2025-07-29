@@ -5,17 +5,19 @@ Fires when a model actor is constructed.
 
 ```php
 add_filter(
-    'activitypub_construct_model_actor',
-    function ( Activitypub\Blog $this ) {
-        // Your code here
-        return $this;
-    }
+   'activitypub_construct_model_actor',
+    'my_activitypub_construct_model_actor_callback'
 );
+
+function my_activitypub_construct_model_actor_callback( Activitypub\User $this ) {
+    // Your code here.
+    return $this;
+}
 ```
 
 ## Parameters
 
-- *`Activitypub\Blog`* `$this` The Blog model.
+- *`Activitypub\User`* `$this` The User object.
 
 ## Files
 
@@ -31,4 +33,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

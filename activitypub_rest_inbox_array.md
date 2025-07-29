@@ -5,12 +5,14 @@ Filters the ActivityPub inbox data before it is sent to the client.
 
 ```php
 add_filter(
-    'activitypub_rest_inbox_array',
-    function ( array $response ) {
-        // Your code here
-        return $response;
-    }
+   'activitypub_rest_inbox_array',
+    'my_activitypub_rest_inbox_array_callback'
 );
+
+function my_activitypub_rest_inbox_array_callback( array $response ) {
+    // Your code here.
+    return $response;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

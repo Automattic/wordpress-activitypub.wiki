@@ -5,12 +5,14 @@ Filter the number of remote Actors to clean up.
 
 ```php
 add_filter(
-    'activitypub_cleanup_remote_actors_number',
-    function ( int $number ) {
-        // Your code here
-        return $number;
-    }
+   'activitypub_cleanup_remote_actors_number',
+    'my_activitypub_cleanup_remote_actors_number_callback'
 );
+
+function my_activitypub_cleanup_remote_actors_number_callback( int $number ) {
+    // Your code here.
+    return $number;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_cleanup_remote_actors_number', $number )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

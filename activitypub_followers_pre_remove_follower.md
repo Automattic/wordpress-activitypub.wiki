@@ -5,18 +5,20 @@ Fires before a Follower is removed.
 
 ```php
 add_filter(
-    'activitypub_followers_pre_remove_follower',
-    function (
-        WP_Post $post,
-        int $user_id,
-        Activitypub\Activity\Actor $actor
-    ) {
-        // Your code here
-        return $post;
-    },
+   'activitypub_followers_pre_remove_follower',
+    'my_activitypub_followers_pre_remove_follower_callback',
     10,
     3
 );
+
+function my_activitypub_followers_pre_remove_follower_callback(
+    WP_Post $post,
+    int $user_id,
+    Activitypub\Activity\Actor $actor
+) {
+    // Your code here.
+    return $post;
+}
 ```
 
 ## Parameters
@@ -34,4 +36,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

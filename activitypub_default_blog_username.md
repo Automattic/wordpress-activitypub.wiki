@@ -9,12 +9,14 @@ without the 'www.' prefix.
 
 ```php
 add_filter(
-    'activitypub_default_blog_username',
-    function ( $string_host_the_default_username ) {
-        // Your code here
-        return $string_host_the_default_username;
-    }
+   'activitypub_default_blog_username',
+    'my_activitypub_default_blog_username_callback'
 );
+
+function my_activitypub_default_blog_username_callback( $string_host_the_default_username ) {
+    // Your code here.
+    return $string_host_the_default_username;
+}
 ```
 
 ## Parameters
@@ -30,4 +32,4 @@ apply_filters( 'activitypub_default_blog_username', $host )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

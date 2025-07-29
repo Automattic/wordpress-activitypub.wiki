@@ -5,17 +5,19 @@ Allow plugins to enable/disable users for ActivityPub.
 
 ```php
 add_filter(
-    'activitypub_user_can_activitypub',
-    function (
-        Activitypub\boolean $enabled,
-        int $user_id
-    ) {
-        // Your code here
-        return $enabled;
-    },
+   'activitypub_user_can_activitypub',
+    'my_activitypub_user_can_activitypub_callback',
     10,
     2
 );
+
+function my_activitypub_user_can_activitypub_callback(
+    Activitypub\boolean $enabled,
+    int $user_id
+) {
+    // Your code here.
+    return $enabled;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ apply_filters( 'activitypub_user_can_activitypub', $enabled, $user_id )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

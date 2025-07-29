@@ -5,12 +5,14 @@ Filters whether the current request is an ActivityPub request.
 
 ```php
 add_filter(
-    'activitypub_is_activitypub_request',
-    function ( bool $is_activitypub_request ) {
-        // Your code here
-        return $is_activitypub_request;
-    }
+   'activitypub_is_activitypub_request',
+    'my_activitypub_is_activitypub_request_callback'
 );
+
+function my_activitypub_is_activitypub_request_callback( bool $is_activitypub_request ) {
+    // Your code here.
+    return $is_activitypub_request;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

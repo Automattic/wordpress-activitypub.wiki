@@ -5,12 +5,14 @@ Filters the actor types.
 
 ```php
 add_filter(
-    'activitypub_actor_types',
-    function ( array $types ) {
-        // Your code here
-        return $types;
-    }
+   'activitypub_actor_types',
+    'my_activitypub_actor_types_callback'
 );
+
+function my_activitypub_actor_types_callback( array $types ) {
+    // Your code here.
+    return $types;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_actor_types', Actor::TYPES )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,25 +5,27 @@ Filter the mentions in the post content.
 
 ```php
 add_filter(
-    'activitypub_extract_mentions',
-    function (
-        array $mentions,
-        string $content,
-        WP_Post $post
-    ) {
-        // Your code here
-        return $mentions;
-    },
+   'activitypub_extract_mentions',
+    'my_activitypub_extract_mentions_callback',
     10,
     3
 );
+
+function my_activitypub_extract_mentions_callback(
+    array $mentions,
+    string $content,
+    Activitypub\Activity\Activity $item
+) {
+    // Your code here.
+    return $mentions;
+}
 ```
 
 ## Parameters
 
 - *`array`* `$mentions` The mentions.
 - *`string`* `$content` The post content.
-- *`WP_Post`* `$post` The post object.
+- *`Activitypub\Activity\Activity`* `$item` The Activity object.
 
 ## Returns
 
@@ -68,4 +70,4 @@ apply_filters(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,12 +5,14 @@ Filter whether the blog is public.
 
 ```php
 add_filter(
-    'activitypub_is_blog_public',
-    function ( bool $public ) {
-        // Your code here
-        return $public;
-    }
+   'activitypub_is_blog_public',
+    'my_activitypub_is_blog_public_callback'
 );
+
+function my_activitypub_is_blog_public_callback( bool $public ) {
+    // Your code here.
+    return $public;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_is_blog_public', \get_option( 'blog_public', 1 ) )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

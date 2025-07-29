@@ -9,12 +9,14 @@ in the ActivityPub JSON objects.
 
 ```php
 add_filter(
-    'activitypub_json_context',
-    function ( array $context ) {
-        // Your code here
-        return $context;
-    }
+   'activitypub_json_context',
+    'my_activitypub_json_context_callback'
 );
+
+function my_activitypub_json_context_callback( array $context ) {
+    // Your code here.
+    return $context;
+}
 ```
 
 ## Parameters
@@ -30,4 +32,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

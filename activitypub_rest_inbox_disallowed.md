@@ -5,24 +5,26 @@ ActivityPub inbox disallowed activity.
 
 ```php
 add_action(
-    'activitypub_rest_inbox_disallowed',
-    function (
-        array $data,
-        Activitypub\null $user_id,
-        string $type,
-        Activitypub\Activity|\WP_Error $activity
-    ) {
-        // Your code here
-    },
+   'activitypub_rest_inbox_disallowed',
+    'my_activitypub_rest_inbox_disallowed_callback',
     10,
     4
 );
+
+function my_activitypub_rest_inbox_disallowed_callback(
+    array $data,
+    int $user_id = null,
+    string $type,
+    Activitypub\Activity|\WP_Error $activity
+) {
+    // Your code here.
+}
 ```
 
 ## Parameters
 
 - *`array`* `$data` The data array.
-- *`Activitypub\null`* `$user_id` The user ID.
+- *`int|null`* `$user_id` The user ID.
 - *`string`* `$type` The type of the activity.
 - *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
 
@@ -40,4 +42,4 @@ do_action( 'activitypub_rest_inbox_disallowed', $data, $user->get__id(), $type, 
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

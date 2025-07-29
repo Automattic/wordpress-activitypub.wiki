@@ -5,11 +5,13 @@ Fires at the bottom of the new mention emails.
 
 ```php
 add_action(
-    'activitypub_new_mention_email',
-    function ( array $args ) {
-        // Your code here
-    }
+   'activitypub_new_mention_email',
+    'my_activitypub_new_mention_email_callback'
 );
+
+function my_activitypub_new_mention_email_callback( array $args ) {
+    // Your code here.
+}
 ```
 
 ## Parameters
@@ -25,4 +27,4 @@ do_action( 'activitypub_new_mention_email', $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

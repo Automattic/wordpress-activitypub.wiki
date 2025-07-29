@@ -5,12 +5,14 @@ Filters whether content negotiation should be forced.
 
 ```php
 add_filter(
-    'activitypub_should_negotiate_content',
-    function ( bool $return ) {
-        // Your code here
-        return $return;
-    }
+   'activitypub_should_negotiate_content',
+    'my_activitypub_should_negotiate_content_callback'
 );
+
+function my_activitypub_should_negotiate_content_callback( bool $return ) {
+    // Your code here.
+    return $return;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

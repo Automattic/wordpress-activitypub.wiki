@@ -5,12 +5,14 @@ Filters the activity object types.
 
 ```php
 add_filter(
-    'activitypub_activity_object_types',
-    function ( array $types ) {
-        // Your code here
-        return $types;
-    }
+   'activitypub_activity_object_types',
+    'my_activitypub_activity_object_types_callback'
 );
+
+function my_activitypub_activity_object_types_callback( array $types ) {
+    // Your code here.
+    return $types;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

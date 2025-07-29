@@ -5,12 +5,14 @@ Filters the queried object.
 
 ```php
 add_filter(
-    'activitypub_queried_object',
-    function ( WP_Term|\WP_Post_Type|\WP_Post|\WP_User|\WP_Comment $queried_object = null ) {
-        // Your code here
-        return $queried_object;
-    }
+   'activitypub_queried_object',
+    'my_activitypub_queried_object_callback'
 );
+
+function my_activitypub_queried_object_callback( WP_Term|\WP_Post_Type|\WP_Post|\WP_User|\WP_Comment $queried_object = null ) {
+    // Your code here.
+    return null;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_queried_object', $queried_object )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

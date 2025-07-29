@@ -5,18 +5,20 @@ Fires after a Like has been handled.
 
 ```php
 add_action(
-    'activitypub_handled_like',
-    function (
-        array $like,
-        int $user_id,
-        Activitypub\mixed $state,
-        Activitypub\mixed $reaction
-    ) {
-        // Your code here
-    },
+   'activitypub_handled_like',
+    'my_activitypub_handled_like_callback',
     10,
     4
 );
+
+function my_activitypub_handled_like_callback(
+    array $like,
+    int $user_id,
+    Activitypub\mixed $state,
+    Activitypub\mixed $reaction
+) {
+    // Your code here.
+}
 ```
 
 ## Parameters
@@ -35,4 +37,4 @@ do_action( 'activitypub_handled_like', $like, $user_id, $state, $reaction )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

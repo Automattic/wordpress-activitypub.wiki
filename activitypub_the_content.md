@@ -5,23 +5,25 @@ Filters the post content after it was transformed for ActivityPub.
 
 ```php
 add_filter(
-    'activitypub_the_content',
-    function (
-        string $content,
-        WP_Comment $comment
-    ) {
-        // Your code here
-        return $content;
-    },
+   'activitypub_the_content',
+    'my_activitypub_the_content_callback',
     10,
     2
 );
+
+function my_activitypub_the_content_callback(
+    string $content,
+    WP_Post $post
+) {
+    // Your code here.
+    return $content;
+}
 ```
 
 ## Parameters
 
-- *`string`* `$content` The content of the comment.
-- *`WP_Comment`* `$comment` The comment object.
+- *`string`* `$content` The transformed post content.
+- *`WP_Post`* `$post` The post object being transformed.
 
 ## Returns
 
@@ -41,4 +43,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

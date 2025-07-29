@@ -5,19 +5,21 @@ Action triggered after an object has been added to the outbox.
 
 ```php
 add_filter(
-    'post_activitypub_add_to_outbox',
-    function (
-        int $outbox_activity_id,
-        Activitypub\Activity $activity,
-        int $user_id,
-        string $content_visibility
-    ) {
-        // Your code here
-        return $outbox_activity_id;
-    },
+   'post_activitypub_add_to_outbox',
+    'my_post_activitypub_add_to_outbox_callback',
     10,
     4
 );
+
+function my_post_activitypub_add_to_outbox_callback(
+    int $outbox_activity_id,
+    Activitypub\Activity $activity,
+    int $user_id,
+    string $content_visibility
+) {
+    // Your code here.
+    return $outbox_activity_id;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

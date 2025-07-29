@@ -5,17 +5,19 @@ Filter the ActivityPub outbox array.
 
 ```php
 add_filter(
-    'activitypub_rest_outbox_array',
-    function (
-        array $response,
-        WP_REST_Request $request
-    ) {
-        // Your code here
-        return $response;
-    },
+   'activitypub_rest_outbox_array',
+    'my_activitypub_rest_outbox_array_callback',
     10,
     2
 );
+
+function my_activitypub_rest_outbox_array_callback(
+    array $response,
+    WP_REST_Request $request
+) {
+    // Your code here.
+    return $response;
+}
 ```
 
 ## Parameters
@@ -32,4 +34,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

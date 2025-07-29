@@ -5,12 +5,14 @@ Fires before the NodeInfo data is created and sent to the client.
 
 ```php
 add_filter(
-    'activitypub_rest_nodeinfo_pre',
-    function ( string $version ) {
-        // Your code here
-        return $version;
-    }
+   'activitypub_rest_nodeinfo_pre',
+    'my_activitypub_rest_nodeinfo_pre_callback'
 );
+
+function my_activitypub_rest_nodeinfo_pre_callback( string $version ) {
+    // Your code here.
+    return $version;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

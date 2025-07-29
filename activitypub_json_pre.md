@@ -5,17 +5,19 @@ Fires before an ActivityPub object is generated and sent to the client.
 
 ```php
 add_filter(
-    'activitypub_json_pre',
-    function ( Activitypub\object $object ) {
-        // Your code here
-        return $object;
-    }
+   'activitypub_json_pre',
+    'my_activitypub_json_pre_callback'
 );
+
+function my_activitypub_json_pre_callback( object $object ) {
+    // Your code here.
+    return $object;
+}
 ```
 
 ## Parameters
 
-- *`Activitypub\object`* `$object` The ActivityPub object.
+- *`object`* `$object` The ActivityPub object.
 
 ## Files
 
@@ -26,4 +28,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

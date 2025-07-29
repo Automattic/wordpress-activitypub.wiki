@@ -5,11 +5,13 @@ Fires at the bottom of the new follower email.
 
 ```php
 add_action(
-    'activitypub_new_follower_email',
-    function ( array $args ) {
-        // Your code here
-    }
+   'activitypub_new_follower_email',
+    'my_activitypub_new_follower_email_callback'
 );
+
+function my_activitypub_new_follower_email_callback( array $args ) {
+    // Your code here.
+}
 ```
 
 ## Parameters
@@ -25,4 +27,4 @@ do_action( 'activitypub_new_follower_email', $args )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

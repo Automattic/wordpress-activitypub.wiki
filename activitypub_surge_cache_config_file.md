@@ -5,12 +5,14 @@ Filter the config file path.
 
 ```php
 add_filter(
-    'activitypub_surge_cache_config_file',
-    function ( string|false $config_file ) {
-        // Your code here
-        return $config_file;
-    }
+   'activitypub_surge_cache_config_file',
+    'my_activitypub_surge_cache_config_file_callback'
 );
+
+function my_activitypub_surge_cache_config_file_callback( string|false $config_file ) {
+    // Your code here.
+    return $config_file;
+}
 ```
 
 ## Parameters
@@ -19,11 +21,11 @@ add_filter(
 
 ## Files
 
-- [integration/class-surge.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-surge.php#L125)
+- [integration/class-surge.php:131](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-surge.php#L131)
 ```php
 \apply_filters( 'activitypub_surge_cache_config_file', $config_file )
 ```
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

@@ -5,17 +5,19 @@ Filter the attachments for a post.
 
 ```php
 add_filter(
-    'activitypub_attachments',
-    function (
-        array $attachments,
-        WP_Post $item
-    ) {
-        // Your code here
-        return $attachments;
-    },
+   'activitypub_attachments',
+    'my_activitypub_attachments_callback',
     10,
     2
 );
+
+function my_activitypub_attachments_callback(
+    array $attachments,
+    WP_Post $item
+) {
+    // Your code here.
+    return $attachments;
+}
 ```
 
 ## Parameters
@@ -36,4 +38,4 @@ add_filter(
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

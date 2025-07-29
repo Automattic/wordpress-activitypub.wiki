@@ -5,12 +5,14 @@ Filter the list of moderators.
 
 ```php
 add_filter(
-    'activitypub_rest_moderators',
-    function ( array $actors ) {
-        // Your code here
-        return $actors;
-    }
+   'activitypub_rest_moderators',
+    'my_activitypub_rest_moderators_callback'
 );
+
+function my_activitypub_rest_moderators_callback( array $actors ) {
+    // Your code here.
+    return $actors;
+}
 ```
 
 ## Parameters
@@ -26,4 +28,4 @@ apply_filters( 'activitypub_rest_moderators', $actors )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)
