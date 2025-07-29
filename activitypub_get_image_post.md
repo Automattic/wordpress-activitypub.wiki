@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [includes/transformer/class-base.php:583](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L583)
+- [includes/transformer/class-base.php:589](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L589)
 ```php
 \do_action( 'activitypub_get_image_post', $id, $image_size )
 ```

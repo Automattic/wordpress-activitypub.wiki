@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [includes/transformer/class-base.php:258](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L258)
+- [includes/transformer/class-base.php:264](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L264)
 ```php
 apply_filters( 'activitypub_locale', $lang, $this->item )
 ```

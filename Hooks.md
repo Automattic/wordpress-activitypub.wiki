@@ -50,7 +50,7 @@
 - [`activitypub_comment_attachments`](activitypub_comment_attachments) Filter the attachments for a comment.
 - [`activitypub_comment_reply_link`](activitypub_comment_reply_link) Filters the HTML markup for the ActivityPub remote comment reply container.
 - [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
-- [`activitypub_the_content`](activitypub_the_content) Filters the post content before it is transformed for ActivityPub.
+- [`activitypub_the_content`](activitypub_the_content) Filters the post content after it was transformed for ActivityPub.
 
 ## class-create.php
 

@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/transformer/class-base.php:424](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L424)
+- [includes/transformer/class-base.php:430](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L430)
 ```php
 \apply_filters( 'activitypub_image_src', $tags->get_attribute( 'src' ) )
 ```
