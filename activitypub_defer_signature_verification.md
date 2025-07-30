@@ -7,20 +7,11 @@ certain Activity-Types, like "Delete".
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_defer_signature_verification',
-    'my_activitypub_defer_signature_verification_callback',
-    10,
-    2
-);
-
-function my_activitypub_defer_signature_verification_callback(
-    bool $defer,
-    WP_REST_Request $request
-) {
+function my_activitypub_defer_signature_verification_callback( bool $defer, WP_REST_Request $request ) {
     // Your code here.
     return $defer;
 }
+add_filter( 'activitypub_defer_signature_verification', 'my_activitypub_defer_signature_verification_callback', 10, 2 );
 ```
 
 ## Parameters

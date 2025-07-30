@@ -1,14 +1,10 @@
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_onboarding_steps',
-    'my_activitypub_onboarding_steps_callback'
-);
-
 function my_activitypub_onboarding_steps_callback() {
     // Your code here.
 }
+add_filter( 'activitypub_onboarding_steps', 'my_activitypub_onboarding_steps_callback' );
 ```
 
 ## Files

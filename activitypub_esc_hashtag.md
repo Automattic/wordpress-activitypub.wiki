@@ -4,20 +4,11 @@ Allow defining your own custom hashtag generation rules.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_esc_hashtag',
-    'my_activitypub_esc_hashtag_callback',
-    10,
-    2
-);
-
-function my_activitypub_esc_hashtag_callback(
-    string $hashtag,
-    string $input
-) {
+function my_activitypub_esc_hashtag_callback( string $hashtag, string $input ) {
     // Your code here.
     return $hashtag;
 }
+add_filter( 'activitypub_esc_hashtag', 'my_activitypub_esc_hashtag_callback', 10, 2 );
 ```
 
 ## Parameters

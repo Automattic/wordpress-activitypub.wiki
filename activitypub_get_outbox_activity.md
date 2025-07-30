@@ -4,20 +4,11 @@ Filters the Activity object before it is returned.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_outbox_activity',
-    'my_activitypub_get_outbox_activity_callback',
-    10,
-    2
-);
-
-function my_activitypub_get_outbox_activity_callback(
-    Activitypub\Activity $activity,
-    WP_Post $outbox_item
-) {
+function my_activitypub_get_outbox_activity_callback( Activitypub\Activity $activity, WP_Post $outbox_item ) {
     // Your code here.
     return $activity;
 }
+add_filter( 'activitypub_get_outbox_activity', 'my_activitypub_get_outbox_activity_callback', 10, 2 );
 ```
 
 ## Parameters

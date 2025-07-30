@@ -4,23 +4,11 @@ Fires after an Activity has been sent to an inbox.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_sent_to_inbox',
-    'my_activitypub_sent_to_inbox_callback',
-    10,
-    5
-);
-
-function my_activitypub_sent_to_inbox_callback(
-    array $result,
-    string $inbox,
-    string $json,
-    int $actor_id,
-    int $outbox_item_id
-) {
+function my_activitypub_sent_to_inbox_callback( array $result, string $inbox, string $json, int $actor_id, int $outbox_item_id ) {
     // Your code here.
     return $result;
 }
+add_filter( 'activitypub_sent_to_inbox', 'my_activitypub_sent_to_inbox_callback', 10, 5 );
 ```
 
 ## Parameters

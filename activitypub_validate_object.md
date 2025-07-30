@@ -4,22 +4,11 @@ Filter the ActivityPub object validation.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_validate_object',
-    'my_activitypub_validate_object_callback',
-    10,
-    4
-);
-
-function my_activitypub_validate_object_callback(
-    bool $validate,
-    array $param,
-    object $request,
-    string $key
-) {
+function my_activitypub_validate_object_callback( bool $validate, array $param, object $request, string $key ) {
     // Your code here.
     return $validate;
 }
+add_filter( 'activitypub_validate_object', 'my_activitypub_validate_object_callback', 10, 4 );
 ```
 
 ## Parameters

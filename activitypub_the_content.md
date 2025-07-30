@@ -4,20 +4,11 @@ Filters the post content after it was transformed for ActivityPub.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_the_content',
-    'my_activitypub_the_content_callback',
-    10,
-    2
-);
-
-function my_activitypub_the_content_callback(
-    string $content,
-    WP_Post $post
-) {
+function my_activitypub_the_content_callback( string $content, WP_Post $post ) {
     // Your code here.
     return $content;
 }
+add_filter( 'activitypub_the_content', 'my_activitypub_the_content_callback', 10, 2 );
 ```
 
 ## Parameters

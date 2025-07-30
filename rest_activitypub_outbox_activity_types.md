@@ -4,15 +4,11 @@ Filters the list of activity types to include in the outbox.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'rest_activitypub_outbox_activity_types',
-    'my_rest_activitypub_outbox_activity_types_callback'
-);
-
 function my_rest_activitypub_outbox_activity_types_callback( Activitypub\string[] $activity_types ) {
     // Your code here.
     return $activity_types;
 }
+add_filter( 'rest_activitypub_outbox_activity_types', 'my_rest_activitypub_outbox_activity_types_callback' );
 ```
 
 ## Parameters

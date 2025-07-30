@@ -4,21 +4,11 @@ Filters the URL used for following an ActivityPub actor.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_interactions_follow_url',
-    'my_activitypub_interactions_follow_url_callback',
-    10,
-    3
-);
-
-function my_activitypub_interactions_follow_url_callback(
-    string $redirect_url,
-    string $uri,
-    array $object
-) {
+function my_activitypub_interactions_follow_url_callback( string $redirect_url, string $uri, array $object ) {
     // Your code here.
     return $redirect_url;
 }
+add_filter( 'activitypub_interactions_follow_url', 'my_activitypub_interactions_follow_url_callback', 10, 3 );
 ```
 
 ## Parameters

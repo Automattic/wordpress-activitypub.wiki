@@ -4,15 +4,11 @@ Filters the reply intent parameters.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_reply_intent_params',
-    'my_activitypub_reply_intent_params_callback'
-);
-
 function my_activitypub_reply_intent_params_callback( array $params ) {
     // Your code here.
     return $params;
 }
+add_filter( 'activitypub_reply_intent_params', 'my_activitypub_reply_intent_params_callback' );
 ```
 
 ## Parameters

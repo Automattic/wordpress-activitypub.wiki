@@ -4,21 +4,10 @@ ActivityPub inbox disallowed activity.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_rest_inbox_disallowed',
-    'my_activitypub_rest_inbox_disallowed_callback',
-    10,
-    4
-);
-
-function my_activitypub_rest_inbox_disallowed_callback(
-    array $data,
-    int $user_id = null,
-    string $type,
-    Activitypub\Activity|\WP_Error $activity
-) {
+function my_activitypub_rest_inbox_disallowed_callback( array $data, int $user_id = null, string $type, Activitypub\Activity|\WP_Error $activity ) {
     // Your code here.
 }
+add_action( 'activitypub_rest_inbox_disallowed', 'my_activitypub_rest_inbox_disallowed_callback', 10, 4 );
 ```
 
 ## Parameters

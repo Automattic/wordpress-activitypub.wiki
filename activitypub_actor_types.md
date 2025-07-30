@@ -4,15 +4,11 @@ Filters the actor types.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_actor_types',
-    'my_activitypub_actor_types_callback'
-);
-
 function my_activitypub_actor_types_callback( array $types ) {
     // Your code here.
     return $types;
 }
+add_filter( 'activitypub_actor_types', 'my_activitypub_actor_types_callback' );
 ```
 
 ## Parameters

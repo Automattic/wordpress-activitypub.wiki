@@ -4,15 +4,11 @@ Filter the config file path.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_surge_cache_config_file',
-    'my_activitypub_surge_cache_config_file_callback'
-);
-
 function my_activitypub_surge_cache_config_file_callback( string|false $config_file ) {
     // Your code here.
     return $config_file;
 }
+add_filter( 'activitypub_surge_cache_config_file', 'my_activitypub_surge_cache_config_file_callback' );
 ```
 
 ## Parameters

@@ -4,22 +4,11 @@ ActivityPub inbox action.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_inbox',
-    'my_activitypub_inbox_callback',
-    10,
-    4
-);
-
-function my_activitypub_inbox_callback(
-    array $data,
-    int $user_id = null,
-    string $type,
-    Activitypub\Activity|\WP_Error $activity
-) {
+function my_activitypub_inbox_callback( array $data, int $user_id = null, string $type, Activitypub\Activity|\WP_Error $activity ) {
     // Your code here.
     return $data;
 }
+add_filter( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 ```
 
 ## Parameters

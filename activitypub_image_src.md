@@ -7,15 +7,11 @@ determine the attachment ID.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_image_src',
-    'my_activitypub_image_src_callback'
-);
-
 function my_activitypub_image_src_callback( string $src ) {
     // Your code here.
     return $src;
 }
+add_filter( 'activitypub_image_src', 'my_activitypub_image_src_callback' );
 ```
 
 ## Parameters

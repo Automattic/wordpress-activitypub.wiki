@@ -4,15 +4,11 @@ Fires when a model actor is constructed.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_construct_model_actor',
-    'my_activitypub_construct_model_actor_callback'
-);
-
 function my_activitypub_construct_model_actor_callback( Activitypub\User $this ) {
     // Your code here.
     return $this;
 }
+add_filter( 'activitypub_construct_model_actor', 'my_activitypub_construct_model_actor_callback' );
 ```
 
 ## Parameters

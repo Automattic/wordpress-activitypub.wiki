@@ -4,20 +4,11 @@ Filter the attachment IDs for a comment.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_comment_attachment_ids',
-    'my_activitypub_comment_attachment_ids_callback',
-    10,
-    2
-);
-
-function my_activitypub_comment_attachment_ids_callback(
-    array $media,
-    WP_Comment $item
-) {
+function my_activitypub_comment_attachment_ids_callback( array $media, WP_Comment $item ) {
     // Your code here.
     return $media;
 }
+add_filter( 'activitypub_comment_attachment_ids', 'my_activitypub_comment_attachment_ids_callback', 10, 2 );
 ```
 
 ## Parameters

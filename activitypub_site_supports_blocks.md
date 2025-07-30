@@ -5,15 +5,11 @@ thus disabling blocks registered by the ActivityPub plugin.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_site_supports_blocks',
-    'my_activitypub_site_supports_blocks_callback'
-);
-
 function my_activitypub_site_supports_blocks_callback( Activitypub\boolean $supports_blocks ) {
     // Your code here.
     return $supports_blocks;
 }
+add_filter( 'activitypub_site_supports_blocks', 'my_activitypub_site_supports_blocks_callback' );
 ```
 
 ## Parameters

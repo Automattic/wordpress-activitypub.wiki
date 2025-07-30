@@ -4,15 +4,11 @@ Filters the activity types.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_activity_types',
-    'my_activitypub_activity_types_callback'
-);
-
 function my_activitypub_activity_types_callback( array $types ) {
     // Your code here.
     return $types;
 }
+add_filter( 'activitypub_activity_types', 'my_activitypub_activity_types_callback' );
 ```
 
 ## Parameters

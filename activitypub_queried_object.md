@@ -4,15 +4,11 @@ Filters the queried object.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_queried_object',
-    'my_activitypub_queried_object_callback'
-);
-
 function my_activitypub_queried_object_callback( WP_Term|\WP_Post_Type|\WP_Post|\WP_User|\WP_Comment $queried_object = null ) {
     // Your code here.
     return null;
 }
+add_filter( 'activitypub_queried_object', 'my_activitypub_queried_object_callback' );
 ```
 
 ## Parameters

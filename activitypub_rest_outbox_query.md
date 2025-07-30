@@ -6,20 +6,11 @@ Enables adding extra arguments or setting defaults for an outbox collection requ
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_outbox_query',
-    'my_activitypub_rest_outbox_query_callback',
-    10,
-    2
-);
-
-function my_activitypub_rest_outbox_query_callback(
-    array $args,
-    WP_REST_Request $request
-) {
+function my_activitypub_rest_outbox_query_callback( array $args, WP_REST_Request $request ) {
     // Your code here.
     return $args;
 }
+add_filter( 'activitypub_rest_outbox_query', 'my_activitypub_rest_outbox_query_callback', 10, 2 );
 ```
 
 ## Parameters

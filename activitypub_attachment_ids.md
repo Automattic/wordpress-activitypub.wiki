@@ -4,20 +4,11 @@ Filter the attachment IDs for a post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_attachment_ids',
-    'my_activitypub_attachment_ids_callback',
-    10,
-    2
-);
-
-function my_activitypub_attachment_ids_callback(
-    array $media,
-    WP_Post $item
-) {
+function my_activitypub_attachment_ids_callback( array $media, WP_Post $item ) {
     // Your code here.
     return $media;
 }
+add_filter( 'activitypub_attachment_ids', 'my_activitypub_attachment_ids_callback', 10, 2 );
 ```
 
 ## Parameters

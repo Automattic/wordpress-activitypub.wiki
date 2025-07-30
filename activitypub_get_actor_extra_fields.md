@@ -7,20 +7,11 @@ profile.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_actor_extra_fields',
-    'my_activitypub_get_actor_extra_fields_callback',
-    10,
-    2
-);
-
-function my_activitypub_get_actor_extra_fields_callback(
-    WP_Post[] $fields,
-    int $user_id
-) {
+function my_activitypub_get_actor_extra_fields_callback( WP_Post[] $fields, int $user_id ) {
     // Your code here.
     return $fields;
 }
+add_filter( 'activitypub_get_actor_extra_fields', 'my_activitypub_get_actor_extra_fields_callback', 10, 2 );
 ```
 
 ## Parameters

@@ -4,20 +4,11 @@ Filter the username before we do anything else.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_get_by_username',
-    'my_activitypub_pre_get_by_username_callback',
-    10,
-    2
-);
-
-function my_activitypub_pre_get_by_username_callback(
-    Activitypub\null $pre,
-    string $username
-) {
+function my_activitypub_pre_get_by_username_callback( Activitypub\null $pre, string $username ) {
     // Your code here.
     return $pre;
 }
+add_filter( 'activitypub_pre_get_by_username', 'my_activitypub_pre_get_by_username_callback', 10, 2 );
 ```
 
 ## Parameters

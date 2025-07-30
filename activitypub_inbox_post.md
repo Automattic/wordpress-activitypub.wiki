@@ -4,14 +4,10 @@ Fires after the ActivityPub inbox has been created and sent to the client.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_inbox_post',
-    'my_activitypub_inbox_post_callback'
-);
-
 function my_activitypub_inbox_post_callback() {
     // Your code here.
 }
+add_filter( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback' );
 ```
 
 ## Files

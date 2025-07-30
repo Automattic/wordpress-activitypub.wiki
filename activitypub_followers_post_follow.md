@@ -4,21 +4,10 @@ Fires after a new follower has been added.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_followers_post_follow',
-    'my_activitypub_followers_post_follow_callback',
-    10,
-    4
-);
-
-function my_activitypub_followers_post_follow_callback(
-    string $actor,
-    array $activity,
-    int $user_id,
-    \WP_Post|\WP_Error
-) {
+function my_activitypub_followers_post_follow_callback( string $actor, array $activity, int $user_id, \WP_Post|\WP_Error ) {
     // Your code here.
 }
+add_action( 'activitypub_followers_post_follow', 'my_activitypub_followers_post_follow_callback', 10, 4 );
 ```
 
 ## Parameters

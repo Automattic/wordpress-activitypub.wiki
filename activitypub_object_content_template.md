@@ -9,20 +9,11 @@ generation.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_object_content_template',
-    'my_activitypub_object_content_template_callback',
-    10,
-    2
-);
-
-function my_activitypub_object_content_template_callback(
-    string $template,
-    WP_Post $item
-) {
+function my_activitypub_object_content_template_callback( string $template, WP_Post $item ) {
     // Your code here.
     return $template;
 }
+add_filter( 'activitypub_object_content_template', 'my_activitypub_object_content_template_callback', 10, 2 );
 ```
 
 ## Parameters

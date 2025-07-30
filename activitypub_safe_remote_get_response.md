@@ -4,20 +4,11 @@ Action to save the response of the remote GET request.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_safe_remote_get_response',
-    'my_activitypub_safe_remote_get_response_callback',
-    10,
-    2
-);
-
-function my_activitypub_safe_remote_get_response_callback(
-    array|WP_Error $response,
-    string $url
-) {
+function my_activitypub_safe_remote_get_response_callback( array|WP_Error $response, string $url ) {
     // Your code here.
     return $response;
 }
+add_filter( 'activitypub_safe_remote_get_response', 'my_activitypub_safe_remote_get_response_callback', 10, 2 );
 ```
 
 ## Parameters

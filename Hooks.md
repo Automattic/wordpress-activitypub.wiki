@@ -221,6 +221,10 @@
 
 - [`activitypub_onboarding_steps`](activitypub_onboarding_steps)
 
+## following-list.php
+
+- [`activitypub_post_follow_form`](activitypub_post_follow_form) Action to add custom content after the follow form.
+
 ## functions.php
 
 - [`activitypub_activity_object_types`](activitypub_activity_object_types) Filters the activity object types.

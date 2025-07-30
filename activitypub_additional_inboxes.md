@@ -4,21 +4,11 @@ Filters the list of inboxes to send the Activity to.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_additional_inboxes',
-    'my_activitypub_additional_inboxes_callback',
-    10,
-    3
-);
-
-function my_activitypub_additional_inboxes_callback(
-    array $inboxes,
-    int $actor_id,
-    Activitypub\Activity $activity
-) {
+function my_activitypub_additional_inboxes_callback( array $inboxes, int $actor_id, Activitypub\Activity $activity ) {
     // Your code here.
     return $inboxes;
 }
+add_filter( 'activitypub_additional_inboxes', 'my_activitypub_additional_inboxes_callback', 10, 3 );
 ```
 
 ## Parameters

@@ -4,14 +4,10 @@ Fires after ActivityPub custom post types have been registered.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_after_register_post_type',
-    'my_activitypub_after_register_post_type_callback'
-);
-
 function my_activitypub_after_register_post_type_callback() {
     // Your code here.
 }
+add_filter( 'activitypub_after_register_post_type', 'my_activitypub_after_register_post_type_callback' );
 ```
 
 ## Files

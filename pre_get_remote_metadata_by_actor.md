@@ -9,20 +9,11 @@ Default false to continue with the remote request.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'pre_get_remote_metadata_by_actor',
-    'my_pre_get_remote_metadata_by_actor_callback',
-    10,
-    2
-);
-
-function my_pre_get_remote_metadata_by_actor_callback(
-    Activitypub\mixed $pre,
-    string $actor
-) {
+function my_pre_get_remote_metadata_by_actor_callback( Activitypub\mixed $pre, string $actor ) {
     // Your code here.
     return $pre;
 }
+add_filter( 'pre_get_remote_metadata_by_actor', 'my_pre_get_remote_metadata_by_actor_callback', 10, 2 );
 ```
 
 ## Parameters

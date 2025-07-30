@@ -4,22 +4,11 @@ Filter the array of the ActivityPub object.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_activity_object_array',
-    'my_activitypub_activity_object_array_callback',
-    10,
-    4
-);
-
-function my_activitypub_activity_object_array_callback(
-    array $array,
-    string $class,
-    string $id,
-    Activitypub\Generic_Object $object
-) {
+function my_activitypub_activity_object_array_callback( array $array, string $class, string $id, Activitypub\Generic_Object $object ) {
     // Your code here.
     return $array;
 }
+add_filter( 'activitypub_activity_object_array', 'my_activitypub_activity_object_array_callback', 10, 4 );
 ```
 
 ## Parameters

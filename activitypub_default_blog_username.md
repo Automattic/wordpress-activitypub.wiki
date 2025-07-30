@@ -8,15 +8,11 @@ without the 'www.' prefix.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_default_blog_username',
-    'my_activitypub_default_blog_username_callback'
-);
-
 function my_activitypub_default_blog_username_callback( $string_host_the_default_username ) {
     // Your code here.
     return $string_host_the_default_username;
 }
+add_filter( 'activitypub_default_blog_username', 'my_activitypub_default_blog_username_callback' );
 ```
 
 ## Parameters

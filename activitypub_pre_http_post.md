@@ -4,21 +4,11 @@ Fires before an HTTP POST request is made.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_http_post',
-    'my_activitypub_pre_http_post_callback',
-    10,
-    3
-);
-
-function my_activitypub_pre_http_post_callback(
-    string $url,
-    string $body,
-    int $user_id
-) {
+function my_activitypub_pre_http_post_callback( string $url, string $body, int $user_id ) {
     // Your code here.
     return $url;
 }
+add_filter( 'activitypub_pre_http_post', 'my_activitypub_pre_http_post_callback', 10, 3 );
 ```
 
 ## Parameters

@@ -24,21 +24,11 @@ return $transformer;
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_transformer',
-    'my_activitypub_transformer_callback',
-    10,
-    3
-);
-
-function my_activitypub_transformer_callback(
-    Activitypub\null|Base $transformer,
-    Activitypub\mixed $data,
-    string $object_class
-) {
+function my_activitypub_transformer_callback( Activitypub\null|Base $transformer, Activitypub\mixed $data, string $object_class ) {
     // Your code here.
     return $transformer;
 }
+add_filter( 'activitypub_transformer', 'my_activitypub_transformer_callback', 10, 3 );
 ```
 
 ## Parameters

@@ -4,15 +4,11 @@ Action triggered after the ActivityPub profile has been created and sent to the 
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_outbox_post',
-    'my_activitypub_rest_outbox_post_callback'
-);
-
 function my_activitypub_rest_outbox_post_callback( WP_REST_Request $request ) {
     // Your code here.
     return $request;
 }
+add_filter( 'activitypub_rest_outbox_post', 'my_activitypub_rest_outbox_post_callback' );
 ```
 
 ## Parameters

@@ -4,20 +4,11 @@ Filter the locale of the post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_locale',
-    'my_activitypub_locale_callback',
-    10,
-    2
-);
-
-function my_activitypub_locale_callback(
-    string $lang,
-    Activitypub\mixed $item
-) {
+function my_activitypub_locale_callback( string $lang, Activitypub\mixed $item ) {
     // Your code here.
     return $lang;
 }
+add_filter( 'activitypub_locale', 'my_activitypub_locale_callback', 10, 2 );
 ```
 
 ## Parameters

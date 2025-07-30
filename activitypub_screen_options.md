@@ -4,15 +4,11 @@ Filters Activitypub settings screen options.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_screen_options',
-    'my_activitypub_screen_options_callback'
-);
-
 function my_activitypub_screen_options_callback( Activitypub\string[] $screen_options ) {
     // Your code here.
     return $screen_options;
 }
+add_filter( 'activitypub_screen_options', 'my_activitypub_screen_options_callback' );
 ```
 
 ## Parameters

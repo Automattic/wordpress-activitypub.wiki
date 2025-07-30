@@ -4,21 +4,11 @@ Fires before a Follower is removed.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_followers_pre_remove_follower',
-    'my_activitypub_followers_pre_remove_follower_callback',
-    10,
-    3
-);
-
-function my_activitypub_followers_pre_remove_follower_callback(
-    WP_Post $post,
-    int $user_id,
-    Activitypub\Activity\Actor $actor
-) {
+function my_activitypub_followers_pre_remove_follower_callback( WP_Post $post, int $user_id, Activitypub\Activity\Actor $actor ) {
     // Your code here.
     return $post;
 }
+add_filter( 'activitypub_followers_pre_remove_follower', 'my_activitypub_followers_pre_remove_follower_callback', 10, 3 );
 ```
 
 ## Parameters

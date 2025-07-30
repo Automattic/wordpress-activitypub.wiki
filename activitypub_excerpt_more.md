@@ -4,15 +4,11 @@ Filters the excerpt more value.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_excerpt_more',
-    'my_activitypub_excerpt_more_callback'
-);
-
 function my_activitypub_excerpt_more_callback( string $excerpt_more ) {
     // Your code here.
     return $excerpt_more;
 }
+add_filter( 'activitypub_excerpt_more', 'my_activitypub_excerpt_more_callback' );
 ```
 
 ## Parameters

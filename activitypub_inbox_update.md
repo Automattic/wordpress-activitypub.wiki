@@ -4,21 +4,11 @@ Fires when a Create activity is received for an existing comment.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_inbox_update',
-    'my_activitypub_inbox_update_callback',
-    10,
-    3
-);
-
-function my_activitypub_inbox_update_callback(
-    array $activity,
-    int $user_id,
-    Activitypub\Activity\Activity $activity_object
-) {
+function my_activitypub_inbox_update_callback( array $activity, int $user_id, Activitypub\Activity\Activity $activity_object ) {
     // Your code here.
     return $activity;
 }
+add_filter( 'activitypub_inbox_update', 'my_activitypub_inbox_update_callback', 10, 3 );
 ```
 
 ## Parameters

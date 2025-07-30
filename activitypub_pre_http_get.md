@@ -4,15 +4,11 @@ Fires before an HTTP GET request is made.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_http_get',
-    'my_activitypub_pre_http_get_callback'
-);
-
 function my_activitypub_pre_http_get_callback( string $url ) {
     // Your code here.
     return $url;
 }
+add_filter( 'activitypub_pre_http_get', 'my_activitypub_pre_http_get_callback' );
 ```
 
 ## Parameters

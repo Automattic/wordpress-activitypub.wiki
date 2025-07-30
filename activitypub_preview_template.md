@@ -4,15 +4,11 @@ Filter the template used for the ActivityPub preview.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_preview_template',
-    'my_activitypub_preview_template_callback'
-);
-
 function my_activitypub_preview_template_callback( string $activitypub_template ) {
     // Your code here.
     return $activitypub_template;
 }
+add_filter( 'activitypub_preview_template', 'my_activitypub_preview_template_callback' );
 ```
 
 ## Parameters

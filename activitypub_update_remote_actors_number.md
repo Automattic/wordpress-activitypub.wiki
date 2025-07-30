@@ -4,15 +4,11 @@ Filter the number of remote Actors to update.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_update_remote_actors_number',
-    'my_activitypub_update_remote_actors_number_callback'
-);
-
 function my_activitypub_update_remote_actors_number_callback( int $number ) {
     // Your code here.
     return $number;
 }
+add_filter( 'activitypub_update_remote_actors_number', 'my_activitypub_update_remote_actors_number_callback' );
 ```
 
 ## Parameters

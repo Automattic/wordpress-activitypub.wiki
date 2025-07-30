@@ -4,21 +4,11 @@ Filter the image URL returned for each post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_image',
-    'my_activitypub_get_image_callback',
-    10,
-    3
-);
-
-function my_activitypub_get_image_callback(
-    array|false $thumbnail,
-    int $id,
-    string
-) {
+function my_activitypub_get_image_callback( array|false $thumbnail, int $id, string ) {
     // Your code here.
     return $thumbnail;
 }
+add_filter( 'activitypub_get_image', 'my_activitypub_get_image_callback', 10, 3 );
 ```
 
 ## Parameters

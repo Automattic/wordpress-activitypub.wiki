@@ -4,15 +4,11 @@ Fires before an ActivityPub object is generated and sent to the client.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_json_pre',
-    'my_activitypub_json_pre_callback'
-);
-
 function my_activitypub_json_pre_callback( object $object ) {
     // Your code here.
     return $object;
 }
+add_filter( 'activitypub_json_pre', 'my_activitypub_json_pre_callback' );
 ```
 
 ## Parameters

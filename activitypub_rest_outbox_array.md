@@ -4,20 +4,11 @@ Filter the ActivityPub outbox array.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_outbox_array',
-    'my_activitypub_rest_outbox_array_callback',
-    10,
-    2
-);
-
-function my_activitypub_rest_outbox_array_callback(
-    array $response,
-    WP_REST_Request $request
-) {
+function my_activitypub_rest_outbox_array_callback( array $response, WP_REST_Request $request ) {
     // Your code here.
     return $response;
 }
+add_filter( 'activitypub_rest_outbox_array', 'my_activitypub_rest_outbox_array_callback', 10, 2 );
 ```
 
 ## Parameters

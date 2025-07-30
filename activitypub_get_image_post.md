@@ -4,20 +4,11 @@ Hook into the image retrieval process. After image retrieval.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_image_post',
-    'my_activitypub_get_image_post_callback',
-    10,
-    2
-);
-
-function my_activitypub_get_image_post_callback(
-    int $id,
-    string
-) {
+function my_activitypub_get_image_post_callback( int $id, string ) {
     // Your code here.
     return $id;
 }
+add_filter( 'activitypub_get_image_post', 'my_activitypub_get_image_post_callback', 10, 2 );
 ```
 
 ## Parameters

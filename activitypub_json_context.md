@@ -8,15 +8,11 @@ in the ActivityPub JSON objects.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_json_context',
-    'my_activitypub_json_context_callback'
-);
-
 function my_activitypub_json_context_callback( array $context ) {
     // Your code here.
     return $context;
 }
+add_filter( 'activitypub_json_context', 'my_activitypub_json_context_callback' );
 ```
 
 ## Parameters

@@ -4,20 +4,11 @@ Filters the content of an extra field.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_extra_field_content',
-    'my_activitypub_extra_field_content_callback',
-    10,
-    2
-);
-
-function my_activitypub_extra_field_content_callback(
-    string $content,
-    WP_Post $post
-) {
+function my_activitypub_extra_field_content_callback( string $content, WP_Post $post ) {
     // Your code here.
     return $content;
 }
+add_filter( 'activitypub_extra_field_content', 'my_activitypub_extra_field_content_callback', 10, 2 );
 ```
 
 ## Parameters

@@ -4,14 +4,10 @@ Action triggered prior to the ActivityPub profile being created and sent to the 
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_users_pre',
-    'my_activitypub_rest_users_pre_callback'
-);
-
 function my_activitypub_rest_users_pre_callback() {
     // Your code here.
 }
+add_filter( 'activitypub_rest_users_pre', 'my_activitypub_rest_users_pre_callback' );
 ```
 
 ## Files

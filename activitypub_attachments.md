@@ -4,20 +4,11 @@ Filter the attachments for a post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_attachments',
-    'my_activitypub_attachments_callback',
-    10,
-    2
-);
-
-function my_activitypub_attachments_callback(
-    array $attachments,
-    WP_Post $item
-) {
+function my_activitypub_attachments_callback( array $attachments, WP_Post $item ) {
     // Your code here.
     return $attachments;
 }
+add_filter( 'activitypub_attachments', 'my_activitypub_attachments_callback', 10, 2 );
 ```
 
 ## Parameters

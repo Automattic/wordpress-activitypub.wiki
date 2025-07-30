@@ -1,21 +1,11 @@
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_send_activity',
-    'my_activitypub_send_activity_callback',
-    10,
-    3
-);
-
-function my_activitypub_send_activity_callback(
-    $ID,
-    self::$batch_size,
-    $get_post_meta_phpcs_ignore
-) {
+function my_activitypub_send_activity_callback( $ID, self::$batch_size, $get_post_meta_phpcs_ignore ) {
     // Your code here.
     return $ID;
 }
+add_filter( 'activitypub_send_activity', 'my_activitypub_send_activity_callback', 10, 3 );
 ```
 
 ## Parameters

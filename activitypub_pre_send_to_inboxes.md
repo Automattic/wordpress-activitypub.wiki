@@ -4,21 +4,11 @@ Fires before sending an Activity to inboxes.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_send_to_inboxes',
-    'my_activitypub_pre_send_to_inboxes_callback',
-    10,
-    3
-);
-
-function my_activitypub_pre_send_to_inboxes_callback(
-    string $json,
-    array $inboxes,
-    int $outbox_item_id
-) {
+function my_activitypub_pre_send_to_inboxes_callback( string $json, array $inboxes, int $outbox_item_id ) {
     // Your code here.
     return $json;
 }
+add_filter( 'activitypub_pre_send_to_inboxes', 'my_activitypub_pre_send_to_inboxes_callback', 10, 3 );
 ```
 
 ## Parameters

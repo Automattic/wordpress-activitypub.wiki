@@ -8,20 +8,11 @@ Filters the visibility of a post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_content_visibility',
-    'my_activitypub_content_visibility_callback',
-    10,
-    2
-);
-
-function my_activitypub_content_visibility_callback(
-    string $_visibility,
-    WP_Post $post
-) {
+function my_activitypub_content_visibility_callback( string $_visibility, WP_Post $post ) {
     // Your code here.
     return $_visibility;
 }
+add_filter( 'activitypub_content_visibility', 'my_activitypub_content_visibility_callback', 10, 2 );
 ```
 
 ## Parameters

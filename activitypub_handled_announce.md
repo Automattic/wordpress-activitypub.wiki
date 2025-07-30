@@ -4,21 +4,10 @@ Fires after an Announce has been saved.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_handled_announce',
-    'my_activitypub_handled_announce_callback',
-    10,
-    4
-);
-
-function my_activitypub_handled_announce_callback(
-    array $activity,
-    int $user_id,
-    Activitypub\mixed $state,
-    Activitypub\mixed $reaction
-) {
+function my_activitypub_handled_announce_callback( array $activity, int $user_id, Activitypub\mixed $state, Activitypub\mixed $reaction ) {
     // Your code here.
 }
+add_action( 'activitypub_handled_announce', 'my_activitypub_handled_announce_callback', 10, 4 );
 ```
 
 ## Parameters

@@ -4,14 +4,10 @@ Register additional handlers.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_register_handlers',
-    'my_activitypub_register_handlers_callback'
-);
-
 function my_activitypub_register_handlers_callback() {
     // Your code here.
 }
+add_action( 'activitypub_register_handlers', 'my_activitypub_register_handlers_callback' );
 ```
 
 ## Files

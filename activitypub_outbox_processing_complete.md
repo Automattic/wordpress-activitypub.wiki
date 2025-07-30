@@ -4,24 +4,11 @@ Fires when the followers are complete.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_outbox_processing_complete',
-    'my_activitypub_outbox_processing_complete_callback',
-    10,
-    6
-);
-
-function my_activitypub_outbox_processing_complete_callback(
-    array $inboxes,
-    string $json,
-    int $actor_id,
-    int $outbox_item_id,
-    int $batch_size,
-    int $offset
-) {
+function my_activitypub_outbox_processing_complete_callback( array $inboxes, string $json, int $actor_id, int $outbox_item_id, int $batch_size, int $offset ) {
     // Your code here.
     return $inboxes;
 }
+add_filter( 'activitypub_outbox_processing_complete', 'my_activitypub_outbox_processing_complete_callback', 10, 6 );
 ```
 
 ## Parameters

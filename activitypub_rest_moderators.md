@@ -4,15 +4,11 @@ Filter the list of moderators.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_moderators',
-    'my_activitypub_rest_moderators_callback'
-);
-
 function my_activitypub_rest_moderators_callback( array $actors ) {
     // Your code here.
     return $actors;
 }
+add_filter( 'activitypub_rest_moderators', 'my_activitypub_rest_moderators_callback' );
 ```
 
 ## Parameters

@@ -6,15 +6,11 @@ Example: if a plugin adds a filter to `the_content` to add a button to the end o
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_before_get_content',
-    'my_activitypub_before_get_content_callback'
-);
-
 function my_activitypub_before_get_content_callback( WP_Post $post ) {
     // Your code here.
     return $post;
 }
+add_filter( 'activitypub_before_get_content', 'my_activitypub_before_get_content_callback' );
 ```
 
 ## Parameters

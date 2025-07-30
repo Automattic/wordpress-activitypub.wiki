@@ -4,20 +4,10 @@ Fires after an "Undo" activity has been handled.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_handled_undo',
-    'my_activitypub_handled_undo_callback',
-    10,
-    3
-);
-
-function my_activitypub_handled_undo_callback(
-    array $activity,
-    int $user_id = null,
-    Activitypub\mixed $state
-) {
+function my_activitypub_handled_undo_callback( array $activity, int $user_id = null, Activitypub\mixed $state ) {
     // Your code here.
 }
+add_action( 'activitypub_handled_undo', 'my_activitypub_handled_undo_callback', 10, 3 );
 ```
 
 ## Parameters

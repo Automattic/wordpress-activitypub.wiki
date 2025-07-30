@@ -4,15 +4,11 @@ Filter whether the blog is public.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_is_blog_public',
-    'my_activitypub_is_blog_public_callback'
-);
-
 function my_activitypub_is_blog_public_callback( bool $public ) {
     // Your code here.
     return $public;
 }
+add_filter( 'activitypub_is_blog_public', 'my_activitypub_is_blog_public_callback' );
 ```
 
 ## Parameters

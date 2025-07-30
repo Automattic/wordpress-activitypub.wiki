@@ -4,20 +4,11 @@ Allow plugins to get the federation state of a WordPress object.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_wp_object_state',
-    'my_activitypub_get_wp_object_state_callback',
-    10,
-    2
-);
-
-function my_activitypub_get_wp_object_state_callback(
-    Activitypub\false $state,
-    WP_Comment|\WP_Post $wp_object
-) {
+function my_activitypub_get_wp_object_state_callback( Activitypub\false $state, WP_Comment|\WP_Post $wp_object ) {
     // Your code here.
     return $state;
 }
+add_filter( 'activitypub_get_wp_object_state', 'my_activitypub_get_wp_object_state_callback', 10, 2 );
 ```
 
 ## Parameters
