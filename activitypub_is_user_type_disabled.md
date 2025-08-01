@@ -4,6 +4,13 @@ Allow plugins to disable user types for ActivityPub.
 ## Auto-generated Example
 
 ```php
+/**
+ * Allow plugins to disable user types for ActivityPub.
+ *
+ * @param Activitypub\boolean $disabled 
+ * @param string              $type 
+ * @return Activitypub\boolean The filtered value.
+ */
 function my_activitypub_is_user_type_disabled_callback( Activitypub\boolean $disabled, string $type ) {
     // Your code here.
     return $disabled;

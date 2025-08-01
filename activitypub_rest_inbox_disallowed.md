@@ -4,6 +4,14 @@ ActivityPub inbox disallowed activity.
 ## Auto-generated Example
 
 ```php
+/**
+ * ActivityPub inbox disallowed activity.
+ *
+ * @param array                          $data 
+ * @param int                            $user_id 
+ * @param string                         $type 
+ * @param Activitypub\Activity|\WP_Error $activity 
+ */
 function my_activitypub_rest_inbox_disallowed_callback( array $data, int $user_id = null, string $type, Activitypub\Activity|\WP_Error $activity ) {
     // Your code here.
 }
@@ -19,12 +27,17 @@ add_action( 'activitypub_rest_inbox_disallowed', 'my_activitypub_rest_inbox_disa
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:147](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L147)
+- [includes/rest/class-inbox-controller.php:150](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L150)
 ```php
 do_action( 'activitypub_rest_inbox_disallowed', $data, null, $type, $activity )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:189](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L189)
+- [includes/rest/class-inbox-controller.php:175](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L175)
+```php
+\do_action( 'activitypub_rest_inbox_disallowed', $data, $actor->get__id(), $type, $activity )
+```
+
+- [includes/rest/class-actors-inbox-controller.php:191](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L191)
 ```php
 do_action( 'activitypub_rest_inbox_disallowed', $data, $user->get__id(), $type, $activity )
 ```

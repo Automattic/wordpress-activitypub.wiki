@@ -4,6 +4,14 @@ Filter the image URL returned for each post.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the image URL returned for each post.
+ *
+ * @param array|false $thumbnail 
+ * @param int         $id 
+ * @param mixed $string 
+ * @return array|false The filtered value.
+ */
 function my_activitypub_get_image_callback( array|false $thumbnail, int $id, string ) {
     // Your code here.
     return $thumbnail;

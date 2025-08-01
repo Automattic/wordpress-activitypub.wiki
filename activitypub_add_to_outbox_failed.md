@@ -4,6 +4,16 @@ Action triggered when adding an object to the outbox fails.
 ## Auto-generated Example
 
 ```php
+/**
+ * Action triggered when adding an object to the outbox fails.
+ *
+ * @param WP_Error          $activity 
+ * @param Activitypub\mixed $data 
+ * @param string            $activity_type 
+ * @param int               $user_id 
+ * @param string            $content_visibility 
+ * @return WP_Error The filtered value.
+ */
 function my_activitypub_add_to_outbox_failed_callback( WP_Error $activity, Activitypub\mixed $data, string $activity_type = null, int $user_id, string $content_visibility ) {
     // Your code here.
     return $activity;

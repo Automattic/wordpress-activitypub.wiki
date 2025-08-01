@@ -7,6 +7,16 @@ certain Activity-Types, like "Delete".
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter to defer signature verification.
+ * 
+ * Skip signature verification for debugging purposes or to reduce load for
+ * certain Activity-Types, like "Delete".
+ *
+ * @param bool            $defer 
+ * @param WP_REST_Request $request 
+ * @return bool Whether to defer signature verification.
+ */
 function my_activitypub_defer_signature_verification_callback( bool $defer, WP_REST_Request $request ) {
     // Your code here.
     return $defer;

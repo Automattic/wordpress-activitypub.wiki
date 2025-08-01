@@ -4,6 +4,14 @@ Filters the URL used for following an ActivityPub actor.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the URL used for following an ActivityPub actor.
+ *
+ * @param string $redirect_url 
+ * @param string $uri 
+ * @param array  $object 
+ * @return string The filtered value.
+ */
 function my_activitypub_interactions_follow_url_callback( string $redirect_url, string $uri, array $object ) {
     // Your code here.
     return $redirect_url;

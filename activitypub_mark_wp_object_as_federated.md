@@ -4,6 +4,12 @@ Allow plugins to mark WordPress objects as federated.
 ## Auto-generated Example
 
 ```php
+/**
+ * Allow plugins to mark WordPress objects as federated.
+ *
+ * @param WP_Comment|\WP_Post $wp_object 
+ * @return WP_Comment|\WP_Post The filtered value.
+ */
 function my_activitypub_mark_wp_object_as_federated_callback( WP_Comment|\WP_Post $wp_object ) {
     // Your code here.
     return $wp_object;

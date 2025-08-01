@@ -4,6 +4,13 @@ Filters the post content after it was transformed for ActivityPub.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the post content after it was transformed for ActivityPub.
+ *
+ * @param string  $content 
+ * @param WP_Post $post 
+ * @return string The filtered content of the comment.
+ */
 function my_activitypub_the_content_callback( string $content, WP_Post $post ) {
     // Your code here.
     return $content;

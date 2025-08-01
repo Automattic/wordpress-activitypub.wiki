@@ -4,6 +4,15 @@ ActivityPub inbox action.
 ## Auto-generated Example
 
 ```php
+/**
+ * ActivityPub inbox action.
+ *
+ * @param array                          $data 
+ * @param int                            $user_id 
+ * @param string                         $type 
+ * @param Activitypub\Activity|\WP_Error $activity 
+ * @return array The filtered value.
+ */
 function my_activitypub_inbox_callback( array $data, int $user_id = null, string $type, Activitypub\Activity|\WP_Error $activity ) {
     // Your code here.
     return $data;
@@ -25,12 +34,12 @@ add_filter( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 \do_action( 'activitypub_inbox', $object, $user_id, $type, $activity )
 ```
 
-- [includes/rest/class-inbox-controller.php:170](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L170)
+- [includes/rest/class-inbox-controller.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L187)
 ```php
 \do_action( 'activitypub_inbox', $data, $actor->get__id(), $type, $activity )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:199](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L199)
+- [includes/rest/class-actors-inbox-controller.php:201](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L201)
 ```php
 \do_action( 'activitypub_inbox', $data, $user->get__id(), $type, $activity )
 ```

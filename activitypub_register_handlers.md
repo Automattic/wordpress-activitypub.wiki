@@ -4,6 +4,9 @@ Register additional handlers.
 ## Auto-generated Example
 
 ```php
+/**
+ * Register additional handlers.
+ */
 function my_activitypub_register_handlers_callback() {
     // Your code here.
 }

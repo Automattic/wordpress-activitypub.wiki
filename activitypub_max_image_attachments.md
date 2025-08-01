@@ -8,6 +8,17 @@ ActivityPub post. The name is maintained for backwards compatibility.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the maximum number of media attachments allowed in a post.
+ * 
+ * Despite the name suggesting only images, this filter controls the maximum number
+ * of all media attachments (images, audio, and video) that can be included in an
+ * ActivityPub post. The name is maintained for backwards compatibility.
+ *
+ * @param int        $max_media 
+ * @param WP_Comment $item 
+ * @return int The filtered value.
+ */
 function my_activitypub_max_image_attachments_callback( int $max_media, WP_Comment $item = null ) {
     // Your code here.
     return $max_media;

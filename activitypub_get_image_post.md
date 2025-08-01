@@ -4,6 +4,13 @@ Hook into the image retrieval process. After image retrieval.
 ## Auto-generated Example
 
 ```php
+/**
+ * Hook into the image retrieval process. After image retrieval.
+ *
+ * @param int $id 
+ * @param mixed $string 
+ * @return int The filtered value.
+ */
 function my_activitypub_get_image_post_callback( int $id, string ) {
     // Your code here.
     return $id;

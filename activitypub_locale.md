@@ -4,6 +4,13 @@ Filter the locale of the post.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the locale of the post.
+ *
+ * @param string            $lang 
+ * @param Activitypub\mixed $item 
+ * @return string The filtered locale of the post.
+ */
 function my_activitypub_locale_callback( string $lang, Activitypub\mixed $item ) {
     // Your code here.
     return $lang;

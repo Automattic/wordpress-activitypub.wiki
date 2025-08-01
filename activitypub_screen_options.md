@@ -4,6 +4,12 @@ Filters Activitypub settings screen options.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters Activitypub settings screen options.
+ *
+ * @param Activitypub\string[] $screen_options 
+ * @return Activitypub\string[] The filtered value.
+ */
 function my_activitypub_screen_options_callback( Activitypub\string[] $screen_options ) {
     // Your code here.
     return $screen_options;

@@ -4,6 +4,13 @@ Filter the attachments for a comment.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the attachments for a comment.
+ *
+ * @param array      $attachments 
+ * @param WP_Comment $item 
+ * @return array The filtered attachments.
+ */
 function my_activitypub_comment_attachments_callback( array $attachments, WP_Comment $item ) {
     // Your code here.
     return $attachments;

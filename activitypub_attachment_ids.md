@@ -4,6 +4,13 @@ Filter the attachment IDs for a post.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the attachment IDs for a post.
+ *
+ * @param array   $media 
+ * @param WP_Post $item 
+ * @return array The filtered attachment IDs.
+ */
 function my_activitypub_attachment_ids_callback( array $media, WP_Post $item ) {
     // Your code here.
     return $media;

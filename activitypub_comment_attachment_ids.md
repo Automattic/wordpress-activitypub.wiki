@@ -4,6 +4,13 @@ Filter the attachment IDs for a comment.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the attachment IDs for a comment.
+ *
+ * @param array      $media 
+ * @param WP_Comment $item 
+ * @return array The filtered attachment IDs.
+ */
 function my_activitypub_comment_attachment_ids_callback( array $media, WP_Comment $item ) {
     // Your code here.
     return $media;

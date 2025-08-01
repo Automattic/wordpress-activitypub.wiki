@@ -4,6 +4,13 @@ Allow plugins to disable posts for ActivityPub.
 ## Auto-generated Example
 
 ```php
+/**
+ * Allow plugins to disable posts for ActivityPub.
+ *
+ * @param Activitypub\boolean $disabled 
+ * @param WP_Post             $post 
+ * @return Activitypub\boolean The filtered value.
+ */
 function my_activitypub_is_post_disabled_callback( Activitypub\boolean $disabled, WP_Post $post ) {
     // Your code here.
     return $disabled;

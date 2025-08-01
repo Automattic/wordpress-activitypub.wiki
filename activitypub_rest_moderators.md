@@ -4,6 +4,12 @@ Filter the list of moderators.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the list of moderators.
+ *
+ * @param array $actors 
+ * @return array The filtered value.
+ */
 function my_activitypub_rest_moderators_callback( array $actors ) {
     // Your code here.
     return $actors;

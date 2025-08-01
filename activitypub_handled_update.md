@@ -4,6 +4,15 @@ Fires after an Update activity has been handled.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires after an Update activity has been handled.
+ *
+ * @param array            $activity 
+ * @param Activitypub\null $user 
+ * @param int|array        $state 
+ * @param WP_Comment       $reaction 
+ * @return array The filtered value.
+ */
 function my_activitypub_handled_update_callback( array $activity, Activitypub\null $user, int|array $state, WP_Comment $reaction = null ) {
     // Your code here.
     return $activity;

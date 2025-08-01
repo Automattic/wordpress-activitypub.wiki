@@ -4,6 +4,12 @@ Early filter to allow plugins to set the upload base URL.
 ## Auto-generated Example
 
 ```php
+/**
+ * Early filter to allow plugins to set the upload base URL.
+ *
+ * @param string|false $maybe_upload_dir 
+ * @return string|false The filtered value.
+ */
 function my_pre_activitypub_get_upload_baseurl_callback( string|false $maybe_upload_dir ) {
     // Your code here.
     return $maybe_upload_dir;

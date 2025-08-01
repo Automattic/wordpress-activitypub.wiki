@@ -4,6 +4,11 @@ Fires at the bottom of the new mention emails.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires at the bottom of the new mention emails.
+ *
+ * @param array $args 
+ */
 function my_activitypub_new_mention_email_callback( array $args ) {
     // Your code here.
 }

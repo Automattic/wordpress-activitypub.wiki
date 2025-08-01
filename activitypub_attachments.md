@@ -4,6 +4,13 @@ Filter the attachments for a post.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the attachments for a post.
+ *
+ * @param array   $attachments 
+ * @param WP_Post $item 
+ * @return array The filtered attachments.
+ */
 function my_activitypub_attachments_callback( array $attachments, WP_Post $item ) {
     // Your code here.
     return $attachments;

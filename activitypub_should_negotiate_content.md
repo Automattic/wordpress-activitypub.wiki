@@ -4,6 +4,12 @@ Filters whether content negotiation should be forced.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters whether content negotiation should be forced.
+ *
+ * @param bool $return 
+ * @return bool The filtered value.
+ */
 function my_activitypub_should_negotiate_content_callback( bool $return ) {
     // Your code here.
     return $return;

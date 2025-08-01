@@ -4,6 +4,14 @@ Fires after a Like has been handled.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires after a Like has been handled.
+ *
+ * @param array             $like 
+ * @param int               $user_id 
+ * @param Activitypub\mixed $state 
+ * @param Activitypub\mixed $reaction 
+ */
 function my_activitypub_handled_like_callback( array $like, int $user_id, Activitypub\mixed $state, Activitypub\mixed $reaction ) {
     // Your code here.
 }

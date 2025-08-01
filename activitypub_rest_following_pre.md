@@ -4,6 +4,10 @@ Action triggered prior to the ActivityPub profile being created and sent to the 
 ## Auto-generated Example
 
 ```php
+/**
+ * Action triggered prior to the ActivityPub profile being created and sent to the client.
+ * @return mixed The filtered value.
+ */
 function my_activitypub_rest_following_pre_callback() {
     // Your code here.
 }

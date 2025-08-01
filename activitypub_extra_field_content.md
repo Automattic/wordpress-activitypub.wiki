@@ -4,6 +4,13 @@ Filters the content of an extra field.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the content of an extra field.
+ *
+ * @param string  $content 
+ * @param WP_Post $post 
+ * @return string The filtered value.
+ */
 function my_activitypub_extra_field_content_callback( string $content, WP_Post $post ) {
     // Your code here.
     return $content;

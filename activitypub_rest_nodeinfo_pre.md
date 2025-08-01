@@ -4,6 +4,12 @@ Fires before the NodeInfo data is created and sent to the client.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires before the NodeInfo data is created and sent to the client.
+ *
+ * @param string $version 
+ * @return string The filtered value.
+ */
 function my_activitypub_rest_nodeinfo_pre_callback( string $version ) {
     // Your code here.
     return $version;

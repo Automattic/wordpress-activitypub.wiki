@@ -4,6 +4,13 @@ Filter the attachment for a post.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the attachment for a post.
+ *
+ * @param array $attachment 
+ * @param int   $id 
+ * @return array The filtered attachment.
+ */
 function my_activitypub_attachment_callback( array $attachment, int $id ) {
     // Your code here.
     return $attachment;

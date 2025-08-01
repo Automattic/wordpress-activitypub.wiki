@@ -4,6 +4,14 @@ Filters the list of inboxes to send the Activity to.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the list of inboxes to send the Activity to.
+ *
+ * @param array                $inboxes 
+ * @param int                  $actor_id 
+ * @param Activitypub\Activity $activity 
+ * @return array The filtered value.
+ */
 function my_activitypub_additional_inboxes_callback( array $inboxes, int $actor_id, Activitypub\Activity $activity ) {
     // Your code here.
     return $inboxes;

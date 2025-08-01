@@ -4,6 +4,14 @@ Fires when a Create activity is received for an existing comment.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires when a Create activity is received for an existing comment.
+ *
+ * @param array                         $activity 
+ * @param int                           $user_id 
+ * @param Activitypub\Activity\Activity $activity_object 
+ * @return array The filtered value.
+ */
 function my_activitypub_inbox_update_callback( array $activity, int $user_id, Activitypub\Activity\Activity $activity_object ) {
     // Your code here.
     return $activity;

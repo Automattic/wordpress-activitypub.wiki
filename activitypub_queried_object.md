@@ -4,6 +4,12 @@ Filters the queried object.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the queried object.
+ *
+ * @param WP_Term|\WP_Post_Type|\WP_Post|\WP_User|\WP_Comment $queried_object 
+ * @return WP_Term|\WP_Post_Type|\WP_Post|\WP_User|\WP_Comment The filtered value.
+ */
 function my_activitypub_queried_object_callback( WP_Term|\WP_Post_Type|\WP_Post|\WP_User|\WP_Comment $queried_object = null ) {
     // Your code here.
     return null;

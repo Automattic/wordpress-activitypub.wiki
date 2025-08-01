@@ -4,6 +4,16 @@ Fires after an Activity has been sent to an inbox.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires after an Activity has been sent to an inbox.
+ *
+ * @param array  $result 
+ * @param string $inbox 
+ * @param string $json 
+ * @param int    $actor_id 
+ * @param int    $outbox_item_id 
+ * @return array The filtered value.
+ */
 function my_activitypub_sent_to_inbox_callback( array $result, string $inbox, string $json, int $actor_id, int $outbox_item_id ) {
     // Your code here.
     return $result;

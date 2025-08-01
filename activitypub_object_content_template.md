@@ -9,6 +9,18 @@ generation.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the template used to generate ActivityPub object content.
+ * 
+ * This filter allows developers to modify the template that determines how post
+ * content is formatted in ActivityPub objects. The template can include special
+ * shortcodes like [ap_title] and [ap_content] that are processed during content
+ * generation.
+ *
+ * @param string  $template 
+ * @param WP_Post $item 
+ * @return string The filtered value.
+ */
 function my_activitypub_object_content_template_callback( string $template, WP_Post $item ) {
     // Your code here.
     return $template;

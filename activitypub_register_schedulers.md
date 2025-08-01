@@ -4,6 +4,9 @@ Register additional schedulers.
 ## Auto-generated Example
 
 ```php
+/**
+ * Register additional schedulers.
+ */
 function my_activitypub_register_schedulers_callback() {
     // Your code here.
 }

@@ -7,6 +7,16 @@ profile.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the extra fields for an ActivityPub actor.
+ * 
+ * This filter allows developers to modify or add custom fields to an actor's
+ * profile.
+ *
+ * @param WP_Post[] $fields 
+ * @param int       $user_id 
+ * @return WP_Post[] The filtered value.
+ */
 function my_activitypub_get_actor_extra_fields_callback( WP_Post[] $fields, int $user_id ) {
     // Your code here.
     return $fields;

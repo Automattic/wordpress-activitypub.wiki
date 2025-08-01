@@ -4,6 +4,11 @@ Fires at the bottom of the new direct message emails.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires at the bottom of the new direct message emails.
+ *
+ * @param array $args 
+ */
 function my_activitypub_new_dm_email_callback( array $args ) {
     // Your code here.
 }

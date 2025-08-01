@@ -4,6 +4,14 @@ Fires before an HTTP POST request is made.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires before an HTTP POST request is made.
+ *
+ * @param string $url 
+ * @param string $body 
+ * @param int    $user_id 
+ * @return string The filtered value.
+ */
 function my_activitypub_pre_http_post_callback( string $url, string $body, int $user_id ) {
     // Your code here.
     return $url;

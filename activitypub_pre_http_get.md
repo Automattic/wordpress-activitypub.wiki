@@ -4,6 +4,12 @@ Fires before an HTTP GET request is made.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires before an HTTP GET request is made.
+ *
+ * @param string $url 
+ * @return string The filtered value.
+ */
 function my_activitypub_pre_http_get_callback( string $url ) {
     // Your code here.
     return $url;

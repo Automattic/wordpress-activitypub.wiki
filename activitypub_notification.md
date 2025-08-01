@@ -4,6 +4,11 @@ Action to send ActivityPub notifications.
 ## Auto-generated Example
 
 ```php
+/**
+ * Action to send ActivityPub notifications.
+ *
+ * @param Activitypub\Notification $instance 
+ */
 function my_activitypub_notification_callback( Activitypub\Notification $instance ) {
     // Your code here.
 }

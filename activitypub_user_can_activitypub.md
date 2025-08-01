@@ -4,6 +4,13 @@ Allow plugins to enable/disable users for ActivityPub.
 ## Auto-generated Example
 
 ```php
+/**
+ * Allow plugins to enable/disable users for ActivityPub.
+ *
+ * @param Activitypub\boolean $enabled 
+ * @param int                 $user_id 
+ * @return Activitypub\boolean The filtered value.
+ */
 function my_activitypub_user_can_activitypub_callback( Activitypub\boolean $enabled, int $user_id ) {
     // Your code here.
     return $enabled;

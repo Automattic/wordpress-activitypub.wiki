@@ -4,6 +4,12 @@ Action triggered prior to the ActivityPub profile being created and sent to the 
 ## Auto-generated Example
 
 ```php
+/**
+ * Action triggered prior to the ActivityPub profile being created and sent to the client.
+ *
+ * @param WP_REST_Request $request 
+ * @return WP_REST_Request The filtered value.
+ */
 function my_activitypub_rest_outbox_pre_callback( WP_REST_Request $request ) {
     // Your code here.
     return $request;

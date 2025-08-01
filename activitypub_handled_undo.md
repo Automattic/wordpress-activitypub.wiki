@@ -4,6 +4,13 @@ Fires after an "Undo" activity has been handled.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires after an "Undo" activity has been handled.
+ *
+ * @param array             $activity 
+ * @param int               $user_id 
+ * @param Activitypub\mixed $state 
+ */
 function my_activitypub_handled_undo_callback( array $activity, int $user_id = null, Activitypub\mixed $state ) {
     // Your code here.
 }

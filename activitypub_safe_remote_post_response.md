@@ -4,6 +4,15 @@ Action to save the response of the remote POST request.
 ## Auto-generated Example
 
 ```php
+/**
+ * Action to save the response of the remote POST request.
+ *
+ * @param array|WP_Error $response 
+ * @param string         $url 
+ * @param string         $body 
+ * @param int            $user_id 
+ * @return array|WP_Error The filtered value.
+ */
 function my_activitypub_safe_remote_post_response_callback( array|WP_Error $response, string $url, string $body, int $user_id ) {
     // Your code here.
     return $response;

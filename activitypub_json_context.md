@@ -8,6 +8,16 @@ in the ActivityPub JSON objects.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the ActivityPub JSON-LD context.
+ * 
+ * This filter allows developers to modify or extend the JSON-LD context used
+ * in ActivityPub responses. The context defines the vocabulary and terms used
+ * in the ActivityPub JSON objects.
+ *
+ * @param array $context 
+ * @return array The filtered value.
+ */
 function my_activitypub_json_context_callback( array $context ) {
     // Your code here.
     return $context;

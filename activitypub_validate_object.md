@@ -4,6 +4,15 @@ Filter the ActivityPub object validation.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filter the ActivityPub object validation.
+ *
+ * @param bool   $validate 
+ * @param array  $param 
+ * @param object $request 
+ * @param string $key 
+ * @return bool The filtered value.
+ */
 function my_activitypub_validate_object_callback( bool $validate, array $param, object $request, string $key ) {
     // Your code here.
     return $validate;
@@ -20,12 +29,12 @@ add_filter( 'activitypub_validate_object', 'my_activitypub_validate_object_callb
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:81](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L81)
+- [includes/rest/class-inbox-controller.php:82](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L82)
 ```php
 \apply_filters( 'activitypub_validate_object', true, $param, $request, $key )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:98](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L98)
+- [includes/rest/class-actors-inbox-controller.php:99](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L99)
 ```php
 \apply_filters( 'activitypub_validate_object', true, $param, $request, $key )
 ```

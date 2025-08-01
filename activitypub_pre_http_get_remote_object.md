@@ -4,6 +4,13 @@ Filters the preemptive return value of a remote object request.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the preemptive return value of a remote object request.
+ *
+ * @param array|string $response 
+ * @param array|string $url_or_object 
+ * @return array|string The filtered value.
+ */
 function my_activitypub_pre_http_get_remote_object_callback( array|string $response = null, array|string $url_or_object = null ) {
     // Your code here.
     return null;

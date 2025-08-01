@@ -4,6 +4,12 @@ Filters the excerpt more value.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the excerpt more value.
+ *
+ * @param string $excerpt_more 
+ * @return string The filtered value.
+ */
 function my_activitypub_excerpt_more_callback( string $excerpt_more ) {
     // Your code here.
     return $excerpt_more;

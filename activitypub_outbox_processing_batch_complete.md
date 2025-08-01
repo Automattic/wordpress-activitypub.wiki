@@ -4,6 +4,17 @@ Fires when the batch of followers is complete.
 ## Auto-generated Example
 
 ```php
+/**
+ * Fires when the batch of followers is complete.
+ *
+ * @param array  $inboxes 
+ * @param string $json 
+ * @param int    $actor_id 
+ * @param int    $outbox_item_id 
+ * @param int    $batch_size 
+ * @param int    $offset 
+ * @return array The filtered value.
+ */
 function my_activitypub_outbox_processing_batch_complete_callback( array $inboxes, string $json, int $actor_id, int $outbox_item_id, int $batch_size, int $offset ) {
     // Your code here.
     return $inboxes;

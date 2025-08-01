@@ -4,6 +4,12 @@ Filters the activity object types.
 ## Auto-generated Example
 
 ```php
+/**
+ * Filters the activity object types.
+ *
+ * @param array $types 
+ * @return array The filtered value.
+ */
 function my_activitypub_activity_object_types_callback( array $types ) {
     // Your code here.
     return $types;

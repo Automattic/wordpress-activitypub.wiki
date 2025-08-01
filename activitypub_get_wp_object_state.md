@@ -4,6 +4,13 @@ Allow plugins to get the federation state of a WordPress object.
 ## Auto-generated Example
 
 ```php
+/**
+ * Allow plugins to get the federation state of a WordPress object.
+ *
+ * @param Activitypub\false   $state 
+ * @param WP_Comment|\WP_Post $wp_object 
+ * @return Activitypub\false The filtered value.
+ */
 function my_activitypub_get_wp_object_state_callback( Activitypub\false $state, WP_Comment|\WP_Post $wp_object ) {
     // Your code here.
     return $state;
