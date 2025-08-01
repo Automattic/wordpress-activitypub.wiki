@@ -23,7 +23,7 @@ add_filter( 'activitypub_admin_settings_tabs', 'my_activitypub_admin_settings_ta
 
 ## Files
 
-- [includes/wp-admin/class-settings.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-settings.php#L419)
+- [includes/wp-admin/class-settings.php:429](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-settings.php#L429)
 ```php
 \apply_filters( 'activitypub_admin_settings_tabs', $settings_tabs )
 ```

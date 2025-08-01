@@ -118,6 +118,12 @@
 - [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
 - [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
+## class-inbox.php
+
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an inbox item has been handled.
+- [`activitypub_persist_inbox_activity_types`](activitypub_persist_inbox_activity_types) Filters the activity types to persist in the inbox.
+- [`activitypub_persist_inbox_object_types`](activitypub_persist_inbox_object_types) Filters the object types to persist in the inbox.
+
 ## class-interaction-controller.php
 
 - [`activitypub_interactions_follow_url`](activitypub_interactions_follow_url) Filters the URL used for following an ActivityPub actor.
