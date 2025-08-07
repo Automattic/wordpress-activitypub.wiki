@@ -4,18 +4,19 @@ Fires after an Announce has been saved.
 ## Auto-generated Example
 
 ```php
-/**
- * Fires after an Announce has been saved.
- *
- * @param array             $activity 
- * @param int               $user_id 
- * @param Activitypub\mixed $state 
- * @param Activitypub\mixed $reaction 
- */
-function my_activitypub_handled_announce_callback( array $activity, int $user_id, Activitypub\mixed $state, Activitypub\mixed $reaction ) {
-    // Your code here.
-}
-add_action( 'activitypub_handled_announce', 'my_activitypub_handled_announce_callback', 10, 4 );
+add_action(
+   'activitypub_handled_announce',
+    function(
+        array $activity,
+        int $user_id,
+        Activitypub\mixed $state,
+        Activitypub\mixed $reaction
+    ) {
+        // Your code here.
+    },
+    10,
+    4
+);
 ```
 
 ## Parameters

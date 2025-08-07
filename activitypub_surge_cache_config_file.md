@@ -4,17 +4,13 @@ Filter the config file path.
 ## Auto-generated Example
 
 ```php
-/**
- * Filter the config file path.
- *
- * @param string|false $config_file 
- * @return string|false The filtered value.
- */
-function my_activitypub_surge_cache_config_file_callback( string|false $config_file ) {
-    // Your code here.
-    return $config_file;
-}
-add_filter( 'activitypub_surge_cache_config_file', 'my_activitypub_surge_cache_config_file_callback' );
+add_filter(
+   'activitypub_surge_cache_config_file',
+    function( string|false $config_file ) {
+        // Your code here.
+        return $config_file;
+    }
+);
 ```
 
 ## Parameters

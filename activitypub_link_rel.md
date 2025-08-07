@@ -4,17 +4,13 @@ Filters the rel attribute for ActivityPub links.
 ## Auto-generated Example
 
 ```php
-/**
- * Filters the rel attribute for ActivityPub links.
- *
- * @param string $string 
- * @return string The filtered value.
- */
-function my_activitypub_link_rel_callback( string string ) {
-    // Your code here.
-    return string;
-}
-add_filter( 'activitypub_link_rel', 'my_activitypub_link_rel_callback' );
+add_filter(
+   'activitypub_link_rel',
+    function( string string ) {
+        // Your code here.
+        return string;
+    }
+);
 ```
 
 ## Parameters

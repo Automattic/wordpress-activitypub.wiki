@@ -6,21 +6,19 @@ By default, this redirects to the WordPress post editor with the in_reply_to par
 ## Auto-generated Example
 
 ```php
-/**
- * Filters the URL used for replying to an ActivityPub object.
- * 
- * By default, this redirects to the WordPress post editor with the in_reply_to parameter set.
- *
- * @param string $redirect_url 
- * @param string $uri 
- * @param array  $object 
- * @return string The filtered value.
- */
-function my_activitypub_interactions_reply_url_callback( string $redirect_url, string $uri, array $object ) {
-    // Your code here.
-    return $redirect_url;
-}
-add_filter( 'activitypub_interactions_reply_url', 'my_activitypub_interactions_reply_url_callback', 10, 3 );
+add_filter(
+   'activitypub_interactions_reply_url',
+    function(
+        string $redirect_url,
+        string $uri,
+        array $object
+    ) {
+        // Your code here.
+        return $redirect_url;
+    },
+    10,
+    3
+);
 ```
 
 ## Parameters
@@ -31,7 +29,7 @@ add_filter( 'activitypub_interactions_reply_url', 'my_activitypub_interactions_r
 
 ## Files
 
-- [includes/rest/class-interaction-controller.php:146](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L146)
+- [includes/rest/class-interaction-controller.php:164](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L164)
 ```php
 \apply_filters( 'activitypub_interactions_reply_url', $redirect_url, $uri, $object )
 ```

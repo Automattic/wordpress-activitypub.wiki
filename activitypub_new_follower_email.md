@@ -4,15 +4,12 @@ Fires at the bottom of the new follower email.
 ## Auto-generated Example
 
 ```php
-/**
- * Fires at the bottom of the new follower email.
- *
- * @param array $args 
- */
-function my_activitypub_new_follower_email_callback( array $args ) {
-    // Your code here.
-}
-add_action( 'activitypub_new_follower_email', 'my_activitypub_new_follower_email_callback' );
+add_action(
+   'activitypub_new_follower_email',
+    function( array $args ) {
+        // Your code here.
+    }
+);
 ```
 
 ## Parameters

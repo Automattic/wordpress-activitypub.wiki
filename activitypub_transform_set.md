@@ -4,19 +4,19 @@ Filter the value before it is set to the Activity-Object `$activity_object`.
 ## Auto-generated Example
 
 ```php
-/**
- * Filter the value before it is set to the Activity-Object `$activity_object`.
- *
- * @param Activitypub\mixed $value 
- * @param string            $var 
- * @param Activitypub\mixed $item 
- * @return Activitypub\mixed The filtered value.
- */
-function my_activitypub_transform_set_callback( Activitypub\mixed $value, string $var, Activitypub\mixed $item ) {
-    // Your code here.
-    return $value;
-}
-add_filter( 'activitypub_transform_set', 'my_activitypub_transform_set_callback', 10, 3 );
+add_filter(
+   'activitypub_transform_set',
+    function(
+        Activitypub\mixed $value,
+        string $var,
+        Activitypub\mixed $item
+    ) {
+        // Your code here.
+        return $value;
+    },
+    10,
+    3
+);
 ```
 
 ## Parameters

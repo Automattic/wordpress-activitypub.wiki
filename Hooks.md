@@ -128,6 +128,7 @@
 
 - [`activitypub_interactions_follow_url`](activitypub_interactions_follow_url) Filters the URL used for following an ActivityPub actor.
 - [`activitypub_interactions_reply_url`](activitypub_interactions_reply_url) Filters the URL used for replying to an ActivityPub object.
+- [`activitypub_interactions_starter_kit_url`](activitypub_interactions_starter_kit_url) Filters the URL used for importing a Starter Kit collection.
 - [`activitypub_interactions_url`](activitypub_interactions_url) Filters the redirect URL.
 
 ## class-like.php

@@ -4,19 +4,19 @@ Filter the mentions in the post content.
 ## Auto-generated Example
 
 ```php
-/**
- * Filter the mentions in the post content.
- *
- * @param array                         $mentions 
- * @param string                        $content 
- * @param Activitypub\Activity\Activity $item 
- * @return array The filtered mentions.
- */
-function my_activitypub_extract_mentions_callback( array $mentions, string $content, Activitypub\Activity\Activity $item ) {
-    // Your code here.
-    return $mentions;
-}
-add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_callback', 10, 3 );
+add_filter(
+   'activitypub_extract_mentions',
+    function(
+        array $mentions,
+        string $content,
+        Activitypub\Activity\Activity $item
+    ) {
+        // Your code here.
+        return $mentions;
+    },
+    10,
+    3
+);
 ```
 
 ## Parameters

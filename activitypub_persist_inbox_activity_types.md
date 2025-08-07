@@ -4,17 +4,13 @@ Filters the activity types to persist in the inbox.
 ## Auto-generated Example
 
 ```php
-/**
- * Filters the activity types to persist in the inbox.
- *
- * @param array $activity_types 
- * @return array The filtered value.
- */
-function my_activitypub_persist_inbox_activity_types_callback( array $activity_types ) {
-    // Your code here.
-    return $activity_types;
-}
-add_filter( 'activitypub_persist_inbox_activity_types', 'my_activitypub_persist_inbox_activity_types_callback' );
+add_filter(
+   'activitypub_persist_inbox_activity_types',
+    function( array $activity_types ) {
+        // Your code here.
+        return $activity_types;
+    }
+);
 ```
 
 ## Parameters

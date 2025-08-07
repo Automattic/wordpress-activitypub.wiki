@@ -4,22 +4,22 @@ Fires when the followers are complete.
 ## Auto-generated Example
 
 ```php
-/**
- * Fires when the followers are complete.
- *
- * @param array  $inboxes 
- * @param string $json 
- * @param int    $actor_id 
- * @param int    $outbox_item_id 
- * @param int    $batch_size 
- * @param int    $offset 
- * @return array The filtered value.
- */
-function my_activitypub_outbox_processing_complete_callback( array $inboxes, string $json, int $actor_id, int $outbox_item_id, int $batch_size, int $offset ) {
-    // Your code here.
-    return $inboxes;
-}
-add_filter( 'activitypub_outbox_processing_complete', 'my_activitypub_outbox_processing_complete_callback', 10, 6 );
+add_filter(
+   'activitypub_outbox_processing_complete',
+    function(
+        array $inboxes,
+        string $json,
+        int $actor_id,
+        int $outbox_item_id,
+        int $batch_size,
+        int $offset
+    ) {
+        // Your code here.
+        return $inboxes;
+    },
+    10,
+    6
+);
 ```
 
 ## Parameters
@@ -35,7 +35,7 @@ add_filter( 'activitypub_outbox_processing_complete', 'my_activitypub_outbox_pro
 
 - [includes/class-dispatcher.php:123](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L123)
 ```php
-\do_action( 'activitypub_outbox_processing_complete', $inboxes, $json, $actor->get__id(), $outbox_item_id, $batch_size, $offset )
+\do_action( 'activitypub_outbox_processing_complete', $inboxes, $json, $outbox_item->post_author, $outbox_item_id, $batch_size, $offset )
 ```
 
 

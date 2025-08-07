@@ -4,17 +4,13 @@ Options to be passed to json_encode().
 ## Auto-generated Example
 
 ```php
-/**
- * Options to be passed to json_encode().
- *
- * @param int $options 
- * @return int The filtered value.
- */
-function my_activitypub_json_encode_options_callback( int $options ) {
-    // Your code here.
-    return $options;
-}
-add_filter( 'activitypub_json_encode_options', 'my_activitypub_json_encode_options_callback' );
+add_filter(
+   'activitypub_json_encode_options',
+    function( int $options ) {
+        // Your code here.
+        return $options;
+    }
+);
 ```
 
 ## Parameters

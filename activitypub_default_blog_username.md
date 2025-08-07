@@ -8,21 +8,13 @@ without the 'www.' prefix.
 ## Auto-generated Example
 
 ```php
-/**
- * Filters the default blog username.
- * 
- * This filter allows developers to modify the default username that is
- * generated for the blog, which by default is the site's host name
- * without the 'www.' prefix.
- *
- * @param mixed $string_host_the_default_username 
- * @return mixed The filtered value.
- */
-function my_activitypub_default_blog_username_callback( $string_host_the_default_username ) {
-    // Your code here.
-    return $string_host_the_default_username;
-}
-add_filter( 'activitypub_default_blog_username', 'my_activitypub_default_blog_username_callback' );
+add_filter(
+   'activitypub_default_blog_username',
+    function( $string_host_the_default_username ) {
+        // Your code here.
+        return $string_host_the_default_username;
+    }
+);
 ```
 
 ## Parameters

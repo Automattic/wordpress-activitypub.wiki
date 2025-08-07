@@ -4,16 +4,17 @@ Fires after a ActivityPub comment type is registered.
 ## Auto-generated Example
 
 ```php
-/**
- * Fires after a ActivityPub comment type is registered.
- *
- * @param string $comment_type 
- * @param array  $args 
- */
-function my_activitypub_registered_comment_type_callback( string $comment_type, array $args ) {
-    // Your code here.
-}
-add_action( 'activitypub_registered_comment_type', 'my_activitypub_registered_comment_type_callback', 10, 2 );
+add_action(
+   'activitypub_registered_comment_type',
+    function(
+        string $comment_type,
+        array $args
+    ) {
+        // Your code here.
+    },
+    10,
+    2
+);
 ```
 
 ## Parameters

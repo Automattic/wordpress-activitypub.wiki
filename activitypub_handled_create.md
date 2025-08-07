@@ -4,20 +4,20 @@ Fires after a Create activity has been handled.
 ## Auto-generated Example
 
 ```php
-/**
- * Fires after a Create activity has been handled.
- *
- * @param array                $activity 
- * @param int                  $user_id 
- * @param WP_Comment|\WP_Error $state 
- * @param WP_Comment|\WP_Error $reaction 
- * @return array The filtered value.
- */
-function my_activitypub_handled_create_callback( array $activity, int $user_id, WP_Comment|\WP_Error $state, WP_Comment|\WP_Error $reaction = null ) {
-    // Your code here.
-    return $activity;
-}
-add_filter( 'activitypub_handled_create', 'my_activitypub_handled_create_callback', 10, 4 );
+add_filter(
+   'activitypub_handled_create',
+    function(
+        array $activity,
+        int $user_id,
+        WP_Comment|\WP_Error $state,
+        WP_Comment|\WP_Error $reaction = null
+    ) {
+        // Your code here.
+        return $activity;
+    },
+    10,
+    4
+);
 ```
 
 ## Parameters

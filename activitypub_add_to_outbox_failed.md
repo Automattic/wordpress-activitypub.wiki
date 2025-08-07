@@ -4,21 +4,21 @@ Action triggered when adding an object to the outbox fails.
 ## Auto-generated Example
 
 ```php
-/**
- * Action triggered when adding an object to the outbox fails.
- *
- * @param WP_Error          $activity 
- * @param Activitypub\mixed $data 
- * @param string            $activity_type 
- * @param int               $user_id 
- * @param string            $content_visibility 
- * @return WP_Error The filtered value.
- */
-function my_activitypub_add_to_outbox_failed_callback( WP_Error $activity, Activitypub\mixed $data, string $activity_type = null, int $user_id, string $content_visibility ) {
-    // Your code here.
-    return $activity;
-}
-add_filter( 'activitypub_add_to_outbox_failed', 'my_activitypub_add_to_outbox_failed_callback', 10, 5 );
+add_filter(
+   'activitypub_add_to_outbox_failed',
+    function(
+        WP_Error $activity,
+        Activitypub\mixed $data,
+        string $activity_type = null,
+        int $user_id,
+        string $content_visibility
+    ) {
+        // Your code here.
+        return $activity;
+    },
+    10,
+    5
+);
 ```
 
 ## Parameters
@@ -31,12 +31,12 @@ add_filter( 'activitypub_add_to_outbox_failed', 'my_activitypub_add_to_outbox_fa
 
 ## Files
 
-- [includes/functions.php:1506](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1506)
+- [includes/functions.php:1510](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1510)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $activity, $data, $activity_type, $user_id, $content_visibility )
 ```
 
-- [includes/functions.php:1523](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1523)
+- [includes/functions.php:1527](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1527)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $outbox_activity_id, $data, $activity_type, $user_id, $content_visibility )
 ```

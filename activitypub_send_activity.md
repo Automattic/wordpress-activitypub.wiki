@@ -1,19 +1,19 @@
 ## Auto-generated Example
 
 ```php
-/**
- * Callback function for the 'activitypub_send_activity' filter.
- *
- * @param mixed $ID 
- * @param mixed $self::$batch_size 
- * @param mixed $get_post_meta_phpcs_ignore 
- * @return mixed The filtered value.
- */
-function my_activitypub_send_activity_callback( $ID, self::$batch_size, $get_post_meta_phpcs_ignore ) {
-    // Your code here.
-    return $ID;
-}
-add_filter( 'activitypub_send_activity', 'my_activitypub_send_activity_callback', 10, 3 );
+add_filter(
+   'activitypub_send_activity',
+    function(
+        $ID,
+        self::$batch_size,
+        $get_post_meta_phpcs_ignore
+    ) {
+        // Your code here.
+        return $ID;
+    },
+    10,
+    3
+);
 ```
 
 ## Parameters

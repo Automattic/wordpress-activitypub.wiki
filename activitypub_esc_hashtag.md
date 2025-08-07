@@ -4,18 +4,18 @@ Allow defining your own custom hashtag generation rules.
 ## Auto-generated Example
 
 ```php
-/**
- * Allow defining your own custom hashtag generation rules.
- *
- * @param string $hashtag 
- * @param string $input 
- * @return string The filtered value.
- */
-function my_activitypub_esc_hashtag_callback( string $hashtag, string $input ) {
-    // Your code here.
-    return $hashtag;
-}
-add_filter( 'activitypub_esc_hashtag', 'my_activitypub_esc_hashtag_callback', 10, 2 );
+add_filter(
+   'activitypub_esc_hashtag',
+    function(
+        string $hashtag,
+        string $input
+    ) {
+        // Your code here.
+        return $hashtag;
+    },
+    10,
+    2
+);
 ```
 
 ## Parameters
