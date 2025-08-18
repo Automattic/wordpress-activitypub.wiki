@@ -4,13 +4,17 @@ Filters the activity object types.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_activity_object_types',
-    function( array $types ) {
-        // Your code here.
-        return $types;
-    }
-);
+/**
+ * Filters the activity object types.
+ *
+ * @param array $types 
+ * @return array The filtered value.
+ */
+function my_activitypub_activity_object_types_callback( array $types ) {
+    // Your code here.
+    return $types;
+}
+add_filter( 'activitypub_activity_object_types', 'my_activitypub_activity_object_types_callback' );
 ```
 
 ## Parameters

@@ -15,9 +15,13 @@
 
 ## class-actors-inbox-controller.php
 
+- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
+- [`activitypub_inbox_`](activitypub_inbox_) ActivityPub inbox action for specific activity types.
 - [`activitypub_inbox_post`](activitypub_inbox_post) Fires after the ActivityPub inbox has been created and sent to the client.
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filters the ActivityPub inbox data before it is sent to the client.
+- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Fires before the ActivityPub inbox is created and sent to the client.
+- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-actors.php
 
@@ -26,13 +30,10 @@
 ## class-announce.php
 
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an Announce has been saved.
-- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 
 ## class-base.php
 
 - [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
-- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
-- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
 - [`activitypub_get_image_post`](activitypub_get_image_post) Hook into the image retrieval process. After image retrieval.
 - [`activitypub_get_image_pre`](activitypub_get_image_pre) Hook into the image retrieval process. Before image retrieval.
 - [`activitypub_image_src`](activitypub_image_src) Filter the image source URL.
@@ -41,7 +42,6 @@
 
 ## class-blog.php
 
-- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
 ## class-comment.php
@@ -49,8 +49,6 @@
 - [`activitypub_comment_attachment_ids`](activitypub_comment_attachment_ids) Filter the attachment IDs for a comment.
 - [`activitypub_comment_attachments`](activitypub_comment_attachments) Filter the attachments for a comment.
 - [`activitypub_comment_reply_link`](activitypub_comment_reply_link) Filters the HTML markup for the ActivityPub remote comment reply container.
-- [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
-- [`activitypub_the_content`](activitypub_the_content) Filters the post content after it was transformed for ActivityPub.
 
 ## class-create.php
 
@@ -112,12 +110,6 @@
 - [`activitypub_safe_remote_get_response`](activitypub_safe_remote_get_response) Action to save the response of the remote GET request.
 - [`activitypub_safe_remote_post_response`](activitypub_safe_remote_post_response) Action to save the response of the remote POST request.
 
-## class-inbox-controller.php
-
-- [`activitypub_inbox_`](activitypub_inbox_) ActivityPub inbox action for specific activity types.
-- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
-- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
-
 ## class-inbox.php
 
 - [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an inbox item has been handled.
@@ -170,18 +162,22 @@
 - [`activitypub_rest_outbox_post`](activitypub_rest_outbox_post) Action triggered after the ActivityPub profile has been created and sent to the client.
 - [`activitypub_rest_outbox_pre`](activitypub_rest_outbox_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
 - [`activitypub_rest_outbox_query`](activitypub_rest_outbox_query) Filters WP_Query arguments when querying Outbox items via the REST API.
-- [`rest_activitypub_outbox_activity_types`](rest_activitypub_outbox_activity_types) Filters the list of activity types to include in the outbox.
 
 ## class-outbox.php
 
 - [`activitypub_get_outbox_activity`](activitypub_get_outbox_activity) Filters the Activity object before it is returned.
+- [`rest_activitypub_outbox_activity_types`](rest_activitypub_outbox_activity_types) Filters the list of activity types to include in the outbox.
 
 ## class-post.php
 
 - [`activitypub_attachment_ids`](activitypub_attachment_ids) Filter the attachment IDs for a post.
 - [`activitypub_attachments`](activitypub_attachments) Filter the attachments for a post.
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
+- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
+- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
+- [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a comment.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
+- [`activitypub_the_content`](activitypub_the_content) Filter the content of the comment.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 
 ## class-query.php
@@ -219,6 +215,10 @@
 ## class-update.php
 
 - [`activitypub_handled_update`](activitypub_handled_update) Fires after an Update activity has been handled.
+
+## class-user.php
+
+- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 
 ## class-webfinger-controller.php
 

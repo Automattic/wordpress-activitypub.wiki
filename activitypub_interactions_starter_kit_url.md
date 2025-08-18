@@ -4,19 +4,19 @@ Filters the URL used for importing a Starter Kit collection.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_interactions_starter_kit_url',
-    function(
-        string $redirect_url,
-        string $uri,
-        array $object
-    ) {
-        // Your code here.
-        return $redirect_url;
-    },
-    10,
-    3
-);
+/**
+ * Filters the URL used for importing a Starter Kit collection.
+ *
+ * @param string $redirect_url 
+ * @param string $uri 
+ * @param array  $object 
+ * @return string The filtered value.
+ */
+function my_activitypub_interactions_starter_kit_url_callback( string $redirect_url, string $uri, array $object ) {
+    // Your code here.
+    return $redirect_url;
+}
+add_filter( 'activitypub_interactions_starter_kit_url', 'my_activitypub_interactions_starter_kit_url_callback', 10, 3 );
 ```
 
 ## Parameters

@@ -4,19 +4,18 @@ Fires after a new follower has been added.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_followers_post_follow',
-    function(
-        string $actor,
-        array $activity,
-        int $user_id,
-        \WP_Post|\WP_Error
-    ) {
-        // Your code here.
-    },
-    10,
-    4
-);
+/**
+ * Fires after a new follower has been added.
+ *
+ * @param string $actor 
+ * @param array  $activity 
+ * @param int    $user_id 
+ * @param mixed $\WP_Post|\WP_Error 
+ */
+function my_activitypub_followers_post_follow_callback( string $actor, array $activity, int $user_id, \WP_Post|\WP_Error ) {
+    // Your code here.
+}
+add_action( 'activitypub_followers_post_follow', 'my_activitypub_followers_post_follow_callback', 10, 4 );
 ```
 
 ## Parameters

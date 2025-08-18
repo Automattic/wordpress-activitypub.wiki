@@ -4,13 +4,17 @@ Filters the ActivityPub inbox data before it is sent to the client.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_inbox_array',
-    function( array $response ) {
-        // Your code here.
-        return $response;
-    }
-);
+/**
+ * Filters the ActivityPub inbox data before it is sent to the client.
+ *
+ * @param array $response 
+ * @return array The filtered value.
+ */
+function my_activitypub_rest_inbox_array_callback( array $response ) {
+    // Your code here.
+    return $response;
+}
+add_filter( 'activitypub_rest_inbox_array', 'my_activitypub_rest_inbox_array_callback' );
 ```
 
 ## Parameters

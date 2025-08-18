@@ -8,18 +8,22 @@ Filters the visibility of a post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_content_visibility',
-    function(
-        string $_visibility,
-        WP_Post $post
-    ) {
-        // Your code here.
-        return $_visibility;
-    },
-    10,
-    2
-);
+/**
+ * Filters the visibility of a post.
+ * 
+ * - 'public': Post is public and federated.
+ * - 'quiet_public': Post is public but not federated.
+ * - 'local': Post is only visible locally.
+ *
+ * @param string  $_visibility 
+ * @param WP_Post $post 
+ * @return string The filtered value.
+ */
+function my_activitypub_content_visibility_callback( string $_visibility, WP_Post $post ) {
+    // Your code here.
+    return $_visibility;
+}
+add_filter( 'activitypub_content_visibility', 'my_activitypub_content_visibility_callback', 10, 2 );
 ```
 
 ## Parameters

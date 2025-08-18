@@ -7,13 +7,20 @@ determine the attachment ID.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_image_src',
-    function( string $src ) {
-        // Your code here.
-        return $src;
-    }
-);
+/**
+ * Filter the image source URL.
+ * 
+ * This can be used to modify the image source URL before it is used to
+ * determine the attachment ID.
+ *
+ * @param string $src 
+ * @return string The filtered value.
+ */
+function my_activitypub_image_src_callback( string $src ) {
+    // Your code here.
+    return $src;
+}
+add_filter( 'activitypub_image_src', 'my_activitypub_image_src_callback' );
 ```
 
 ## Parameters

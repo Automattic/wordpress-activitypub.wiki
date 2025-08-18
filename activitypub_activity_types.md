@@ -4,13 +4,17 @@ Filters the activity types.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_activity_types',
-    function( array $types ) {
-        // Your code here.
-        return $types;
-    }
-);
+/**
+ * Filters the activity types.
+ *
+ * @param array $types 
+ * @return array The filtered value.
+ */
+function my_activitypub_activity_types_callback( array $types ) {
+    // Your code here.
+    return $types;
+}
+add_filter( 'activitypub_activity_types', 'my_activitypub_activity_types_callback' );
 ```
 
 ## Parameters

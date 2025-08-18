@@ -7,19 +7,22 @@ to the interaction URL regardless of the object type.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_interactions_url',
-    function(
-        string $redirect_url,
-        string $uri,
-        array $object
-    ) {
-        // Your code here.
-        return $redirect_url;
-    },
-    10,
-    3
-);
+/**
+ * Filters the redirect URL.
+ * 
+ * This filter runs after the type-specific filters and allows for final modifications
+ * to the interaction URL regardless of the object type.
+ *
+ * @param string $redirect_url 
+ * @param string $uri 
+ * @param array  $object 
+ * @return string The filtered value.
+ */
+function my_activitypub_interactions_url_callback( string $redirect_url, string $uri, array $object ) {
+    // Your code here.
+    return $redirect_url;
+}
+add_filter( 'activitypub_interactions_url', 'my_activitypub_interactions_url_callback', 10, 3 );
 ```
 
 ## Parameters

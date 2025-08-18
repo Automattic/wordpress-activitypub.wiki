@@ -1,40 +1,38 @@
 
-Filters the maximum number of media attachments allowed in a post.
-
-Despite the name suggesting only images, this filter controls the maximum number
-of all media attachments (images, audio, and video) that can be included in an
-ActivityPub post. The name is maintained for backwards compatibility.
+Filters the maximum number of media attachments allowed in a comment.
 
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_max_image_attachments',
-    function(
-        int $max_media,
-        WP_Comment $item = null
-    ) {
-        // Your code here.
-        return $max_media;
-    }
-);
+/**
+ * Filters the maximum number of media attachments allowed in a comment.
+ *
+ * @param int        $max_media 
+ * @param WP_Comment $item 
+ * @return int The filtered value.
+ */
+function my_activitypub_max_image_attachments_callback( int $max_media, WP_Comment $item = null ) {
+    // Your code here.
+    return $max_media;
+}
+add_filter( 'activitypub_max_image_attachments', 'my_activitypub_max_image_attachments_callback' );
 ```
 
 ## Parameters
 
-- *`int`* `$max_media` Maximum number of media attachments. Default ACTIVITYPUB_MAX_IMAGE_ATTACHMENTS.
+- *`int`* `$max_media` Maximum number of media attachments.
 - *`WP_Comment`* `$item` The comment object.
 
 ## Files
 
-- [includes/transformer/class-comment.php:378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L378)
-```php
-\apply_filters( 'activitypub_max_image_attachments', $max_media, $this->item )
-```
-
 - [includes/transformer/class-post.php:300](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L300)
 ```php
 \apply_filters( 'activitypub_max_image_attachments', $max_media )
+```
+
+- [includes/transformer/class-comment.php:378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L378)
+```php
+\apply_filters( 'activitypub_max_image_attachments', $max_media, $this->item )
 ```
 
 

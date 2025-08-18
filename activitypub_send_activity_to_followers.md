@@ -4,20 +4,20 @@ Filters whether to send an Activity to followers.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_send_activity_to_followers',
-    function(
-        bool $send_activity_to_followers,
-        Activitypub\Activity $activity,
-        int $actor_id,
-        WP_Post $outbox_item
-    ) {
-        // Your code here.
-        return $send_activity_to_followers;
-    },
-    10,
-    4
-);
+/**
+ * Filters whether to send an Activity to followers.
+ *
+ * @param bool                 $send_activity_to_followers 
+ * @param Activitypub\Activity $activity 
+ * @param int                  $actor_id 
+ * @param WP_Post              $outbox_item 
+ * @return bool The filtered value.
+ */
+function my_activitypub_send_activity_to_followers_callback( bool $send_activity_to_followers, Activitypub\Activity $activity, int $actor_id, WP_Post $outbox_item ) {
+    // Your code here.
+    return $send_activity_to_followers;
+}
+add_filter( 'activitypub_send_activity_to_followers', 'my_activitypub_send_activity_to_followers_callback', 10, 4 );
 ```
 
 ## Parameters

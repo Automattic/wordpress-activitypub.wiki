@@ -4,13 +4,17 @@ Filters the timeout duration for remote GET requests in ActivityPub.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_remote_get_timeout',
-    function( int $timeout ) {
-        // Your code here.
-        return $timeout;
-    }
-);
+/**
+ * Filters the timeout duration for remote GET requests in ActivityPub.
+ *
+ * @param int $timeout 
+ * @return int The filtered value.
+ */
+function my_activitypub_remote_get_timeout_callback( int $timeout ) {
+    // Your code here.
+    return $timeout;
+}
+add_filter( 'activitypub_remote_get_timeout', 'my_activitypub_remote_get_timeout_callback' );
 ```
 
 ## Parameters

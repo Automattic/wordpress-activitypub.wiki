@@ -4,13 +4,17 @@ Filters the number of extra fields to retrieve for an ActivityPub actor.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_actor_extra_fields_limit',
-    function( int $limit ) {
-        // Your code here.
-        return $limit;
-    }
-);
+/**
+ * Filters the number of extra fields to retrieve for an ActivityPub actor.
+ *
+ * @param int $limit 
+ * @return int The filtered value.
+ */
+function my_activitypub_actor_extra_fields_limit_callback( int $limit ) {
+    // Your code here.
+    return $limit;
+}
+add_filter( 'activitypub_actor_extra_fields_limit', 'my_activitypub_actor_extra_fields_limit_callback' );
 ```
 
 ## Parameters

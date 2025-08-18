@@ -4,19 +4,19 @@ Fires before sending an Activity to inboxes.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_send_to_inboxes',
-    function(
-        string $json,
-        array $inboxes,
-        int $outbox_item_id
-    ) {
-        // Your code here.
-        return $json;
-    },
-    10,
-    3
-);
+/**
+ * Fires before sending an Activity to inboxes.
+ *
+ * @param string $json 
+ * @param array  $inboxes 
+ * @param int    $outbox_item_id 
+ * @return string The filtered value.
+ */
+function my_activitypub_pre_send_to_inboxes_callback( string $json, array $inboxes, int $outbox_item_id ) {
+    // Your code here.
+    return $json;
+}
+add_filter( 'activitypub_pre_send_to_inboxes', 'my_activitypub_pre_send_to_inboxes_callback', 10, 3 );
 ```
 
 ## Parameters

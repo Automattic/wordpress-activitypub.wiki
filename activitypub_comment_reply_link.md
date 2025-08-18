@@ -4,13 +4,17 @@ Filters the HTML markup for the ActivityPub remote comment reply container.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_comment_reply_link',
-    function( string $block ) {
-        // Your code here.
-        return $block;
-    }
-);
+/**
+ * Filters the HTML markup for the ActivityPub remote comment reply container.
+ *
+ * @param string $block 
+ * @return string The filtered value.
+ */
+function my_activitypub_comment_reply_link_callback( string $block ) {
+    // Your code here.
+    return $block;
+}
+add_filter( 'activitypub_comment_reply_link', 'my_activitypub_comment_reply_link_callback' );
 ```
 
 ## Parameters

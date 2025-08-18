@@ -9,18 +9,23 @@ Default false to continue with the remote request.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'pre_get_remote_metadata_by_actor',
-    function(
-        Activitypub\mixed $pre,
-        string $actor
-    ) {
-        // Your code here.
-        return $pre;
-    },
-    10,
-    2
-);
+/**
+ * Filters the metadata before it is retrieved from a remote actor.
+ * 
+ * Passing a non-false value will effectively short-circuit the remote request,
+ * returning that value instead.
+ * 
+ * Default false to continue with the remote request.
+ *
+ * @param Activitypub\mixed $pre 
+ * @param string            $actor 
+ * @return Activitypub\mixed The filtered value.
+ */
+function my_pre_get_remote_metadata_by_actor_callback( Activitypub\mixed $pre, string $actor ) {
+    // Your code here.
+    return $pre;
+}
+add_filter( 'pre_get_remote_metadata_by_actor', 'my_pre_get_remote_metadata_by_actor_callback', 10, 2 );
 ```
 
 ## Parameters

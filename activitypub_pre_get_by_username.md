@@ -4,18 +4,18 @@ Filter the username before we do anything else.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_get_by_username',
-    function(
-        Activitypub\null $pre,
-        string $username
-    ) {
-        // Your code here.
-        return $pre;
-    },
-    10,
-    2
-);
+/**
+ * Filter the username before we do anything else.
+ *
+ * @param Activitypub\null $pre 
+ * @param string           $username 
+ * @return Activitypub\null The filtered value.
+ */
+function my_activitypub_pre_get_by_username_callback( Activitypub\null $pre, string $username ) {
+    // Your code here.
+    return $pre;
+}
+add_filter( 'activitypub_pre_get_by_username', 'my_activitypub_pre_get_by_username_callback', 10, 2 );
 ```
 
 ## Parameters

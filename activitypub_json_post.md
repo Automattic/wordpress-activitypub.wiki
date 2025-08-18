@@ -4,13 +4,17 @@ Fires after an ActivityPub object is generated and sent to the client.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_json_post',
-    function( object $object ) {
-        // Your code here.
-        return $object;
-    }
-);
+/**
+ * Fires after an ActivityPub object is generated and sent to the client.
+ *
+ * @param object $object 
+ * @return object The filtered value.
+ */
+function my_activitypub_json_post_callback( object $object ) {
+    // Your code here.
+    return $object;
+}
+add_filter( 'activitypub_json_post', 'my_activitypub_json_post_callback' );
 ```
 
 ## Parameters

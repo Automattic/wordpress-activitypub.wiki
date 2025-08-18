@@ -4,20 +4,20 @@ Fires after an inbox item has been handled.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_handled_inbox',
-    function(
-        array $data,
-        int $user_id,
-        WP_Error|int $id,
-        Activitypub\Activity|\WP_Error $activity
-    ) {
-        // Your code here.
-        return $data;
-    },
-    10,
-    4
-);
+/**
+ * Fires after an inbox item has been handled.
+ *
+ * @param array                          $data 
+ * @param int                            $user_id 
+ * @param WP_Error|int                   $id 
+ * @param Activitypub\Activity|\WP_Error $activity 
+ * @return array The filtered value.
+ */
+function my_activitypub_handled_inbox_callback( array $data, int $user_id, WP_Error|int $id, Activitypub\Activity|\WP_Error $activity ) {
+    // Your code here.
+    return $data;
+}
+add_filter( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback', 10, 4 );
 ```
 
 ## Parameters

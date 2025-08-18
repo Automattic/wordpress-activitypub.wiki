@@ -6,18 +6,20 @@ Enables adding extra arguments or setting defaults for an outbox collection requ
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_outbox_query',
-    function(
-        array $args,
-        WP_REST_Request $request
-    ) {
-        // Your code here.
-        return $args;
-    },
-    10,
-    2
-);
+/**
+ * Filters WP_Query arguments when querying Outbox items via the REST API.
+ * 
+ * Enables adding extra arguments or setting defaults for an outbox collection request.
+ *
+ * @param array           $args 
+ * @param WP_REST_Request $request 
+ * @return array The filtered value.
+ */
+function my_activitypub_rest_outbox_query_callback( array $args, WP_REST_Request $request ) {
+    // Your code here.
+    return $args;
+}
+add_filter( 'activitypub_rest_outbox_query', 'my_activitypub_rest_outbox_query_callback', 10, 2 );
 ```
 
 ## Parameters

@@ -4,13 +4,17 @@ Early filter to allow plugins to set the upload base URL.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'pre_activitypub_get_upload_baseurl',
-    function( string|false $maybe_upload_dir ) {
-        // Your code here.
-        return $maybe_upload_dir;
-    }
-);
+/**
+ * Early filter to allow plugins to set the upload base URL.
+ *
+ * @param string|false $maybe_upload_dir 
+ * @return string|false The filtered value.
+ */
+function my_pre_activitypub_get_upload_baseurl_callback( string|false $maybe_upload_dir ) {
+    // Your code here.
+    return $maybe_upload_dir;
+}
+add_filter( 'pre_activitypub_get_upload_baseurl', 'my_pre_activitypub_get_upload_baseurl_callback' );
 ```
 
 ## Parameters

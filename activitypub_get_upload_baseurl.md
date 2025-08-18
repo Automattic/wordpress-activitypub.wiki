@@ -4,13 +4,17 @@ Filters the upload base URL.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_upload_baseurl',
-    function( $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl ) {
-        // Your code here.
-        return $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl;
-    }
-);
+/**
+ * Filters the upload base URL.
+ *
+ * @param mixed $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl 
+ * @return mixed The filtered value.
+ */
+function my_activitypub_get_upload_baseurl_callback( $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl ) {
+    // Your code here.
+    return $string_upload_dir_the_upload_base_url_default_wp_get_upload_dir_baseurl;
+}
+add_filter( 'activitypub_get_upload_baseurl', 'my_activitypub_get_upload_baseurl_callback' );
 ```
 
 ## Parameters

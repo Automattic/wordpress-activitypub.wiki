@@ -4,13 +4,17 @@ Filters the reply intent URL.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_reply_intent_url',
-    function( string $url ) {
-        // Your code here.
-        return $url;
-    }
-);
+/**
+ * Filters the reply intent URL.
+ *
+ * @param string $url 
+ * @return string The filtered value.
+ */
+function my_activitypub_reply_intent_url_callback( string $url ) {
+    // Your code here.
+    return $url;
+}
+add_filter( 'activitypub_reply_intent_url', 'my_activitypub_reply_intent_url_callback' );
 ```
 
 ## Parameters

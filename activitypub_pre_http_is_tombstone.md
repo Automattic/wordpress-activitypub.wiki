@@ -4,13 +4,17 @@ Fires before checking if the URL is a tombstone.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_pre_http_is_tombstone',
-    function( string $url ) {
-        // Your code here.
-        return $url;
-    }
-);
+/**
+ * Fires before checking if the URL is a tombstone.
+ *
+ * @param string $url 
+ * @return string The filtered value.
+ */
+function my_activitypub_pre_http_is_tombstone_callback( string $url ) {
+    // Your code here.
+    return $url;
+}
+add_filter( 'activitypub_pre_http_is_tombstone', 'my_activitypub_pre_http_is_tombstone_callback' );
 ```
 
 ## Parameters

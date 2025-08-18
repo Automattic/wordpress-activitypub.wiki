@@ -4,12 +4,13 @@ Register additional schedulers.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_register_schedulers',
-    function() {
-        // Your code here.
-    }
-);
+/**
+ * Register additional schedulers.
+ */
+function my_activitypub_register_schedulers_callback() {
+    // Your code here.
+}
+add_action( 'activitypub_register_schedulers', 'my_activitypub_register_schedulers_callback' );
 ```
 
 ## Files

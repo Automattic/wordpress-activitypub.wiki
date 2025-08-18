@@ -4,13 +4,17 @@ Filters the tabs displayed in the ActivityPub settings.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_admin_settings_tabs',
-    function( array $settings_tabs ) {
-        // Your code here.
-        return $settings_tabs;
-    }
-);
+/**
+ * Filters the tabs displayed in the ActivityPub settings.
+ *
+ * @param array $settings_tabs 
+ * @return array The filtered value.
+ */
+function my_activitypub_admin_settings_tabs_callback( array $settings_tabs ) {
+    // Your code here.
+    return $settings_tabs;
+}
+add_filter( 'activitypub_admin_settings_tabs', 'my_activitypub_admin_settings_tabs_callback' );
 ```
 
 ## Parameters

@@ -4,12 +4,15 @@ Fires at the bottom of the new mention emails.
 ## Auto-generated Example
 
 ```php
-add_action(
-   'activitypub_new_mention_email',
-    function( array $args ) {
-        // Your code here.
-    }
-);
+/**
+ * Fires at the bottom of the new mention emails.
+ *
+ * @param array $args 
+ */
+function my_activitypub_new_mention_email_callback( array $args ) {
+    // Your code here.
+}
+add_action( 'activitypub_new_mention_email', 'my_activitypub_new_mention_email_callback' );
 ```
 
 ## Parameters

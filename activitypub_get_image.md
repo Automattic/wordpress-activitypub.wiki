@@ -4,19 +4,19 @@ Filter the image URL returned for each post.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_get_image',
-    function(
-        array|false $thumbnail,
-        int $id,
-        string
-    ) {
-        // Your code here.
-        return $thumbnail;
-    },
-    10,
-    3
-);
+/**
+ * Filter the image URL returned for each post.
+ *
+ * @param array|false $thumbnail 
+ * @param int         $id 
+ * @param mixed $string 
+ * @return array|false The filtered value.
+ */
+function my_activitypub_get_image_callback( array|false $thumbnail, int $id, string ) {
+    // Your code here.
+    return $thumbnail;
+}
+add_filter( 'activitypub_get_image', 'my_activitypub_get_image_callback', 10, 3 );
 ```
 
 ## Parameters
@@ -26,11 +26,6 @@ add_filter(
 - `string` $image_size The image size to retrieve. Set to 'large' by default. Other variable names: `$image_size`
 
 ## Files
-
-- [includes/transformer/class-base.php:509](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L509)
-```php
-\apply_filters( 'activitypub_get_image', $this->get_attachment_image_src( $id, $image_size ), $id, $image_size )
-```
 
 - [includes/transformer/class-post.php:188](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L188)
 ```php
@@ -50,6 +45,11 @@ apply_filters(
 			$id,
 			$image_size
 		)
+```
+
+- [includes/transformer/class-base.php:509](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L509)
+```php
+\apply_filters( 'activitypub_get_image', $this->get_attachment_image_src( $id, $image_size ), $id, $image_size )
 ```
 
 

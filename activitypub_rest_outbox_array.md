@@ -4,18 +4,18 @@ Filter the ActivityPub outbox array.
 ## Auto-generated Example
 
 ```php
-add_filter(
-   'activitypub_rest_outbox_array',
-    function(
-        array $response,
-        WP_REST_Request $request
-    ) {
-        // Your code here.
-        return $response;
-    },
-    10,
-    2
-);
+/**
+ * Filter the ActivityPub outbox array.
+ *
+ * @param array           $response 
+ * @param WP_REST_Request $request 
+ * @return array The filtered value.
+ */
+function my_activitypub_rest_outbox_array_callback( array $response, WP_REST_Request $request ) {
+    // Your code here.
+    return $response;
+}
+add_filter( 'activitypub_rest_outbox_array', 'my_activitypub_rest_outbox_array_callback', 10, 2 );
 ```
 
 ## Parameters
