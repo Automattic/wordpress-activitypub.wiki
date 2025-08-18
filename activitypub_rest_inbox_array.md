@@ -1,3 +1,5 @@
+# activitypub_rest_inbox_array
+
 
 Filters the ActivityPub inbox data before it is sent to the client.
 

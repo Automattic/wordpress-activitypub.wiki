@@ -1,3 +1,5 @@
+# activitypub_object_content_template
+
 
 Filters the template used to generate ActivityPub object content.
 

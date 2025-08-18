@@ -1,3 +1,5 @@
+# activitypub_is_post_disabled
+
 
 Allow plugins to disable posts for ActivityPub.
 

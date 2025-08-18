@@ -1,3 +1,5 @@
+# activitypub_activity_object_types
+
 
 Filters the activity object types.
 

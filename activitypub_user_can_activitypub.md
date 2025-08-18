@@ -1,3 +1,5 @@
+# activitypub_user_can_activitypub
+
 
 Allow plugins to enable/disable users for ActivityPub.
 

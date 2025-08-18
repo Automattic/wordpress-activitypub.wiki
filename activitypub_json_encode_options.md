@@ -1,3 +1,5 @@
+# activitypub_json_encode_options
+
 
 Options to be passed to json_encode().
 

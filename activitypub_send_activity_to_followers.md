@@ -1,3 +1,5 @@
+# activitypub_send_activity_to_followers
+
 
 Filters whether to send an Activity to followers.
 

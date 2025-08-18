@@ -1,3 +1,5 @@
+# activitypub_mark_wp_object_as_federated
+
 
 Allow plugins to mark WordPress objects as federated.
 

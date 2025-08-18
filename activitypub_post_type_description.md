@@ -1,3 +1,5 @@
+# activitypub_post_type_description
+
 
 Allow plugins to get the description of a post type.
 

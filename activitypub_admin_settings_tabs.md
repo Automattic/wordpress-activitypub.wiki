@@ -1,3 +1,5 @@
+# activitypub_admin_settings_tabs
+
 
 Filters the tabs displayed in the ActivityPub settings.
 

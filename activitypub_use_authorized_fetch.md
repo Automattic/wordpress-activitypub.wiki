@@ -1,3 +1,5 @@
+# activitypub_use_authorized_fetch
+
 
 Filters whether to use Authorized-Fetch.
 

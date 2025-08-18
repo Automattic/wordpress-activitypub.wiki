@@ -1,3 +1,5 @@
+# activitypub_is_blog_public
+
 
 Filter whether the blog is public.
 

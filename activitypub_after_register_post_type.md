@@ -1,3 +1,5 @@
+# activitypub_after_register_post_type
+
 
 Fires after ActivityPub custom post types have been registered.
 

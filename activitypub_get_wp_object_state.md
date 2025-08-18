@@ -1,3 +1,5 @@
+# activitypub_get_wp_object_state
+
 
 Allow plugins to get the federation state of a WordPress object.
 

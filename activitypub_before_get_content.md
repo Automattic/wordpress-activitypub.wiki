@@ -1,3 +1,5 @@
+# activitypub_before_get_content
+
 
 Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
 

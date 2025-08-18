@@ -1,3 +1,5 @@
+# activitypub_is_user_type_disabled
+
 
 Allow plugins to disable user types for ActivityPub.
 

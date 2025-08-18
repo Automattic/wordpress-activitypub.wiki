@@ -1,3 +1,5 @@
+# activitypub_esc_hashtag
+
 
 Allow defining your own custom hashtag generation rules.
 

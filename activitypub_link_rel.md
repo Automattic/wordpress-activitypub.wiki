@@ -1,3 +1,5 @@
+# activitypub_link_rel
+
 
 Filters the rel attribute for ActivityPub links.
 

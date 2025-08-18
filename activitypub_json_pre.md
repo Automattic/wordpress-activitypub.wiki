@@ -1,3 +1,5 @@
+# activitypub_json_pre
+
 
 Fires before an ActivityPub object is generated and sent to the client.
 

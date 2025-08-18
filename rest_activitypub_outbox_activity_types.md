@@ -1,3 +1,5 @@
+# rest_activitypub_outbox_activity_types
+
 
 Filters the list of activity types to include in the outbox.
 

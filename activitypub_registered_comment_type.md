@@ -1,3 +1,5 @@
+# activitypub_registered_comment_type
+
 
 Fires after a ActivityPub comment type is registered.
 

@@ -1,3 +1,5 @@
+# activitypub_rest_nodeinfo_pre
+
 
 Fires before the NodeInfo data is created and sent to the client.
 

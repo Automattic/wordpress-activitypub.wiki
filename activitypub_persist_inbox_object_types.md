@@ -1,3 +1,5 @@
+# activitypub_persist_inbox_object_types
+
 
 Filters the object types to persist in the inbox.
 
