@@ -1,5 +1,3 @@
-# pre_activitypub_get_upload_baseurl
-
 
 Early filter to allow plugins to set the upload base URL.
 

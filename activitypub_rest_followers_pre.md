@@ -1,5 +1,3 @@
-# activitypub_rest_followers_pre
-
 
 Action triggered prior to the ActivityPub profile being created and sent to the client.
 

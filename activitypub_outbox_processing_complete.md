@@ -1,5 +1,3 @@
-# activitypub_outbox_processing_complete
-
 
 Fires when the followers are complete.
 

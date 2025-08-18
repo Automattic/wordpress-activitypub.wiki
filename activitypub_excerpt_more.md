@@ -1,5 +1,3 @@
-# activitypub_excerpt_more
-
 
 Filters the excerpt more value.
 

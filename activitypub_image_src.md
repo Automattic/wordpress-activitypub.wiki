@@ -1,5 +1,3 @@
-# activitypub_image_src
-
 
 Filter the image source URL.
 

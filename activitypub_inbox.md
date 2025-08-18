@@ -1,5 +1,3 @@
-# activitypub_inbox
-
 
 Fires after an Announce has been received.
 

@@ -1,5 +1,3 @@
-# activitypub_migrate
-
 
 Fires when the system has to be migrated.
 

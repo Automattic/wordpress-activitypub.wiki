@@ -1,5 +1,3 @@
-# activitypub_rest_outbox_query
-
 
 Filters WP_Query arguments when querying Outbox items via the REST API.
 

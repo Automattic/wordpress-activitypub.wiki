@@ -1,5 +1,3 @@
-# activitypub_comment_attachment_ids
-
 
 Filter the attachment IDs for a comment.
 

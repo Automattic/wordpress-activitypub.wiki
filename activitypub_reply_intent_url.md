@@ -1,5 +1,3 @@
-# activitypub_reply_intent_url
-
 
 Filters the reply intent URL.
 

@@ -1,5 +1,3 @@
-# activitypub_rest_moderators
-
 
 Filter the list of moderators.
 

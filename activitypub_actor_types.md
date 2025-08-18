@@ -1,5 +1,3 @@
-# activitypub_actor_types
-
 
 Filters the actor types.
 

@@ -1,5 +1,3 @@
-# activitypub_interactions_starter_kit_url
-
 
 Filters the URL used for importing a Starter Kit collection.
 

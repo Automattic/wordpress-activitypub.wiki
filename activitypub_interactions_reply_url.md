@@ -1,5 +1,3 @@
-# activitypub_interactions_reply_url
-
 
 Filters the URL used for replying to an ActivityPub object.
 

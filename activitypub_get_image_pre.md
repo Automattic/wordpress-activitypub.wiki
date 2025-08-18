@@ -1,5 +1,3 @@
-# activitypub_get_image_pre
-
 
 Hook into the image retrieval process. Before image retrieval.
 

@@ -1,5 +1,3 @@
-# activitypub_outbox_processing_batch_complete
-
 
 Fires when the batch of followers is complete.
 

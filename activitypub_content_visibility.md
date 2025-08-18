@@ -1,5 +1,3 @@
-# activitypub_content_visibility
-
 
 Filters the visibility of a post.
 

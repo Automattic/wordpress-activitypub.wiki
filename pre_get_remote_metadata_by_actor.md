@@ -1,5 +1,3 @@
-# pre_get_remote_metadata_by_actor
-
 
 Filters the metadata before it is retrieved from a remote actor.
 

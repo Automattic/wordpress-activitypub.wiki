@@ -1,5 +1,3 @@
-# activitypub_attachments
-
 
 Filter the attachments for a post.
 

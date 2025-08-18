@@ -1,5 +1,3 @@
-# activitypub_site_supports_blocks
-
 
 Allow plugins to disable block editor support,
 thus disabling blocks registered by the ActivityPub plugin.

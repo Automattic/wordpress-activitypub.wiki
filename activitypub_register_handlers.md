@@ -1,5 +1,3 @@
-# activitypub_register_handlers
-
 
 Register additional handlers.
 

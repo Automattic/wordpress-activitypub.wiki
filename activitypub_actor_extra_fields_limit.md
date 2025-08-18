@@ -1,5 +1,3 @@
-# activitypub_actor_extra_fields_limit
-
 
 Filters the number of extra fields to retrieve for an ActivityPub actor.
 

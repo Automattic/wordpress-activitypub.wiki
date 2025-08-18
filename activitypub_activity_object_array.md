@@ -1,5 +1,3 @@
-# activitypub_activity_object_array
-
 
 Filter the array of the ActivityPub object.
 

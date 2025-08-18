@@ -1,5 +1,3 @@
-# activitypub_rest_outbox_item_error
-
 
 Action triggered when an outbox item is not a WP_Post.
 

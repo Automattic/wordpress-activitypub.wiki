@@ -1,5 +1,3 @@
-# activitypub_handled_create
-
 
 Fires after a Create activity has been handled.
 

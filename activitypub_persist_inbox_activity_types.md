@@ -1,5 +1,3 @@
-# activitypub_persist_inbox_activity_types
-
 
 Filters the activity types to persist in the inbox.
 

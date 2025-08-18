@@ -1,5 +1,3 @@
-# activitypub_add_to_outbox_failed
-
 
 Action triggered when adding an object to the outbox fails.
 

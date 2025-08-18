@@ -1,5 +1,3 @@
-# activitypub_notification
-
 
 Action to send ActivityPub notifications.
 

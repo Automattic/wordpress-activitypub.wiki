@@ -1,5 +1,3 @@
-# activitypub_inbox_post
-
 
 Fires after the ActivityPub inbox has been created and sent to the client.
 

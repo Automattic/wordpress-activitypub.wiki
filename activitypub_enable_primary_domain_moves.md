@@ -1,5 +1,3 @@
-# activitypub_enable_primary_domain_moves
-
 
 Filter to enable automatically moving Fediverse accounts when the domain changes.
 

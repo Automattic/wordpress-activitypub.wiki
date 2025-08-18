@@ -1,5 +1,3 @@
-# activitypub_register_schedulers
-
 
 Register additional schedulers.
 

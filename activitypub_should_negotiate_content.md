@@ -1,5 +1,3 @@
-# activitypub_should_negotiate_content
-
 
 Filters whether content negotiation should be forced.
 

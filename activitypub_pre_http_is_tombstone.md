@@ -1,5 +1,3 @@
-# activitypub_pre_http_is_tombstone
-
 
 Fires before checking if the URL is a tombstone.
 

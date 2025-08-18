@@ -1,5 +1,3 @@
-# activitypub_get_actor_extra_fields
-
 
 Filters the extra fields for an ActivityPub actor.
 

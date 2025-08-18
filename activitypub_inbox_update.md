@@ -1,5 +1,3 @@
-# activitypub_inbox_update
-
 
 Fires when a Create activity is received for an existing comment.
 

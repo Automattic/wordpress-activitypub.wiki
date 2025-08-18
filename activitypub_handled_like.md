@@ -1,5 +1,3 @@
-# activitypub_handled_like
-
 
 Fires after a Like has been handled.
 

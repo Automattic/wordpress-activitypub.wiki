@@ -1,5 +1,3 @@
-# activitypub_followers_pre_remove_follower
-
 
 Fires before a Follower is removed.
 

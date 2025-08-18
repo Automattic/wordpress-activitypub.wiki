@@ -1,5 +1,3 @@
-# activitypub_sent_to_inbox
-
 
 Fires after an Activity has been sent to an inbox.
 

@@ -1,5 +1,3 @@
-# activitypub_new_dm_email
-
 
 Fires at the bottom of the new direct message emails.
 

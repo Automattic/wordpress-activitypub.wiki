@@ -1,5 +1,3 @@
-# activitypub_json_context
-
 
 Filters the ActivityPub JSON-LD context.
 

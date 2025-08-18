@@ -1,5 +1,3 @@
-# activitypub_interactions_follow_url
-
 
 Filters the URL used for following an ActivityPub actor.
 

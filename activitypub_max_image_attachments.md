@@ -1,5 +1,3 @@
-# activitypub_max_image_attachments
-
 
 Filters the maximum number of media attachments allowed in a comment.
 

@@ -1,5 +1,3 @@
-# activitypub_handled_announce
-
 
 Fires after an Announce has been saved.
 

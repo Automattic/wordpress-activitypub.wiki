@@ -1,5 +1,3 @@
-# activitypub_queried_object
-
 
 Filters the queried object.
 

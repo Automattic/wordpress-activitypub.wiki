@@ -1,5 +1,3 @@
-# activitypub_pre_http_post
-
 
 Fires before an HTTP POST request is made.
 

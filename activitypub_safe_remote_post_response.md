@@ -1,5 +1,3 @@
-# activitypub_safe_remote_post_response
-
 
 Action to save the response of the remote POST request.
 

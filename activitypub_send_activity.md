@@ -1,5 +1,3 @@
-# activitypub_send_activity
-
 ## Auto-generated Example
 
 ```php

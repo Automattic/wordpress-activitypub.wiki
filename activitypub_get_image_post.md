@@ -1,5 +1,3 @@
-# activitypub_get_image_post
-
 
 Hook into the image retrieval process. After image retrieval.
 

@@ -1,5 +1,3 @@
-# activitypub_get_image
-
 
 Filter the image URL returned for each post.
 

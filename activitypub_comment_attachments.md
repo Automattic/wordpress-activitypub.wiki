@@ -1,5 +1,3 @@
-# activitypub_comment_attachments
-
 
 Filter the attachments for a comment.
 

@@ -1,5 +1,3 @@
-# activitypub_onboarding_steps
-
 ## Auto-generated Example
 
 ```php

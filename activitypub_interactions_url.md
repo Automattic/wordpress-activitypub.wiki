@@ -1,5 +1,3 @@
-# activitypub_interactions_url
-
 
 Filters the redirect URL.
 

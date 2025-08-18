@@ -1,5 +1,3 @@
-# activitypub_handled_update
-
 
 Fires after an Update activity has been handled.
 

@@ -1,5 +1,3 @@
-# activitypub_rest_outbox_pre
-
 
 Action triggered prior to the ActivityPub profile being created and sent to the client.
 

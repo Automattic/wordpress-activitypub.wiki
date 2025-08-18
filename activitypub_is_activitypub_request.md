@@ -1,5 +1,3 @@
-# activitypub_is_activitypub_request
-
 
 Filters whether the current request is an ActivityPub request.
 

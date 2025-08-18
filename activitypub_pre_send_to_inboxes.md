@@ -1,5 +1,3 @@
-# activitypub_pre_send_to_inboxes
-
 
 Fires before sending an Activity to inboxes.
 
