@@ -35,6 +35,11 @@
 - [`activitypub_locale`](activitypub_locale) Filter the locale of the post.
 - [`activitypub_transform_set`](activitypub_transform_set) Filter the value before it is set to the Activity-Object `$activity_object`.
 
+## class-blocked-actors.php
+
+- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when a domain or keyword is blocked.
+- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when a domain or keyword is unblocked.
+
 ## class-blog.php
 
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
@@ -132,6 +137,11 @@
 ## class-migration.php
 
 - [`activitypub_migrate`](activitypub_migrate) Fires when the system has to be migrated.
+
+## class-moderation.php
+
+- [`activitypub_add_site_block`](activitypub_add_site_block) Fired when a domain or keyword is blocked site-wide.
+- [`activitypub_remove_site_block`](activitypub_remove_site_block) Fired when a domain or keyword is unblocked site-wide.
 
 ## class-moderators-controller.php
 
