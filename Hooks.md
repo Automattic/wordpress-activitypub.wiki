@@ -1,9 +1,4 @@
 
-## activitypub-json.php
-
-- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
-- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
-
 ## class-activitypub.php
 
 - [`activitypub_after_register_post_type`](activitypub_after_register_post_type) Fires after ActivityPub custom post types have been registered.
@@ -104,7 +99,6 @@
 
 - [`activitypub_pre_http_get`](activitypub_pre_http_get) Fires before an HTTP GET request is made.
 - [`activitypub_pre_http_get_remote_object`](activitypub_pre_http_get_remote_object) Filters the preemptive return value of a remote object request.
-- [`activitypub_pre_http_is_tombstone`](activitypub_pre_http_is_tombstone) Fires before checking if the URL is a tombstone.
 - [`activitypub_pre_http_post`](activitypub_pre_http_post) Fires before an HTTP POST request is made.
 - [`activitypub_remote_get_timeout`](activitypub_remote_get_timeout) Filters the timeout duration for remote GET requests in ActivityPub.
 - [`activitypub_safe_remote_get_response`](activitypub_safe_remote_get_response) Action to save the response of the remote GET request.
@@ -208,6 +202,10 @@
 
 - [`activitypub_surge_cache_config_file`](activitypub_surge_cache_config_file) Filter the config file path.
 
+## class-tombstone.php
+
+- [`activitypub_pre_http_is_tombstone`](activitypub_pre_http_is_tombstone) Fires before checking if the URL is a tombstone.
+
 ## class-undo.php
 
 - [`activitypub_handled_undo`](activitypub_handled_undo) Fires after an "Undo" activity has been handled.
@@ -270,3 +268,8 @@
 ## new-mention.php
 
 - [`activitypub_new_mention_email`](activitypub_new_mention_email) Fires at the bottom of the new mention emails.
+
+## tombstone-json.php
+
+- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
+- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.

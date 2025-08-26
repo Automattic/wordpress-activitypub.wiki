@@ -24,7 +24,7 @@ add_filter( 'activitypub_send_activity', 'my_activitypub_send_activity_callback'
 
 ## Files
 
-- [includes/class-dispatcher.php:76](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L76)
+- [includes/class-dispatcher.php:77](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L77)
 ```php
 \do_action(
 				'activitypub_send_activity',

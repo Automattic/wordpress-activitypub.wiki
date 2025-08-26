@@ -23,6 +23,11 @@ add_filter( 'activitypub_json_pre', 'my_activitypub_json_pre_callback' );
 
 ## Files
 
+- [templates/tombstone-json.php:17](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/tombstone-json.php#L17)
+```php
+\do_action( 'activitypub_json_pre', $object )
+```
+
 - [templates/activitypub-json.php:15](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/activitypub-json.php#L15)
 ```php
 \do_action( 'activitypub_json_pre', $object )

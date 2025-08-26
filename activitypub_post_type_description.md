@@ -27,7 +27,7 @@ add_filter( 'activitypub_post_type_description', 'my_activitypub_post_type_descr
 
 ## Files
 
-- [includes/functions.php:883](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L883)
+- [includes/functions.php:877](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L877)
 ```php
 apply_filters( 'activitypub_post_type_description', $description, $post_type->name, $post_type )
 ```

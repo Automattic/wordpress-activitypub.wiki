@@ -23,7 +23,7 @@ add_filter( 'activitypub_pre_http_is_tombstone', 'my_activitypub_pre_http_is_tom
 
 ## Files
 
-- [includes/class-http.php:190](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L190)
+- [includes/class-tombstone.php:89](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-tombstone.php#L89)
 ```php
 \do_action( 'activitypub_pre_http_is_tombstone', $url )
 ```
