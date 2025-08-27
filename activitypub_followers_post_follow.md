@@ -27,7 +27,7 @@ add_action( 'activitypub_followers_post_follow', 'my_activitypub_followers_post_
 
 ## Files
 
-- [includes/handler/class-follow.php:56](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L56)
+- [includes/handler/class-follow.php:61](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L61)
 ```php
 do_action( 'activitypub_followers_post_follow', $activity['actor'], $activity, $user_id, $remote_actor )
 ```
