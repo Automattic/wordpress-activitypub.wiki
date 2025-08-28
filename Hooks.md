@@ -1,4 +1,13 @@
 
+## activitypub-json.php
+
+- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
+- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
+
+## class-activity-object.php
+
+- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
+
 ## class-activitypub.php
 
 - [`activitypub_after_register_post_type`](activitypub_after_register_post_type) Fires after ActivityPub custom post types have been registered.
@@ -10,13 +19,9 @@
 
 ## class-actors-inbox-controller.php
 
-- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
-- [`activitypub_inbox_`](activitypub_inbox_) ActivityPub inbox action for specific activity types.
 - [`activitypub_inbox_post`](activitypub_inbox_post) Fires after the ActivityPub inbox has been created and sent to the client.
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filters the ActivityPub inbox data before it is sent to the client.
-- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Fires before the ActivityPub inbox is created and sent to the client.
-- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-actors.php
 
@@ -25,6 +30,7 @@
 ## class-announce.php
 
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an Announce has been saved.
+- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 
 ## class-base.php
 
@@ -35,13 +41,9 @@
 - [`activitypub_locale`](activitypub_locale) Filter the locale of the post.
 - [`activitypub_transform_set`](activitypub_transform_set) Filter the value before it is set to the Activity-Object `$activity_object`.
 
-## class-blocked-actors.php
-
-- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when a domain or keyword is blocked.
-- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when a domain or keyword is unblocked.
-
 ## class-blog.php
 
+- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
 ## class-comment.php
@@ -109,6 +111,12 @@
 - [`activitypub_safe_remote_get_response`](activitypub_safe_remote_get_response) Action to save the response of the remote GET request.
 - [`activitypub_safe_remote_post_response`](activitypub_safe_remote_post_response) Action to save the response of the remote POST request.
 
+## class-inbox-controller.php
+
+- [`activitypub_inbox_`](activitypub_inbox_) ActivityPub inbox action for specific activity types.
+- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
+- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
+
 ## class-inbox.php
 
 - [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an inbox item has been handled.
@@ -141,7 +149,9 @@
 ## class-moderation.php
 
 - [`activitypub_add_site_block`](activitypub_add_site_block) Fired when a domain or keyword is blocked site-wide.
+- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when an actor is blocked.
 - [`activitypub_remove_site_block`](activitypub_remove_site_block) Fired when a domain or keyword is unblocked site-wide.
+- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when an actor is unblocked.
 
 ## class-moderators-controller.php
 
@@ -177,7 +187,6 @@
 - [`activitypub_attachment_ids`](activitypub_attachment_ids) Filter the attachment IDs for a post.
 - [`activitypub_attachments`](activitypub_attachments) Filter the attachments for a post.
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
-- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
 - [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
 - [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a comment.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
@@ -223,10 +232,6 @@
 ## class-update.php
 
 - [`activitypub_handled_update`](activitypub_handled_update) Fires after an Update activity has been handled.
-
-## class-user.php
-
-- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 
 ## class-webfinger-controller.php
 
@@ -278,8 +283,3 @@
 ## new-mention.php
 
 - [`activitypub_new_mention_email`](activitypub_new_mention_email) Fires at the bottom of the new mention emails.
-
-## tombstone-json.php
-
-- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
-- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
