@@ -25,7 +25,7 @@ add_filter( 'activitypub_persist_inbox_activity_types', 'my_activitypub_persist_
 
 - [includes/handler/class-inbox.php:42](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-inbox.php#L42)
 ```php
-\apply_filters( 'activitypub_persist_inbox_activity_types', array( 'Create', 'Update' ) )
+\apply_filters( 'activitypub_persist_inbox_activity_types', array( 'Create', 'Update', 'Follow' ) )
 ```
 
 
