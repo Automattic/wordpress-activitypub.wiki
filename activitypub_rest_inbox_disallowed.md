@@ -27,17 +27,17 @@ add_action( 'activitypub_rest_inbox_disallowed', 'my_activitypub_rest_inbox_disa
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:151](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L151)
+- [includes/rest/class-inbox-controller.php:150](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L150)
 ```php
 do_action( 'activitypub_rest_inbox_disallowed', $data, null, $type, $activity )
 ```
 
-- [includes/rest/class-inbox-controller.php:180](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L180)
+- [includes/rest/class-inbox-controller.php:179](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L179)
 ```php
 \do_action( 'activitypub_rest_inbox_disallowed', $data, $user_id, $type, $activity )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:180](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L180)
+- [includes/rest/class-actors-inbox-controller.php:178](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L178)
 ```php
 do_action( 'activitypub_rest_inbox_disallowed', $data, $user_id, $type, $activity )
 ```

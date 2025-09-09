@@ -23,7 +23,7 @@ add_filter( 'activitypub_rest_outbox_pre', 'my_activitypub_rest_outbox_pre_callb
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L111)
+- [includes/rest/class-outbox-controller.php:112](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L112)
 ```php
 \do_action( 'activitypub_rest_outbox_pre', $request )
 ```

@@ -23,7 +23,7 @@ add_filter( 'activitypub_rest_outbox_post', 'my_activitypub_rest_outbox_post_cal
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:220](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L220)
+- [includes/rest/class-outbox-controller.php:221](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L221)
 ```php
 \do_action( 'activitypub_rest_outbox_post', $request )
 ```

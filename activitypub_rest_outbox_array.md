@@ -25,7 +25,7 @@ add_filter( 'activitypub_rest_outbox_array', 'my_activitypub_rest_outbox_array_c
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:211](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L211)
+- [includes/rest/class-outbox-controller.php:212](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L212)
 ```php
 \apply_filters( 'activitypub_rest_outbox_array', $response, $request )
 ```

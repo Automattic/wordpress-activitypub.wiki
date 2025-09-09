@@ -23,7 +23,7 @@ add_filter( 'activitypub_pre_http_get', 'my_activitypub_pre_http_get_callback' )
 
 ## Files
 
-- [includes/class-http.php:100](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L100)
+- [includes/class-http.php:99](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L99)
 ```php
 \do_action( 'activitypub_pre_http_get', $url )
 ```
