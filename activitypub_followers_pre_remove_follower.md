@@ -29,7 +29,7 @@ add_filter( 'activitypub_followers_pre_remove_follower', 'my_activitypub_followe
 
 - [includes/collection/class-followers.php:94](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-followers.php#L94)
 ```php
-\do_action( 'activitypub_followers_pre_remove_follower', $post, $user_id, Actors::get_actor( $post ) )
+\do_action( 'activitypub_followers_pre_remove_follower', $post, $user_id, Remote_Actors::get_actor( $post ) )
 ```
 
 
