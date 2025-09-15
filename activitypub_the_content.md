@@ -25,7 +25,7 @@ add_filter( 'activitypub_the_content', 'my_activitypub_the_content_callback', 10
 
 ## Files
 
-- [includes/transformer/class-post.php:539](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L539)
+- [includes/transformer/class-post.php:538](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L538)
 ```php
 \apply_filters( 'activitypub_the_content', $content, $post )
 ```
