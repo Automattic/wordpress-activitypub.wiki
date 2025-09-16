@@ -23,12 +23,12 @@ add_filter( 'activitypub_construct_model_actor', 'my_activitypub_construct_model
 
 ## Files
 
-- [includes/model/class-blog.php:58](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L58)
+- [includes/model/class-blog.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L60)
 ```php
 \do_action( 'activitypub_construct_model_actor', $this )
 ```
 
-- [includes/model/class-user.php:73](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-user.php#L73)
+- [includes/model/class-user.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-user.php#L75)
 ```php
 \do_action( 'activitypub_construct_model_actor', $this )
 ```
