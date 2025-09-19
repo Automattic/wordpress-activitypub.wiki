@@ -41,7 +41,7 @@ apply_filters(
 		)
 ```
 
-- [includes/transformer/class-post.php:632](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L632)
+- [includes/transformer/class-post.php:645](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L645)
 ```php
 apply_filters(
 			'activitypub_extract_mentions',
