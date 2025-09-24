@@ -35,7 +35,7 @@ add_filter( 'activitypub_defer_signature_verification', 'my_activitypub_defer_si
 
 ## Files
 
-- [includes/rest/class-server.php:71](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-server.php#L71)
+- [includes/rest/class-server.php:64](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-server.php#L64)
 ```php
 \apply_filters( 'activitypub_defer_signature_verification', false, $request )
 ```
