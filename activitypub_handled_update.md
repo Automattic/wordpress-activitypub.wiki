@@ -1,19 +1,19 @@
 
-Fires after an Update activity has been handled.
+Fires after an ActivityPub Update activity has been handled.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires after an Update activity has been handled.
+ * Fires after an ActivityPub Update activity has been handled.
  *
- * @param array            $activity 
- * @param Activitypub\null $user 
- * @param int|array        $state 
- * @param WP_Comment       $reaction 
+ * @param array                            $activity 
+ * @param int                              $user_id 
+ * @param bool                             $success 
+ * @param array|string|int|\WP_Error|false $result 
  * @return array The filtered value.
  */
-function my_activitypub_handled_update_callback( array $activity, Activitypub\null $user, int|array $state, WP_Comment $reaction = null ) {
+function my_activitypub_handled_update_callback( array $activity, int $user_id, bool $success, array|string|int|\WP_Error|false $result ) {
     // Your code here.
     return $activity;
 }
@@ -22,16 +22,21 @@ add_filter( 'activitypub_handled_update', 'my_activitypub_handled_update_callbac
 
 ## Parameters
 
-- *`array`* `$activity` The complete Update activity data.
-- *`Activitypub\null`* `$user` Always null for Update activities.
-- *`int|array`* `$state` 1 if comment was updated successfully, error data otherwise.
-- *`WP_Comment|null`* `$reaction` The updated comment object if successful, null otherwise.
+- *`array`* `$activity` The ActivityPub activity data.
+- *`int`* `$user_id` The local user ID.
+- *`bool`* `$success` True on success, false otherwise.
+- *`array|string|int|\WP_Error|false`* `$result` The updated comment, or null if update failed.
 
 ## Files
 
-- [includes/handler/class-update.php:100](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L100)
+- [includes/handler/class-update.php:99](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L99)
 ```php
-\do_action( 'activitypub_handled_update', $activity, null, $state, $reaction )
+\do_action( 'activitypub_handled_update', $activity, $user_id, $success, $result )
+```
+
+- [includes/handler/class-update.php:126](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L126)
+```php
+\do_action( 'activitypub_handled_update', $activity, $user_id, $state, $actor )
 ```
 
 

@@ -4,6 +4,10 @@
 - [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
 - [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
 
+## class-accept.php
+
+- [`activitypub_handled_accept`](activitypub_handled_accept) Fires after an ActivityPub Accept activity has been handled.
+
 ## class-activity-object.php
 
 - [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
@@ -28,7 +32,7 @@
 
 ## class-announce.php
 
-- [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an Announce has been saved.
+- [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an ActivityPub Announce activity has been handled.
 - [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 
 ## class-base.php
@@ -53,8 +57,12 @@
 
 ## class-create.php
 
-- [`activitypub_handled_create`](activitypub_handled_create) Fires after a Create activity has been handled.
+- [`activitypub_handled_create`](activitypub_handled_create) Fires after an ActivityPub Create activity has been handled.
 - [`activitypub_inbox_update`](activitypub_inbox_update) Fires when a Create activity is received for an existing comment.
+
+## class-delete.php
+
+- [`activitypub_handled_delete`](activitypub_handled_delete) Fires after an ActivityPub Delete activity has been handled.
 
 ## class-dispatcher.php
 
@@ -78,7 +86,7 @@
 
 ## class-follow.php
 
-- [`activitypub_followers_post_follow`](activitypub_followers_post_follow) Fires after a new follower has been added.
+- [`activitypub_handled_follow`](activitypub_handled_follow) Fires after a Follow activity has been handled.
 
 ## class-followers-controller.php
 
@@ -118,7 +126,7 @@
 
 ## class-inbox.php
 
-- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an inbox item has been handled.
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_persist_inbox_activity_types`](activitypub_persist_inbox_activity_types) Filters the activity types to persist in the inbox.
 - [`activitypub_persist_inbox_object_types`](activitypub_persist_inbox_object_types) Filters the object types to persist in the inbox.
 
@@ -131,7 +139,7 @@
 
 ## class-like.php
 
-- [`activitypub_handled_like`](activitypub_handled_like) Fires after a Like has been handled.
+- [`activitypub_handled_like`](activitypub_handled_like) Fires after an ActivityPub Like activity has been handled.
 
 ## class-link.php
 
@@ -159,14 +167,11 @@
 ## class-move.php
 
 - [`activitypub_enable_primary_domain_moves`](activitypub_enable_primary_domain_moves) Filter to enable automatically moving Fediverse accounts when the domain changes.
+- [`activitypub_handled_move`](activitypub_handled_move) Fires after an ActivityPub Move activity has been handled.
 
 ## class-nodeinfo-controller.php
 
 - [`activitypub_rest_nodeinfo_pre`](activitypub_rest_nodeinfo_pre) Fires before the NodeInfo data is created and sent to the client.
-
-## class-notification.php
-
-- [`activitypub_notification`](activitypub_notification) Action to send ActivityPub notifications.
 
 ## class-outbox-controller.php
 
@@ -202,6 +207,10 @@
 - [`activitypub_queried_object`](activitypub_queried_object) Filters the queried object.
 - [`activitypub_should_negotiate_content`](activitypub_should_negotiate_content) Filters whether content negotiation should be forced.
 
+## class-reject.php
+
+- [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
+
 ## class-scheduler.php
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
@@ -230,11 +239,11 @@
 
 ## class-undo.php
 
-- [`activitypub_handled_undo`](activitypub_handled_undo) Fires after an "Undo" activity has been handled.
+- [`activitypub_handled_undo`](activitypub_handled_undo) Fires after an ActivityPub Undo activity has been handled.
 
 ## class-update.php
 
-- [`activitypub_handled_update`](activitypub_handled_update) Fires after an Update activity has been handled.
+- [`activitypub_handled_update`](activitypub_handled_update) Fires after an ActivityPub Update activity has been handled.
 
 ## class-webfinger-controller.php
 

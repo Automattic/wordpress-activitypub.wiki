@@ -1,19 +1,19 @@
 
-Fires after a Create activity has been handled.
+Fires after an ActivityPub Create activity has been handled.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires after a Create activity has been handled.
+ * Fires after an ActivityPub Create activity has been handled.
  *
- * @param array                $activity 
- * @param int                  $user_id 
- * @param WP_Comment|\WP_Error $state 
- * @param WP_Comment|\WP_Error $reaction 
+ * @param array                            $activity 
+ * @param int                              $user_id 
+ * @param bool                             $success 
+ * @param array|string|int|\WP_Error|false $result 
  * @return array The filtered value.
  */
-function my_activitypub_handled_create_callback( array $activity, int $user_id, WP_Comment|\WP_Error $state, WP_Comment|\WP_Error $reaction = null ) {
+function my_activitypub_handled_create_callback( array $activity, int $user_id, bool $success, array|string|int|\WP_Error|false $result ) {
     // Your code here.
     return $activity;
 }
@@ -22,16 +22,16 @@ add_filter( 'activitypub_handled_create', 'my_activitypub_handled_create_callbac
 
 ## Parameters
 
-- *`array`* `$activity` The activity-object.
-- *`int`* `$user_id` The id of the local blog-user.
-- *`WP_Comment|\WP_Error`* `$state` The comment object or WP_Error.
-- *`WP_Comment|\WP_Error|null`* `$reaction` The reaction object or WP_Error.
+- *`array`* `$activity` The ActivityPub activity data.
+- *`int`* `$user_id` The local user ID.
+- *`bool`* `$success` True on success, false otherwise.
+- *`array|string|int|\WP_Error|false`* `$result` The WP_Comment object of the created comment, or null if creation failed.
 
 ## Files
 
-- [includes/handler/class-create.php:79](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L79)
+- [includes/handler/class-create.php:80](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L80)
 ```php
-\do_action( 'activitypub_handled_create', $activity, $user_id, $state, $reaction )
+\do_action( 'activitypub_handled_create', $activity, $user_id, $success, $result )
 ```
 
 
