@@ -23,7 +23,7 @@ add_filter( 'activitypub_use_authorized_fetch', 'my_activitypub_use_authorized_f
 
 ## Files
 
-- [includes/functions.php:1431](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1431)
+- [includes/functions.php:1451](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1451)
 ```php
 apply_filters( 'activitypub_use_authorized_fetch', $use )
 ```

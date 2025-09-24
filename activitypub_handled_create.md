@@ -29,7 +29,7 @@ add_filter( 'activitypub_handled_create', 'my_activitypub_handled_create_callbac
 
 ## Files
 
-- [includes/handler/class-create.php:90](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L90)
+- [includes/handler/class-create.php:79](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L79)
 ```php
 \do_action( 'activitypub_handled_create', $activity, $user_id, $state, $reaction )
 ```

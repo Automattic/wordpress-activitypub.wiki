@@ -33,7 +33,7 @@ add_filter( 'activitypub_content_visibility', 'my_activitypub_content_visibility
 
 ## Files
 
-- [includes/functions.php:1358](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1358)
+- [includes/functions.php:1378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1378)
 ```php
 \apply_filters( 'activitypub_content_visibility', $_visibility, $post )
 ```
