@@ -10,7 +10,6 @@
 
 ## class-activitypub.php
 
-- [`activitypub_after_register_post_type`](activitypub_after_register_post_type) Fires after ActivityPub custom post types have been registered.
 - [`activitypub_preview_template`](activitypub_preview_template) Filter the template used for the ActivityPub preview.
 
 ## class-actors-controller.php
@@ -181,6 +180,10 @@
 
 - [`activitypub_get_outbox_activity`](activitypub_get_outbox_activity) Filters the Activity object before it is returned.
 - [`rest_activitypub_outbox_activity_types`](rest_activitypub_outbox_activity_types) Filters the list of activity types to include in the outbox.
+
+## class-post-types.php
+
+- [`activitypub_after_register_post_type`](activitypub_after_register_post_type) Fires after ActivityPub custom post types have been registered.
 
 ## class-post.php
 
