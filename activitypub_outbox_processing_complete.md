@@ -33,7 +33,7 @@ add_filter( 'activitypub_outbox_processing_complete', 'my_activitypub_outbox_pro
 
 ## Files
 
-- [includes/class-dispatcher.php:123](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L123)
+- [includes/class-dispatcher.php:126](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L126)
 ```php
 \do_action( 'activitypub_outbox_processing_complete', $inboxes, $json, $outbox_item->post_author, $outbox_item_id, $batch_size, $offset )
 ```
