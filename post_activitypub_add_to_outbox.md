@@ -29,7 +29,7 @@ add_filter( 'post_activitypub_add_to_outbox', 'my_post_activitypub_add_to_outbox
 
 ## Files
 
-- [includes/functions.php:1560](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1560)
+- [includes/functions.php:1566](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1566)
 ```php
 \do_action( 'post_activitypub_add_to_outbox', $outbox_activity_id, $activity, $user_id, $content_visibility )
 ```
