@@ -23,7 +23,7 @@ add_filter( 'activitypub_reply_intent_params', 'my_activitypub_reply_intent_para
 
 ## Files
 
-- [includes/functions.php:1120](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1120)
+- [includes/functions.php:1125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1125)
 ```php
 \apply_filters( 'activitypub_reply_intent_params', array() )
 ```
