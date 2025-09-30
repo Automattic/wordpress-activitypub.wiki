@@ -51,6 +51,7 @@
 ## class-blocked-actors.php
 
 - [`activitypub_add_user_block`](activitypub_add_user_block) Fired when a domain or keyword is blocked.
+- [`activitypub_blocked_actors_row_actions`](activitypub_blocked_actors_row_actions) Filters the array of row action links on the Blocked Actors list table.
 - [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when a domain or keyword is unblocked.
 
 ## class-blog.php
@@ -104,10 +105,15 @@
 ## class-followers.php
 
 - [`activitypub_followers_pre_remove_follower`](activitypub_followers_pre_remove_follower) Fires before a Follower is removed.
+- [`activitypub_followers_row_actions`](activitypub_followers_row_actions) Filters the array of row action links for each follower in the Followers list table.
 
 ## class-following-controller.php
 
 - [`activitypub_rest_following_pre`](activitypub_rest_following_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
+
+## class-following.php
+
+- [`activitypub_following_row_actions`](activitypub_following_row_actions) Filters the array of row action links on the Following list table.
 
 ## class-generic-object.php
 
