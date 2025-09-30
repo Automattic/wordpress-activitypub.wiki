@@ -157,6 +157,7 @@
 ## class-migration.php
 
 - [`activitypub_migrate`](activitypub_migrate) Fires when the system has to be migrated.
+- [`added_post_meta`](added_post_meta) Fires when post meta is added.
 
 ## class-moderation.php
 
