@@ -12,10 +12,6 @@
 
 - [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
 
-## class-activitypub.php
-
-- [`activitypub_preview_template`](activitypub_preview_template) Filter the template used for the ActivityPub preview.
-
 ## class-actors-controller.php
 
 - [`activitypub_rest_users_pre`](activitypub_rest_users_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
@@ -216,6 +212,10 @@
 ## class-reject.php
 
 - [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
+
+## class-router.php
+
+- [`activitypub_preview_template`](activitypub_preview_template) Filter the template used for the ActivityPub preview.
 
 ## class-scheduler.php
 
