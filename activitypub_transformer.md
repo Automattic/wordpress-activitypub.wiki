@@ -71,7 +71,7 @@ add_filter( 'activitypub_transformer', 'my_activitypub_transformer_callback', 10
 
 ## Files
 
-- [includes/transformer/class-factory.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-factory.php#L75)
+- [includes/transformer/class-factory.php:76](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-factory.php#L76)
 ```php
 \apply_filters( 'activitypub_transformer', null, $data, $class )
 ```
