@@ -29,12 +29,12 @@ add_filter( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:188](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L188)
+- [includes/rest/class-actors-inbox-controller.php:189](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L189)
 ```php
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity )
 ```
 
-- [includes/rest/class-inbox-controller.php:177](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L177)
+- [includes/rest/class-inbox-controller.php:178](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L178)
 ```php
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity )
 ```

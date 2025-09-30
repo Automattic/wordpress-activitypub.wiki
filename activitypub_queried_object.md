@@ -23,7 +23,7 @@ add_filter( 'activitypub_queried_object', 'my_activitypub_queried_object_callbac
 
 ## Files
 
-- [includes/class-query.php:210](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-query.php#L210)
+- [includes/class-query.php:215](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-query.php#L215)
 ```php
 apply_filters( 'activitypub_queried_object', $queried_object )
 ```

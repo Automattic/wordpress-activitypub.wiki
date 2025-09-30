@@ -210,6 +210,10 @@
 - [`activitypub_queried_object`](activitypub_queried_object) Filters the queried object.
 - [`activitypub_should_negotiate_content`](activitypub_should_negotiate_content) Filters whether content negotiation should be forced.
 
+## class-quote-request.php
+
+- [`activitypub_handled_quote_request`](activitypub_handled_quote_request) Fires after an ActivityPub QuoteRequest activity has been handled.
+
 ## class-reject.php
 
 - [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
