@@ -176,6 +176,7 @@
 ## class-nodeinfo-controller.php
 
 - [`activitypub_rest_nodeinfo_pre`](activitypub_rest_nodeinfo_pre) Fires before the NodeInfo data is created and sent to the client.
+- [`nodeinfo_data`](nodeinfo_data) Filter the NodeInfo data.
 
 ## class-outbox-controller.php
 

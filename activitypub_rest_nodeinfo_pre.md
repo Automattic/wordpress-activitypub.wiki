@@ -23,7 +23,7 @@ add_filter( 'activitypub_rest_nodeinfo_pre', 'my_activitypub_rest_nodeinfo_pre_c
 
 ## Files
 
-- [includes/rest/class-nodeinfo-controller.php:120](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-nodeinfo-controller.php#L120)
+- [includes/rest/class-nodeinfo-controller.php:126](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-nodeinfo-controller.php#L126)
 ```php
 \do_action( 'activitypub_rest_nodeinfo_pre', $version )
 ```
