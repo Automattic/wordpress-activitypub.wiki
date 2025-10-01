@@ -27,7 +27,7 @@ add_filter( 'activitypub_interactions_starter_kit_url', 'my_activitypub_interact
 
 ## Files
 
-- [includes/rest/class-interaction-controller.php:150](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L150)
+- [includes/rest/class-interaction-controller.php:156](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L156)
 ```php
 \apply_filters( 'activitypub_interactions_starter_kit_url', $redirect_url, $uri, $object )
 ```
