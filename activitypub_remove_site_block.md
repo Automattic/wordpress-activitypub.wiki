@@ -25,7 +25,7 @@ add_filter( 'activitypub_remove_site_block', 'my_activitypub_remove_site_block_c
 
 ## Files
 
-- [includes/class-moderation.php:250](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L250)
+- [includes/class-moderation.php:251](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L251)
 ```php
 \do_action( 'activitypub_remove_site_block', $value, $type )
 ```

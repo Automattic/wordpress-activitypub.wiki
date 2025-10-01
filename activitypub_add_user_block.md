@@ -32,7 +32,7 @@ add_filter( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callbac
 \do_action( 'activitypub_add_user_block', $value, Moderation::TYPE_ACTOR, $user_id )
 ```
 
-- [includes/class-moderation.php:128](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L128)
+- [includes/class-moderation.php:129](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L129)
 ```php
 \do_action( 'activitypub_add_user_block', $value, $type, $user_id )
 ```

@@ -25,7 +25,7 @@ add_filter( 'activitypub_add_site_block', 'my_activitypub_add_site_block_callbac
 
 ## Files
 
-- [includes/class-moderation.php:214](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L214)
+- [includes/class-moderation.php:215](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L215)
 ```php
 \do_action( 'activitypub_add_site_block', $value, $type )
 ```

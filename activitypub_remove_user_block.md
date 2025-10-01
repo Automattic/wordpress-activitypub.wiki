@@ -32,7 +32,7 @@ add_filter( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_c
 \do_action( 'activitypub_remove_user_block', $value, Moderation::TYPE_ACTOR, $user_id )
 ```
 
-- [includes/class-moderation.php:165](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L165)
+- [includes/class-moderation.php:166](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L166)
 ```php
 \do_action( 'activitypub_remove_user_block', $value, $type, $user_id )
 ```
