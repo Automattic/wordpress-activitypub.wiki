@@ -7,13 +7,13 @@ Filter the ActivityPub object validation.
 /**
  * Filter the ActivityPub object validation.
  *
- * @param bool   $validate 
- * @param array  $param 
- * @param object $request 
- * @param string $key 
+ * @param bool            $validate 
+ * @param array           $param 
+ * @param WP_REST_Request $request 
+ * @param string          $key 
  * @return bool The filtered value.
  */
-function my_activitypub_validate_object_callback( bool $validate, array $param, object $request, string $key ) {
+function my_activitypub_validate_object_callback( bool $validate, array $param, WP_REST_Request $request, string $key ) {
     // Your code here.
     return $validate;
 }
@@ -24,7 +24,7 @@ add_filter( 'activitypub_validate_object', 'my_activitypub_validate_object_callb
 
 - *`bool`* `$validate` The validation result.
 - *`array`* `$param` The object data.
-- *`object`* `$request` The request object.
+- *`WP_REST_Request`* `$request` The request object.
 - *`string`* `$key` The key.
 
 ## Files
