@@ -4,10 +4,6 @@
 - [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
 - [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
 
-## bootstrap.php
-
-- [`tests_allow_http_request`](tests_allow_http_request) Allow HTTP requests to be made.
-
 ## class-accept.php
 
 - [`activitypub_handled_accept`](activitypub_handled_accept) Fires after an ActivityPub Accept activity has been handled.
@@ -15,11 +11,6 @@
 ## class-activity-object.php
 
 - [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
-
-## class-activitypub-testcase-cache-http.php
-
-- [`fake_http_response`](fake_http_response) Filters the return value of an HTTP request.
-- [`rest_api_init`](rest_api_init)
 
 ## class-actors-controller.php
 
@@ -185,6 +176,7 @@
 ## class-nodeinfo-controller.php
 
 - [`activitypub_rest_nodeinfo_pre`](activitypub_rest_nodeinfo_pre) Fires before the NodeInfo data is created and sent to the client.
+- [`nodeinfo_data`](nodeinfo_data) Filter the NodeInfo data.
 
 ## class-outbox-controller.php
 
@@ -252,53 +244,6 @@
 ## class-surge.php
 
 - [`activitypub_surge_cache_config_file`](activitypub_surge_cache_config_file) Filter the config file path.
-
-## class-test-enable-mastodon-apps.php
-
-- [`mastodon_api_account`](mastodon_api_account)
-
-## class-test-jetpack.php
-
-- [`jetpack_sync_comment_meta_whitelist`](jetpack_sync_comment_meta_whitelist)
-- [`jetpack_sync_post_meta_whitelist`](jetpack_sync_post_meta_whitelist)
-- [`jetpack_sync_whitelisted_comment_types`](jetpack_sync_whitelisted_comment_types)
-
-## class-test-nodeinfo.php
-
-- [`nodeinfo2_data`](nodeinfo2_data)
-- [`nodeinfo_data`](nodeinfo_data) Filter the NodeInfo data.
-- [`wellknown_nodeinfo_data`](wellknown_nodeinfo_data)
-
-## class-test-scheduler.php
-
-- [`activitypub_create_post_outbox_items`](activitypub_create_post_outbox_items)
-- [`activitypub_update_comment_counts`](activitypub_update_comment_counts)
-
-## class-test-seriously-simple-podcasting.php
-
-- [`plugins_loaded`](plugins_loaded)
-
-## class-test-signature.php
-
-- [`http_request_args`](http_request_args)
-- [`http_response`](http_response)
-
-## class-test-stream-connector.php
-
-- [`wp_stream_connectors`](wp_stream_connectors)
-
-## class-test-surge.php
-
-- [`activate_surge/surge.php`](activate_surge/surge.php)
-- [`deactivate_surge/surge.php`](deactivate_surge/surge.php)
-
-## class-test-webfinger.php
-
-- [`webfinger_user_data`](webfinger_user_data)
-
-## class-test-yoast-seo.php
-
-- [`site_status_tests`](site_status_tests)
 
 ## class-tombstone.php
 
