@@ -6,18 +6,19 @@ Register additional schedulers.
 ```php
 /**
  * Register additional schedulers.
+ * @return mixed The filtered value.
  */
 function my_activitypub_register_schedulers_callback() {
     // Your code here.
 }
-add_action( 'activitypub_register_schedulers', 'my_activitypub_register_schedulers_callback' );
+add_filter( 'activitypub_register_schedulers', 'my_activitypub_register_schedulers_callback' );
 ```
 
 ## Files
 
-- [includes/class-scheduler.php:67](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L67)
+- [includes/class-scheduler.php:70](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L70)
 ```php
-do_action( 'activitypub_register_schedulers' )
+\do_action( 'activitypub_register_schedulers' )
 ```
 
 
