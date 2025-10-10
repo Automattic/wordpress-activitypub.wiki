@@ -16,7 +16,7 @@ add_filter( 'activitypub_rest_inbox_pre', 'my_activitypub_rest_inbox_pre_callbac
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:120](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L120)
+- [includes/rest/class-actors-inbox-controller.php:119](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L119)
 ```php
 \do_action( 'activitypub_rest_inbox_pre' )
 ```

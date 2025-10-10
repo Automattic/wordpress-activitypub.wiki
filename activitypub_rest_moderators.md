@@ -23,7 +23,7 @@ add_filter( 'activitypub_rest_moderators', 'my_activitypub_rest_moderators_callb
 
 ## Files
 
-- [includes/rest/class-moderators-controller.php:70](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-moderators-controller.php#L70)
+- [includes/rest/class-moderators-controller.php:90](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-moderators-controller.php#L90)
 ```php
 apply_filters( 'activitypub_rest_moderators', $actors )
 ```

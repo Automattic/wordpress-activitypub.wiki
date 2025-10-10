@@ -25,7 +25,7 @@ add_filter( 'activitypub_is_user_type_disabled', 'my_activitypub_is_user_type_di
 
 ## Files
 
-- [includes/functions.php:459](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L459)
+- [includes/functions.php:463](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L463)
 ```php
 apply_filters( 'activitypub_is_user_type_disabled', $disabled, $type )
 ```
