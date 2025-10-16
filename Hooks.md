@@ -64,7 +64,7 @@
 ## class-create.php
 
 - [`activitypub_handled_create`](activitypub_handled_create) Fires after an ActivityPub Create activity has been handled.
-- [`activitypub_inbox_update`](activitypub_inbox_update) Fires when a Create activity is received for an existing comment.
+- [`activitypub_inbox_update`](activitypub_inbox_update) Fires when a Create activity is received for an existing object.
 
 ## class-delete.php
 

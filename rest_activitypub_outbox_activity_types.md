@@ -28,7 +28,7 @@ add_filter( 'rest_activitypub_outbox_activity_types', 'my_rest_activitypub_outbo
 apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
 ```
 
-- [includes/collection/class-outbox.php:334](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L334)
+- [includes/collection/class-outbox.php:339](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L339)
 ```php
 \apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
 ```

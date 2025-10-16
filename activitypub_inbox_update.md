@@ -1,11 +1,11 @@
 
-Fires when a Create activity is received for an existing comment.
+Fires when a Create activity is received for an existing object.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires when a Create activity is received for an existing comment.
+ * Fires when a Create activity is received for an existing object.
  *
  * @param array                         $activity 
  * @param int                           $user_id 
@@ -27,7 +27,12 @@ add_filter( 'activitypub_inbox_update', 'my_activitypub_inbox_update_callback', 
 
 ## Files
 
-- [includes/handler/class-create.php:56](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L56)
+- [includes/handler/class-create.php:85](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L85)
+```php
+\do_action( 'activitypub_inbox_update', $activity, $user_id, $activity_object )
+```
+
+- [includes/handler/class-create.php:123](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L123)
 ```php
 \do_action( 'activitypub_inbox_update', $activity, $user_id, $activity_object )
 ```
