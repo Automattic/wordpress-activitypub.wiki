@@ -12,7 +12,7 @@ ActivityPub inbox action for specific activity types.
  * @param Activitypub\Activity|\WP_Error $activity 
  * @return array The filtered value.
  */
-function my_activitypub_inbox__callback( array $data, int $user_id, Activitypub\Activity|\WP_Error $activity ) {
+function my_activitypub_inbox__callback( array $data, int $user_id = null, Activitypub\Activity|\WP_Error $activity ) {
     // Your code here.
     return $data;
 }
@@ -22,17 +22,17 @@ add_filter( 'activitypub_inbox_', 'my_activitypub_inbox__callback', 10, 3 );
 ## Parameters
 
 - *`array`* `$data` The data array.
-- *`int`* `$user_id` The user ID.
+- *`int|null`* `$user_id` The user ID.
 - *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:196](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L196)
+- [includes/rest/class-inbox-controller.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L187)
 ```php
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity )
 ```
 
-- [includes/rest/class-inbox-controller.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L187)
+- [includes/rest/class-actors-inbox-controller.php:196](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L196)
 ```php
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity )
 ```
