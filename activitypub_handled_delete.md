@@ -25,11 +25,16 @@ add_filter( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callbac
 - *`array`* `$activity` The ActivityPub activity data.
 - *`int`* `$user_id` The local user ID.
 - *`bool`* `$success` True on success, false otherwise.
-- *`Activitypub\mixed|null`* `$result` The result of the delete operation (e.g., WP_Comment object or deletion status).
+- *`Activitypub\mixed|null`* `$result` The result of the delete operation.
 
 ## Files
 
-- [includes/handler/class-delete.php:112](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L112)
+- [includes/handler/class-delete.php:123](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L123)
+```php
+\do_action( 'activitypub_handled_delete', $activity, $user_id, $success, $result )
+```
+
+- [includes/handler/class-delete.php:144](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L144)
 ```php
 \do_action( 'activitypub_handled_delete', $activity, $user_id, $success, $result )
 ```
