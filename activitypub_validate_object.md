@@ -34,7 +34,7 @@ add_filter( 'activitypub_validate_object', 'my_activitypub_validate_object_callb
 \apply_filters( 'activitypub_validate_object', true, $param, $request, $key )
 ```
 
-- [includes/rest/class-inbox-controller.php:83](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L83)
+- [includes/rest/class-inbox-controller.php:87](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L87)
 ```php
 \apply_filters( 'activitypub_validate_object', true, $param, $request, $key )
 ```

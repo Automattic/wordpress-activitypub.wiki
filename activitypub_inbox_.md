@@ -32,7 +32,7 @@ add_filter( 'activitypub_inbox_', 'my_activitypub_inbox__callback', 10, 3 );
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity )
 ```
 
-- [includes/rest/class-inbox-controller.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L187)
+- [includes/rest/class-inbox-controller.php:191](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L191)
 ```php
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity )
 ```

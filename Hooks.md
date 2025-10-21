@@ -276,6 +276,7 @@
 - [`activitypub_activity_types`](activitypub_activity_types) Filters the activity types.
 - [`activitypub_actor_types`](activitypub_actor_types) Filters the actor types.
 - [`activitypub_add_to_outbox_failed`](activitypub_add_to_outbox_failed) Action triggered when adding an object to the outbox fails.
+- [`activitypub_collection_types`](activitypub_collection_types) Filters the collection types.
 - [`activitypub_content_visibility`](activitypub_content_visibility) Filters the visibility of a post.
 - [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
 - [`activitypub_excerpt_more`](activitypub_excerpt_more) Filters the excerpt more value.
