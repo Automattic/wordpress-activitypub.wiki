@@ -23,7 +23,7 @@ add_action( 'activitypub_registered_comment_type', 'my_activitypub_registered_co
 
 ## Files
 
-- [includes/functions.php:1075](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1075)
+- [includes/functions.php:1076](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1076)
 ```php
 do_action( 'activitypub_registered_comment_type', $comment_type, $args )
 ```

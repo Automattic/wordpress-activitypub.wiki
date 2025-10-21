@@ -31,12 +31,12 @@ add_filter( 'activitypub_add_to_outbox_failed', 'my_activitypub_add_to_outbox_fa
 
 ## Files
 
-- [includes/functions.php:1557](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1557)
+- [includes/functions.php:1558](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1558)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $activity, $data, $activity_type, $user_id, $content_visibility )
 ```
 
-- [includes/functions.php:1574](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1574)
+- [includes/functions.php:1575](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1575)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $outbox_activity_id, $data, $activity_type, $user_id, $content_visibility )
 ```

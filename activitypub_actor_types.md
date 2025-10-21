@@ -23,7 +23,7 @@ add_filter( 'activitypub_actor_types', 'my_activitypub_actor_types_callback' );
 
 ## Files
 
-- [includes/functions.php:1709](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1709)
+- [includes/functions.php:1710](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1710)
 ```php
 apply_filters( 'activitypub_actor_types', Actor::TYPES )
 ```
