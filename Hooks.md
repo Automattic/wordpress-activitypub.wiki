@@ -55,6 +55,12 @@
 - [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
+## class-collection-sync.php
+
+- [`activitypub_collection_sync`](activitypub_collection_sync) Action triggered Collection Sync.
+- [`activitypub_collection_sync_frequency`](activitypub_collection_sync_frequency) Filter the frequency of Collection-Synchronization headers sent to a given authority.
+- [`activitypub_followers_sync_reconciled`](activitypub_followers_sync_reconciled) Action triggered after reconciliation is complete.
+
 ## class-comment.php
 
 - [`activitypub_comment_attachment_ids`](activitypub_comment_attachment_ids) Filter the attachment IDs for a comment.
