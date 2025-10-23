@@ -29,7 +29,7 @@ add_filter( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 
 
 ## Files
 
-- [includes/handler/class-move.php:103](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-move.php#L103)
+- [includes/handler/class-move.php:101](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-move.php#L101)
 ```php
 \do_action( 'activitypub_handled_move', $activity, $user_id, $success, $result )
 ```
