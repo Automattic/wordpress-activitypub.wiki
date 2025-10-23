@@ -139,9 +139,15 @@
 - [`activitypub_safe_remote_get_response`](activitypub_safe_remote_get_response) Action to save the response of the remote GET request.
 - [`activitypub_safe_remote_post_response`](activitypub_safe_remote_post_response) Action to save the response of the remote POST request.
 
+## class-inbox-controller.php
+
+- [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
+- [`activitypub_inbox_shared_`](activitypub_inbox_shared_) ActivityPub shared inbox action for specific activity types.
+
 ## class-inbox.php
 
 - [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_handled_inbox_`](activitypub_handled_inbox_) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_persist_inbox_activity_types`](activitypub_persist_inbox_activity_types) Filters the activity types to persist in the inbox.
 - [`activitypub_persist_inbox_object_types`](activitypub_persist_inbox_object_types) Filters the object types to persist in the inbox.
 

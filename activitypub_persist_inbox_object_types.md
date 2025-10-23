@@ -23,7 +23,7 @@ add_filter( 'activitypub_persist_inbox_object_types', 'my_activitypub_persist_in
 
 ## Files
 
-- [includes/handler/class-inbox.php:58](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-inbox.php#L58)
+- [includes/handler/class-inbox.php:85](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-inbox.php#L85)
 ```php
 \apply_filters( 'activitypub_persist_inbox_object_types', Base_Object::TYPES )
 ```

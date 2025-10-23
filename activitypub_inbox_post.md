@@ -16,7 +16,7 @@ add_filter( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback' );
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:144](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L144)
+- [includes/rest/class-actors-inbox-controller.php:145](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L145)
 ```php
 \do_action( 'activitypub_inbox_post' )
 ```

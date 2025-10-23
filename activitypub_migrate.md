@@ -25,7 +25,7 @@ add_filter( 'activitypub_migrate', 'my_activitypub_migrate_callback', 10, 2 );
 
 ## Files
 
-- [includes/class-migration.php:233](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-migration.php#L233)
+- [includes/class-migration.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-migration.php#L237)
 ```php
 \do_action( 'activitypub_migrate', $version_from_db, ACTIVITYPUB_PLUGIN_VERSION )
 ```
