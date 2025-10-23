@@ -31,7 +31,7 @@ add_filter( 'activitypub_sent_to_inbox', 'my_activitypub_sent_to_inbox_callback'
 
 ## Files
 
-- [includes/class-dispatcher.php:212](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L212)
+- [includes/class-dispatcher.php:271](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L271)
 ```php
 \do_action( 'activitypub_sent_to_inbox', $result, $inbox, $json, $outbox_item->post_author, $outbox_item_id )
 ```

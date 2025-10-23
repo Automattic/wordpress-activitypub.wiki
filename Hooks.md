@@ -79,6 +79,10 @@
 ## class-dispatcher.php
 
 - [`activitypub_additional_inboxes`](activitypub_additional_inboxes) Filters the list of inboxes to send the Activity to.
+- [`activitypub_dispatcher_batch_size`](activitypub_dispatcher_batch_size) Filters the batch size for processing outbox items.
+- [`activitypub_dispatcher_retry_delay`](activitypub_dispatcher_retry_delay) Filters the retry delay unit (in seconds).
+- [`activitypub_dispatcher_retry_error_codes`](activitypub_dispatcher_retry_error_codes) Filters the error codes that qualify for a retry.
+- [`activitypub_dispatcher_retry_max_attempts`](activitypub_dispatcher_retry_max_attempts) Filters the maximum number of retry attempts.
 - [`activitypub_outbox_processing_batch_complete`](activitypub_outbox_processing_batch_complete) Fires when the batch of followers is complete.
 - [`activitypub_outbox_processing_complete`](activitypub_outbox_processing_complete) Fires when the followers are complete.
 - [`activitypub_pre_send_to_inboxes`](activitypub_pre_send_to_inboxes) Fires before sending an Activity to inboxes.
@@ -233,6 +237,7 @@
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
 - [`activitypub_register_schedulers`](activitypub_register_schedulers) Register additional schedulers.
+- [`activitypub_scheduler_async_batch_pause`](activitypub_scheduler_async_batch_pause) Filters the pause between async batches (in seconds).
 - [`activitypub_update_remote_actors_number`](activitypub_update_remote_actors_number) Filter the number of remote Actors to update.
 
 ## class-screen-options.php

@@ -27,7 +27,7 @@ add_filter( 'activitypub_pre_send_to_inboxes', 'my_activitypub_pre_send_to_inbox
 
 ## Files
 
-- [includes/class-dispatcher.php:194](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L194)
+- [includes/class-dispatcher.php:253](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L253)
 ```php
 \do_action( 'activitypub_pre_send_to_inboxes', $json, $inboxes, $outbox_item_id )
 ```
