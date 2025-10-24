@@ -33,7 +33,7 @@ add_filter( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 
 ## Files
 
-- [includes/handler/class-inbox.php:111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-inbox.php#L111)
+- [includes/handler/class-inbox.php:94](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-inbox.php#L94)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $result, $context )
 ```

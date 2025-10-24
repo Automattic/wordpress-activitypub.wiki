@@ -148,8 +148,7 @@
 
 - [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_handled_inbox_`](activitypub_handled_inbox_) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_persist_inbox_activity_types`](activitypub_persist_inbox_activity_types) Filters the activity types to persist in the inbox.
-- [`activitypub_persist_inbox_object_types`](activitypub_persist_inbox_object_types) Filters the object types to persist in the inbox.
+- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
 
 ## class-interaction-controller.php
 
