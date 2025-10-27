@@ -165,6 +165,10 @@
 
 - [`activitypub_link_rel`](activitypub_link_rel) Filters the rel attribute for ActivityPub links.
 
+## class-litespeed-cache.php
+
+- [`activitypub_litespeed_cache_htaccess_file`](activitypub_litespeed_cache_htaccess_file) Filter the htaccess file path.
+
 ## class-mastodon.php
 
 - [`activitypub_import_mastodon_post_data`](activitypub_import_mastodon_post_data) Filter the post data before inserting it into the database.

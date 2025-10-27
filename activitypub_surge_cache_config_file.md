@@ -23,7 +23,7 @@ add_filter( 'activitypub_surge_cache_config_file', 'my_activitypub_surge_cache_c
 
 ## Files
 
-- [integration/class-surge.php:131](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-surge.php#L131)
+- [integration/class-surge.php:133](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-surge.php#L133)
 ```php
 \apply_filters( 'activitypub_surge_cache_config_file', $config_file )
 ```
