@@ -16,7 +16,7 @@ add_filter( 'activitypub_after_register_post_type', 'my_activitypub_after_regist
 
 ## Files
 
-- [includes/class-post-types.php:449](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-post-types.php#L449)
+- [includes/class-post-types.php:448](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-post-types.php#L448)
 ```php
 \do_action( 'activitypub_after_register_post_type' )
 ```
