@@ -23,7 +23,7 @@ add_filter( 'activitypub_sent_to_inbox', 'my_activitypub_sent_to_inbox_callback'
 
 ## Parameters
 
-- *`array`* `$result` The result of the remote post request.
+- *`array`* `$result` The result of the internal or remote post request.
 - *`string`* `$inbox` The inbox URL.
 - *`string`* `$json` The ActivityPub Activity JSON.
 - *`int`* `$actor_id` The actor ID.
@@ -31,7 +31,7 @@ add_filter( 'activitypub_sent_to_inbox', 'my_activitypub_sent_to_inbox_callback'
 
 ## Files
 
-- [includes/class-dispatcher.php:271](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L271)
+- [includes/class-dispatcher.php:276](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L276)
 ```php
 \do_action( 'activitypub_sent_to_inbox', $result, $inbox, $json, $outbox_item->post_author, $outbox_item_id )
 ```

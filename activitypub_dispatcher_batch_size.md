@@ -23,7 +23,7 @@ add_filter( 'activitypub_dispatcher_batch_size', 'my_activitypub_dispatcher_batc
 
 ## Files
 
-- [includes/class-dispatcher.php:42](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L42)
+- [includes/class-dispatcher.php:59](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L59)
 ```php
 apply_filters( 'activitypub_dispatcher_batch_size', ACTIVITYPUB_OUTBOX_PROCESSING_BATCH_SIZE )
 ```

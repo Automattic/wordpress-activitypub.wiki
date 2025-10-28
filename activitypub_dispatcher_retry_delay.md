@@ -27,7 +27,7 @@ add_filter( 'activitypub_dispatcher_retry_delay', 'my_activitypub_dispatcher_ret
 
 ## Files
 
-- [includes/class-dispatcher.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L74)
+- [includes/class-dispatcher.php:91](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L91)
 ```php
 apply_filters( 'activitypub_dispatcher_retry_delay', HOUR_IN_SECONDS )
 ```
