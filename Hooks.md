@@ -24,6 +24,7 @@
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filters the ActivityPub inbox data before it is sent to the client.
 - [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Fires before the ActivityPub inbox is created and sent to the client.
+- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
 - [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-actors.php
@@ -149,12 +150,6 @@
 - [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
 - [`activitypub_inbox_shared_`](activitypub_inbox_shared_) ActivityPub shared inbox action for specific activity types.
 
-## class-inbox.php
-
-- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_handled_inbox_`](activitypub_handled_inbox_) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
-
 ## class-interaction-controller.php
 
 - [`activitypub_interactions_follow_url`](activitypub_interactions_follow_url) Filters the URL used for following an ActivityPub actor.
@@ -250,6 +245,8 @@
 ## class-scheduler.php
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_handled_inbox_`](activitypub_handled_inbox_) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_register_schedulers`](activitypub_register_schedulers) Register additional schedulers.
 - [`activitypub_scheduler_async_batch_pause`](activitypub_scheduler_async_batch_pause) Filters the pause between async batches (in seconds).
 - [`activitypub_update_remote_actors_number`](activitypub_update_remote_actors_number) Filter the number of remote Actors to update.

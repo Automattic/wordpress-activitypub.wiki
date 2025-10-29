@@ -27,9 +27,19 @@ add_filter( 'activitypub_handled_inbox_', 'my_activitypub_handled_inbox__callbac
 - *`array`* `$user_ids` The user IDs.
 - *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
 - *`WP_Error|int`* `$result` The ID of the inbox item that was created, or WP_Error if failed.
-- `$string_context_the_context_of_the_request` Other variable names: `$context`
+- `$string_context_the_context_of_the_request` Other variable names: `$context`, `Inbox::CONTEXT_SHARED_INBOX`
 
 ## Files
+
+- [includes/class-scheduler.php:423](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L423)
+```php
+\do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
+```
+
+- [includes/rest/class-inbox-controller.php:271](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L271)
+```php
+\do_action( 'activitypub_handled_inbox_' . $type, $data, $allowed_recipients, $activity, $result, Inbox::CONTEXT_SHARED_INBOX )
+```
 
 - [includes/handler/class-inbox.php:105](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-inbox.php#L105)
 ```php
