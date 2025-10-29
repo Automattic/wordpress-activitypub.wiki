@@ -34,6 +34,11 @@
 
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an ActivityPub Announce activity has been handled.
 
+## class-attachments.php
+
+- [`activitypub_attachments_media_markup`](activitypub_attachments_media_markup) Filters the media markup for ActivityPub attachments.
+- [`activitypub_files_media_markup`](activitypub_files_media_markup) Filters the media markup for ActivityPub file-based attachments.
+
 ## class-base.php
 
 - [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
