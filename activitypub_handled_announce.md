@@ -8,12 +8,12 @@ Fires after an ActivityPub Announce activity has been handled.
  * Fires after an ActivityPub Announce activity has been handled.
  *
  * @param array                            $activity 
- * @param int                              $user_id 
+ * @param Activitypub\int[]                $user_ids 
  * @param bool                             $success 
  * @param array|string|int|\WP_Error|false $result 
  * @return array The filtered value.
  */
-function my_activitypub_handled_announce_callback( array $activity, int $user_id, bool $success, array|string|int|\WP_Error|false $result ) {
+function my_activitypub_handled_announce_callback( array $activity, Activitypub\int[] $user_ids, bool $success, array|string|int|\WP_Error|false $result ) {
     // Your code here.
     return $activity;
 }
@@ -23,7 +23,7 @@ add_filter( 'activitypub_handled_announce', 'my_activitypub_handled_announce_cal
 ## Parameters
 
 - *`array`* `$activity` The ActivityPub activity data.
-- *`int`* `$user_id` The local user ID.
+- *`Activitypub\int[]`* `$user_ids` The local user IDs.
 - *`bool`* `$success` True on success, false otherwise.
 - *`array|string|int|\WP_Error|false`* `$result` The WP_Comment object of the created announce/repost comment, or null if creation failed.
 
@@ -31,7 +31,7 @@ add_filter( 'activitypub_handled_announce', 'my_activitypub_handled_announce_cal
 
 - [includes/handler/class-announce.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L125)
 ```php
-\do_action( 'activitypub_handled_announce', $activity, $user_id, $success, $result )
+\do_action( 'activitypub_handled_announce', $activity, (array) $user_ids, $success, $result )
 ```
 
 

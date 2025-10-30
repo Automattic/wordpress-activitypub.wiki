@@ -8,12 +8,12 @@ Fires after an ActivityPub Delete activity has been handled.
  * Fires after an ActivityPub Delete activity has been handled.
  *
  * @param array             $activity 
- * @param int               $user_id 
+ * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
  * @param Activitypub\mixed $result 
  * @return array The filtered value.
  */
-function my_activitypub_handled_delete_callback( array $activity, int $user_id, bool $success, Activitypub\mixed $result = null ) {
+function my_activitypub_handled_delete_callback( array $activity, Activitypub\int[] $user_ids, bool $success, Activitypub\mixed $result = null ) {
     // Your code here.
     return $activity;
 }
@@ -23,7 +23,7 @@ add_filter( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callbac
 ## Parameters
 
 - *`array`* `$activity` The ActivityPub activity data.
-- *`int`* `$user_id` The local user ID.
+- *`Activitypub\int[]`* `$user_ids` The local user IDs.
 - *`bool`* `$success` True on success, false otherwise.
 - *`Activitypub\mixed|null`* `$result` The result of the delete operation.
 
@@ -31,12 +31,12 @@ add_filter( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callbac
 
 - [includes/handler/class-delete.php:124](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L124)
 ```php
-\do_action( 'activitypub_handled_delete', $activity, $user_id, $success, $result )
+\do_action( 'activitypub_handled_delete', $activity, (array) $user_ids, $success, $result )
 ```
 
-- [includes/handler/class-delete.php:147](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L147)
+- [includes/handler/class-delete.php:145](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L145)
 ```php
-\do_action( 'activitypub_handled_delete', $activity, $user_id, $success, $result )
+\do_action( 'activitypub_handled_delete', $activity, (array) $user_ids, $success, $result )
 ```
 
 

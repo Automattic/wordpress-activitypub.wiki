@@ -8,12 +8,12 @@ Fires after an ActivityPub Move activity has been handled.
  * Fires after an ActivityPub Move activity has been handled.
  *
  * @param array             $activity 
- * @param int               $user_id 
+ * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
  * @param Activitypub\mixed $result 
  * @return array The filtered value.
  */
-function my_activitypub_handled_move_callback( array $activity, int $user_id, bool $success, Activitypub\mixed $result ) {
+function my_activitypub_handled_move_callback( array $activity, Activitypub\int[] $user_ids, bool $success, Activitypub\mixed $result ) {
     // Your code here.
     return $activity;
 }
@@ -23,7 +23,7 @@ add_filter( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 
 ## Parameters
 
 - *`array`* `$activity` The ActivityPub activity data.
-- *`int`* `$user_id` The local user ID, or null if not applicable.
+- *`Activitypub\int[]`* `$user_ids` The local user IDs.
 - *`bool`* `$success` True on success, false otherwise.
 - *`Activitypub\mixed`* `$result` The result of the operation (e.g., post ID, WP_Error, or status).
 
@@ -31,7 +31,7 @@ add_filter( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 
 
 - [includes/handler/class-move.php:101](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-move.php#L101)
 ```php
-\do_action( 'activitypub_handled_move', $activity, $user_id, $success, $result )
+\do_action( 'activitypub_handled_move', $activity, (array) $user_ids, $success, $result )
 ```
 
 
