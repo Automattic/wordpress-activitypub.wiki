@@ -7,11 +7,11 @@ Filter the post data before inserting it into the database.
 /**
  * Filter the post data before inserting it into the database.
  *
- * @param array  $post_data 
- * @param object $post 
+ * @param array $post_data 
+ * @param array $post 
  * @return array The filtered value.
  */
-function my_activitypub_import_mastodon_post_data_callback( array $post_data, object $post ) {
+function my_activitypub_import_mastodon_post_data_callback( array $post_data, array $post ) {
     // Your code here.
     return $post_data;
 }
@@ -21,7 +21,7 @@ add_filter( 'activitypub_import_mastodon_post_data', 'my_activitypub_import_mast
 ## Parameters
 
 - *`array`* `$post_data` The post data to be inserted.
-- *`object`* `$post` The Mastodon Create activity.
+- *`array`* `$post` The Mastodon Create activity.
 
 ## Files
 
