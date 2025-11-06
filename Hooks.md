@@ -224,6 +224,10 @@
 - [`activitypub_the_content`](activitypub_the_content) Filter the content of the comment.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 
+## class-posts.php
+
+- [`activitypub_store_attachments_locally`](activitypub_store_attachments_locally) Filters whether to store attachments locally for incoming ActivityPub posts.
+
 ## class-query.php
 
 - [`activitypub_is_activitypub_request`](activitypub_is_activitypub_request) Filters whether the current request is an ActivityPub request.
