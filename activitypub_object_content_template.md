@@ -19,25 +19,27 @@ generation.
  *
  * @param string  $template 
  * @param WP_Post $item 
+ * @param string  $type 
  * @return string The filtered value.
  */
-function my_activitypub_object_content_template_callback( string $template, WP_Post $item ) {
+function my_activitypub_object_content_template_callback( string $template, WP_Post $item, string $type ) {
     // Your code here.
     return $template;
 }
-add_filter( 'activitypub_object_content_template', 'my_activitypub_object_content_template_callback', 10, 2 );
+add_filter( 'activitypub_object_content_template', 'my_activitypub_object_content_template_callback', 10, 3 );
 ```
 
 ## Parameters
 
 - *`string`* `$template` The template string containing shortcodes.
 - *`WP_Post`* `$item` The WordPress post object being transformed.
+- *`string`* `$type` ActivityStreams 2.0 Object-Type for the post.
 
 ## Files
 
-- [includes/transformer/class-post.php:919](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L919)
+- [includes/transformer/class-post.php:931](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L931)
 ```php
-apply_filters( 'activitypub_object_content_template', $template, $this->item )
+apply_filters( 'activitypub_object_content_template', $template, $this->item, $type )
 ```
 
 
