@@ -29,7 +29,7 @@ add_filter( 'activitypub_handled_announce', 'my_activitypub_handled_announce_cal
 
 ## Files
 
-- [includes/handler/class-announce.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L125)
+- [includes/handler/class-announce.php:131](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L131)
 ```php
 \do_action( 'activitypub_handled_announce', $activity, (array) $user_ids, $success, $result )
 ```

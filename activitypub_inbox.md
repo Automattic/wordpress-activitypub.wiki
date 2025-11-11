@@ -41,7 +41,7 @@ add_filter( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity, Inbox::CONTEXT_SHARED_INBOX )
 ```
 
-- [includes/handler/class-announce.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L74)
+- [includes/handler/class-announce.php:80](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L80)
 ```php
 \do_action( 'activitypub_inbox', $object, (array) $user_ids, $type, $activity )
 ```
