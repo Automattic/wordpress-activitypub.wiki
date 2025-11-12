@@ -31,7 +31,7 @@ add_filter( 'activitypub_handled_inbox_', 'my_activitypub_handled_inbox__callbac
 
 ## Files
 
-- [includes/class-scheduler.php:423](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L423)
+- [includes/class-scheduler.php:418](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L418)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```
