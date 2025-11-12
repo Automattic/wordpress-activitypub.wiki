@@ -23,7 +23,7 @@ add_filter( 'activitypub_collection_types', 'my_activitypub_collection_types_cal
 
 ## Files
 
-- [includes/functions.php:1730](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1730)
+- [includes/functions.php:1740](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1740)
 ```php
 apply_filters( 'activitypub_collection_types', array( 'Collection', 'OrderedCollection', 'CollectionPage', 'OrderedCollectionPage' ) )
 ```
