@@ -29,7 +29,7 @@ add_filter( 'activitypub_handled_follow', 'my_activitypub_handled_follow_callbac
 
 ## Files
 
-- [includes/handler/class-follow.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L75)
+- [includes/handler/class-follow.php:83](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L83)
 ```php
 \do_action( 'activitypub_handled_follow', $activity, (array) $user_ids, $success, $remote_actor )
 ```
