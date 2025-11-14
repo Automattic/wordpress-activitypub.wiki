@@ -9,13 +9,11 @@ Action triggered after reconciliation is complete.
  *
  * @param int    $user_id 
  * @param string $actor_url 
- * @return int The filtered value.
  */
 function my_activitypub_followers_sync_reconciled_callback( int $user_id, string $actor_url ) {
     // Your code here.
-    return $user_id;
 }
-add_filter( 'activitypub_followers_sync_reconciled', 'my_activitypub_followers_sync_reconciled_callback', 10, 2 );
+add_action( 'activitypub_followers_sync_reconciled', 'my_activitypub_followers_sync_reconciled_callback', 10, 2 );
 ```
 
 ## Parameters

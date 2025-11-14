@@ -47,12 +47,12 @@ return $transformer;
  * return $transformer;
  * }, 10, 3 );.
  *
- * @param Activitypub\null|Base $transformer 
- * @param Activitypub\mixed     $data 
- * @param string                $object_class 
+ * @param null|Base $transformer 
+ * @param mixed     $data 
+ * @param string    $object_class 
  * @return mixed The transformer to use.
  */
-function my_activitypub_transformer_callback( Activitypub\null|Base $transformer, Activitypub\mixed $data, string $object_class ) {
+function my_activitypub_transformer_callback( null|Base $transformer, mixed $data, string $object_class ) {
     // Your code here.
     return $transformer;
 }
@@ -61,13 +61,13 @@ add_filter( 'activitypub_transformer', 'my_activitypub_transformer_callback', 10
 
 ## Parameters
 
-- *`Activitypub\null|Base`* `$transformer` The transformer to use. Default null.
-- *`Activitypub\mixed`* `$data` The object to transform.
+- *`null|Base`* `$transformer` The transformer to use. Default null.
+- *`mixed`* `$data` The object to transform.
 - *`string`* `$object_class` The class of the object to transform.
 
 ## Returns
 
-`Activitypub\mixed` The transformer to use.
+`mixed` The transformer to use.
 
 ## Files
 

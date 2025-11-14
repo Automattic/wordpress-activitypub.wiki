@@ -19,8 +19,8 @@
 ## class-actors-inbox-controller.php
 
 - [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
-- [`activitypub_inbox_`](activitypub_inbox_) ActivityPub inbox action for specific activity types.
 - [`activitypub_inbox_post`](activitypub_inbox_post) Fires after the ActivityPub inbox has been created and sent to the client.
+- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filters the ActivityPub inbox data before it is sent to the client.
 - [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Fires before the ActivityPub inbox is created and sent to the client.
@@ -108,6 +108,7 @@
 
 ## class-follow.php
 
+- [~~`activitypub_followers_post_follow`~~](activitypub_followers_post_follow) **DEPRECATED** Use `activitypub_handled_follow` instead
 - [`activitypub_handled_follow`](activitypub_handled_follow) Fires after a Follow activity has been handled.
 
 ## class-followers-controller.php
@@ -121,6 +122,7 @@
 
 ## class-following-controller.php
 
+- [~~`activitypub_rest_following`~~](activitypub_rest_following) **DEPRECATED** Please migrate your Followings to the new internal Following structure.
 - [`activitypub_rest_following_pre`](activitypub_rest_following_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
 
 ## class-following.php
@@ -148,7 +150,7 @@
 ## class-inbox-controller.php
 
 - [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
-- [`activitypub_inbox_shared_`](activitypub_inbox_shared_) ActivityPub shared inbox action for specific activity types.
+- [`activitypub_inbox_shared_{$type}`](activitypub_inbox_shared_{$type}) ActivityPub shared inbox action for specific activity types.
 
 ## class-interaction-controller.php
 
@@ -196,6 +198,11 @@
 
 - [`activitypub_rest_nodeinfo_pre`](activitypub_rest_nodeinfo_pre) Fires before the NodeInfo data is created and sent to the client.
 - [`nodeinfo_data`](nodeinfo_data) Filter the NodeInfo data.
+
+## class-notification.php
+
+- [~~`7.5.0`~~](7.5.0) **DEPRECATED**
+- [~~`activitypub_notification`~~](activitypub_notification) **DEPRECATED**
 
 ## class-outbox-controller.php
 
@@ -250,7 +257,7 @@
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
 - [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_handled_inbox_`](activitypub_handled_inbox_) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_register_schedulers`](activitypub_register_schedulers) Register additional schedulers.
 - [`activitypub_scheduler_async_batch_pause`](activitypub_scheduler_async_batch_pause) Filters the pause between async batches (in seconds).
 - [`activitypub_update_remote_actors_number`](activitypub_update_remote_actors_number) Filter the number of remote Actors to update.

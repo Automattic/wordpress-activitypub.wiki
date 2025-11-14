@@ -8,13 +8,11 @@ Fires after an ActivityPub object is generated and sent to the client.
  * Fires after an ActivityPub object is generated and sent to the client.
  *
  * @param Activitypub\Activitypub\Activity\Base_Object $object 
- * @return Activitypub\Activitypub\Activity\Base_Object The filtered value.
  */
 function my_activitypub_json_post_callback( Activitypub\Activitypub\Activity\Base_Object $object ) {
     // Your code here.
-    return $object;
 }
-add_filter( 'activitypub_json_post', 'my_activitypub_json_post_callback' );
+add_action( 'activitypub_json_post', 'my_activitypub_json_post_callback' );
 ```
 
 ## Parameters

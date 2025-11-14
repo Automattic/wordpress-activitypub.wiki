@@ -9,13 +9,11 @@ Hook into the image retrieval process. Before image retrieval.
  *
  * @param int $id 
  * @param mixed $string 
- * @return int The filtered value.
  */
 function my_activitypub_get_image_pre_callback( int $id, string ) {
     // Your code here.
-    return $id;
 }
-add_filter( 'activitypub_get_image_pre', 'my_activitypub_get_image_pre_callback', 10, 2 );
+add_action( 'activitypub_get_image_pre', 'my_activitypub_get_image_pre_callback', 10, 2 );
 ```
 
 ## Parameters

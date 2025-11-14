@@ -9,13 +9,11 @@ Fired when a domain or keyword is unblocked site-wide.
  *
  * @param string $value 
  * @param string $type 
- * @return string The filtered value.
  */
 function my_activitypub_remove_site_block_callback( string $value, string $type ) {
     // Your code here.
-    return $value;
 }
-add_filter( 'activitypub_remove_site_block', 'my_activitypub_remove_site_block_callback', 10, 2 );
+add_action( 'activitypub_remove_site_block', 'my_activitypub_remove_site_block_callback', 10, 2 );
 ```
 
 ## Parameters

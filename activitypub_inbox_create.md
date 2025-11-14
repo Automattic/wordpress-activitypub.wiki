@@ -10,13 +10,11 @@ Fires when a Create activity is received for an existing object.
  * @param array                         $activity 
  * @param Activitypub\int[]             $user_ids 
  * @param Activitypub\Activity\Activity $activity_object 
- * @return array The filtered value.
  */
 function my_activitypub_inbox_create_callback( array $activity, Activitypub\int[] $user_ids, Activitypub\Activity\Activity $activity_object ) {
     // Your code here.
-    return $activity;
 }
-add_filter( 'activitypub_inbox_create', 'my_activitypub_inbox_create_callback', 10, 3 );
+add_action( 'activitypub_inbox_create', 'my_activitypub_inbox_create_callback', 10, 3 );
 ```
 
 ## Parameters

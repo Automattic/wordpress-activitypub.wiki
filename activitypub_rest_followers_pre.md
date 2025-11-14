@@ -6,12 +6,11 @@ Action triggered prior to the ActivityPub profile being created and sent to the 
 ```php
 /**
  * Action triggered prior to the ActivityPub profile being created and sent to the client.
- * @return mixed The filtered value.
  */
 function my_activitypub_rest_followers_pre_callback() {
     // Your code here.
 }
-add_filter( 'activitypub_rest_followers_pre', 'my_activitypub_rest_followers_pre_callback' );
+add_action( 'activitypub_rest_followers_pre', 'my_activitypub_rest_followers_pre_callback' );
 ```
 
 ## Files

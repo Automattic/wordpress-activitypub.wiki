@@ -10,13 +10,11 @@ Fired when a domain or keyword is unblocked.
  * @param string $value 
  * @param string $type 
  * @param int    $user_id 
- * @return string The filtered value.
  */
 function my_activitypub_remove_user_block_callback( string $value, string $type, int $user_id ) {
     // Your code here.
-    return $value;
 }
-add_filter( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_callback', 10, 3 );
+add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_callback', 10, 3 );
 ```
 
 ## Parameters

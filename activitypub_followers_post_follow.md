@@ -1,3 +1,7 @@
+> **DEPRECATED**
+> This hook was deprecated in version 7.5.0.
+> Use `activitypub_handled_follow` instead.
+
 
 Fires after a new follower has been added.
 
@@ -23,13 +27,13 @@ add_action( 'activitypub_followers_post_follow', 'my_activitypub_followers_post_
 - *`string`* `$actor` The URL of the actor (follower) who initiated the follow.
 - *`array`* `$activity` The complete activity data of the follow request.
 - *`int`* `$user_id` The ID of the WordPress user being followed.
-- `\WP_Post|\WP_Error` $remote_actor The Actor object containing the new follower's data. Other variable names: `$remote_actor`
+- `\WP_Post|\WP_Error` $remote_actor The Actor object containing the new follower's data.
 
 ## Files
 
-- [includes/handler/class-follow.php:61](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L61)
+- [includes/handler/class-follow.php:73](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L73)
 ```php
-do_action( 'activitypub_followers_post_follow', $activity['actor'], $activity, $user_id, $remote_actor )
+\do_action_deprecated( 'activitypub_followers_post_follow', array( $activity['actor'], $activity, $user_id, $remote_actor ), '7.5.0', 'activitypub_handled_follow' )
 ```
 
 

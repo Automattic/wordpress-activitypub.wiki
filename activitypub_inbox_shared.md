@@ -18,13 +18,11 @@ Preferred for new implementations to avoid duplication.
  * @param string                         $type 
  * @param Activitypub\Activity|\WP_Error $activity 
  * @param string                         $context 
- * @return array The filtered value.
  */
 function my_activitypub_inbox_shared_callback( array $data, array $recipients, string $type, Activitypub\Activity|\WP_Error $activity, string $context ) {
     // Your code here.
-    return $data;
 }
-add_filter( 'activitypub_inbox_shared', 'my_activitypub_inbox_shared_callback', 10, 5 );
+add_action( 'activitypub_inbox_shared', 'my_activitypub_inbox_shared_callback', 10, 5 );
 ```
 
 ## Parameters

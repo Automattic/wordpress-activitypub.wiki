@@ -10,13 +10,11 @@ Fired when a domain or keyword is blocked.
  * @param string $value 
  * @param string $type 
  * @param int    $user_id 
- * @return string The filtered value.
  */
 function my_activitypub_add_user_block_callback( string $value, string $type, int $user_id ) {
     // Your code here.
-    return $value;
 }
-add_filter( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callback', 10, 3 );
+add_action( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callback', 10, 3 );
 ```
 
 ## Parameters

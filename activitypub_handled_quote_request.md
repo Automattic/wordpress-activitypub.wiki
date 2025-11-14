@@ -11,13 +11,11 @@ Fires after an ActivityPub QuoteRequest activity has been handled.
  * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
  * @param string            $content_policy 
- * @return array The filtered value.
  */
 function my_activitypub_handled_quote_request_callback( array $activity, Activitypub\int[] $user_ids, bool $success, string $content_policy ) {
     // Your code here.
-    return $activity;
 }
-add_filter( 'activitypub_handled_quote_request', 'my_activitypub_handled_quote_request_callback', 10, 4 );
+add_action( 'activitypub_handled_quote_request', 'my_activitypub_handled_quote_request_callback', 10, 4 );
 ```
 
 ## Parameters

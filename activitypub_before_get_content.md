@@ -12,13 +12,11 @@ Example: if a plugin adds a filter to `the_content` to add a button to the end o
  * Example: if a plugin adds a filter to `the_content` to add a button to the end of posts, it can also remove that filter here.
  *
  * @param WP_Post $post 
- * @return WP_Post The filtered value.
  */
 function my_activitypub_before_get_content_callback( WP_Post $post ) {
     // Your code here.
-    return $post;
 }
-add_filter( 'activitypub_before_get_content', 'my_activitypub_before_get_content_callback' );
+add_action( 'activitypub_before_get_content', 'my_activitypub_before_get_content_callback' );
 ```
 
 ## Parameters

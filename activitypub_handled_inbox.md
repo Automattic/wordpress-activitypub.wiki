@@ -13,13 +13,11 @@ Fires after an ActivityPub Inbox activity has been handled.
  * @param Activitypub\Activity|\WP_Error $activity 
  * @param WP_Error|int                   $result 
  * @param mixed $string_context_the_context_of_the_request 
- * @return array The filtered value.
  */
 function my_activitypub_handled_inbox_callback( array $data, array $user_ids, string $type, Activitypub\Activity|\WP_Error $activity, WP_Error|int $result, $string_context_the_context_of_the_request ) {
     // Your code here.
-    return $data;
 }
-add_filter( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback', 10, 6 );
+add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback', 10, 6 );
 ```
 
 ## Parameters

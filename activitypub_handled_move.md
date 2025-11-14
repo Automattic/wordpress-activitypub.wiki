@@ -10,14 +10,12 @@ Fires after an ActivityPub Move activity has been handled.
  * @param array             $activity 
  * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
- * @param Activitypub\mixed $result 
- * @return array The filtered value.
+ * @param mixed             $result 
  */
-function my_activitypub_handled_move_callback( array $activity, Activitypub\int[] $user_ids, bool $success, Activitypub\mixed $result ) {
+function my_activitypub_handled_move_callback( array $activity, Activitypub\int[] $user_ids, bool $success, mixed $result ) {
     // Your code here.
-    return $activity;
 }
-add_filter( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 10, 4 );
+add_action( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 10, 4 );
 ```
 
 ## Parameters
@@ -25,7 +23,7 @@ add_filter( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 
 - *`array`* `$activity` The ActivityPub activity data.
 - *`Activitypub\int[]`* `$user_ids` The local user IDs.
 - *`bool`* `$success` True on success, false otherwise.
-- *`Activitypub\mixed`* `$result` The result of the operation (e.g., post ID, WP_Error, or status).
+- *`mixed`* `$result` The result of the operation (e.g., post ID, WP_Error, or status).
 
 ## Files
 

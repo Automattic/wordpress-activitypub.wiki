@@ -8,13 +8,11 @@ Action triggered after the ActivityPub profile has been created and sent to the 
  * Action triggered after the ActivityPub profile has been created and sent to the client.
  *
  * @param WP_REST_Request $request 
- * @return WP_REST_Request The filtered value.
  */
 function my_activitypub_rest_outbox_post_callback( WP_REST_Request $request ) {
     // Your code here.
-    return $request;
 }
-add_filter( 'activitypub_rest_outbox_post', 'my_activitypub_rest_outbox_post_callback' );
+add_action( 'activitypub_rest_outbox_post', 'my_activitypub_rest_outbox_post_callback' );
 ```
 
 ## Parameters

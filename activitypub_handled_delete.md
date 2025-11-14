@@ -10,14 +10,12 @@ Fires after an ActivityPub Delete activity has been handled.
  * @param array             $activity 
  * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
- * @param Activitypub\mixed $result 
- * @return array The filtered value.
+ * @param mixed             $result 
  */
-function my_activitypub_handled_delete_callback( array $activity, Activitypub\int[] $user_ids, bool $success, Activitypub\mixed $result = null ) {
+function my_activitypub_handled_delete_callback( array $activity, Activitypub\int[] $user_ids, bool $success, mixed $result = null ) {
     // Your code here.
-    return $activity;
 }
-add_filter( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callback', 10, 4 );
+add_action( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callback', 10, 4 );
 ```
 
 ## Parameters
@@ -25,7 +23,7 @@ add_filter( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callbac
 - *`array`* `$activity` The ActivityPub activity data.
 - *`Activitypub\int[]`* `$user_ids` The local user IDs.
 - *`bool`* `$success` True on success, false otherwise.
-- *`Activitypub\mixed|null`* `$result` The result of the delete operation.
+- *`mixed|null`* `$result` The result of the delete operation.
 
 ## Files
 

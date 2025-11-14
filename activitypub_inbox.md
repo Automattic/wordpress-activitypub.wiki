@@ -12,13 +12,11 @@ Fires after an Announce has been received.
  * @param string                        $type 
  * @param Activitypub\Activity\Activity $activity 
  * @param string                        $context 
- * @return array The filtered value.
  */
 function my_activitypub_inbox_callback( array $object, Activitypub\int[] $user_ids, string $type, Activitypub\Activity\Activity $activity = null, string $context = null ) {
     // Your code here.
-    return $object;
 }
-add_filter( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
+add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 ```
 
 ## Parameters

@@ -6,12 +6,11 @@ Fires after the ActivityPub inbox has been created and sent to the client.
 ```php
 /**
  * Fires after the ActivityPub inbox has been created and sent to the client.
- * @return mixed The filtered value.
  */
 function my_activitypub_inbox_post_callback() {
     // Your code here.
 }
-add_filter( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback' );
+add_action( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback' );
 ```
 
 ## Files

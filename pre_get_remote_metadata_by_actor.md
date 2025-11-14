@@ -17,11 +17,11 @@ Default false to continue with the remote request.
  * 
  * Default false to continue with the remote request.
  *
- * @param Activitypub\mixed $pre 
- * @param string            $actor 
- * @return Activitypub\mixed The filtered value.
+ * @param mixed  $pre 
+ * @param string $actor 
+ * @return mixed The filtered value.
  */
-function my_pre_get_remote_metadata_by_actor_callback( Activitypub\mixed $pre, string $actor ) {
+function my_pre_get_remote_metadata_by_actor_callback( mixed $pre, string $actor ) {
     // Your code here.
     return $pre;
 }
@@ -30,7 +30,7 @@ add_filter( 'pre_get_remote_metadata_by_actor', 'my_pre_get_remote_metadata_by_a
 
 ## Parameters
 
-- *`Activitypub\mixed`* `$pre` The value to return instead of the remote metadata.
+- *`mixed`* `$pre` The value to return instead of the remote metadata.
 - *`string`* `$actor` The actor URL.
 
 ## Files

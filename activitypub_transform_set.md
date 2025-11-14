@@ -7,12 +7,12 @@ Filter the value before it is set to the Activity-Object `$activity_object`.
 /**
  * Filter the value before it is set to the Activity-Object `$activity_object`.
  *
- * @param Activitypub\mixed $value 
- * @param string            $var 
- * @param Activitypub\mixed $item 
- * @return Activitypub\mixed The filtered value.
+ * @param mixed  $value 
+ * @param string $var 
+ * @param mixed  $item 
+ * @return mixed The filtered value.
  */
-function my_activitypub_transform_set_callback( Activitypub\mixed $value, string $var, Activitypub\mixed $item ) {
+function my_activitypub_transform_set_callback( mixed $value, string $var, mixed $item ) {
     // Your code here.
     return $value;
 }
@@ -21,9 +21,9 @@ add_filter( 'activitypub_transform_set', 'my_activitypub_transform_set_callback'
 
 ## Parameters
 
-- *`Activitypub\mixed`* `$value` The value that should be set.
+- *`mixed`* `$value` The value that should be set.
 - *`string`* `$var` The variable name.
-- *`Activitypub\mixed`* `$item` The Object.
+- *`mixed`* `$item` The Object.
 
 ## Files
 

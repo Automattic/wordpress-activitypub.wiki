@@ -6,12 +6,11 @@ Fires after ActivityPub custom post types have been registered.
 ```php
 /**
  * Fires after ActivityPub custom post types have been registered.
- * @return mixed The filtered value.
  */
 function my_activitypub_after_register_post_type_callback() {
     // Your code here.
 }
-add_filter( 'activitypub_after_register_post_type', 'my_activitypub_after_register_post_type_callback' );
+add_action( 'activitypub_after_register_post_type', 'my_activitypub_after_register_post_type_callback' );
 ```
 
 ## Files

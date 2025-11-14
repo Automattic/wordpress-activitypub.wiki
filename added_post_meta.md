@@ -7,17 +7,15 @@ Fires when post meta is added.
 /**
  * Fires when post meta is added.
  *
- * @param int               $meta_id 
- * @param int               $object_id 
- * @param string            $meta_key 
- * @param Activitypub\mixed $meta_value 
- * @return int The filtered value.
+ * @param int    $meta_id 
+ * @param int    $object_id 
+ * @param string $meta_key 
+ * @param mixed  $meta_value 
  */
-function my_added_post_meta_callback( int $meta_id, int $object_id = null, string $meta_key = null, Activitypub\mixed $meta_value = null ) {
+function my_added_post_meta_callback( int $meta_id, int $object_id = null, string $meta_key = null, mixed $meta_value = null ) {
     // Your code here.
-    return $meta_id;
 }
-add_filter( 'added_post_meta', 'my_added_post_meta_callback' );
+add_action( 'added_post_meta', 'my_added_post_meta_callback' );
 ```
 
 ## Parameters
@@ -25,7 +23,7 @@ add_filter( 'added_post_meta', 'my_added_post_meta_callback' );
 - *`int`* `$meta_id` ID of the metadata entry.
 - *`int`* `$object_id` Post ID.
 - *`string`* `$meta_key` Metadata key.
-- *`Activitypub\mixed`* `$meta_value` Metadata value.
+- *`mixed`* `$meta_value` Metadata value.
 
 ## Files
 

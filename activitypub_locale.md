@@ -7,11 +7,11 @@ Filter the locale of the post.
 /**
  * Filter the locale of the post.
  *
- * @param string            $lang 
- * @param Activitypub\mixed $item 
+ * @param string $lang 
+ * @param mixed  $item 
  * @return string The filtered locale of the post.
  */
-function my_activitypub_locale_callback( string $lang, Activitypub\mixed $item ) {
+function my_activitypub_locale_callback( string $lang, mixed $item ) {
     // Your code here.
     return $lang;
 }
@@ -21,7 +21,7 @@ add_filter( 'activitypub_locale', 'my_activitypub_locale_callback', 10, 2 );
 ## Parameters
 
 - *`string`* `$lang` The locale of the post.
-- *`Activitypub\mixed`* `$item` The post object.
+- *`mixed`* `$item` The post object.
 
 ## Returns
 

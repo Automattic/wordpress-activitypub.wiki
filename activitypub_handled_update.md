@@ -11,13 +11,11 @@ Fires after an ActivityPub Update activity has been handled.
  * @param Activitypub\int[]             $user_ids 
  * @param bool                          $success 
  * @param WP_Comment|\WP_Post|\WP_Error $result 
- * @return array The filtered value.
  */
 function my_activitypub_handled_update_callback( array $activity, Activitypub\int[] $user_ids = null, bool $success, WP_Comment|\WP_Post|\WP_Error $result ) {
     // Your code here.
-    return $activity;
 }
-add_filter( 'activitypub_handled_update', 'my_activitypub_handled_update_callback', 10, 4 );
+add_action( 'activitypub_handled_update', 'my_activitypub_handled_update_callback', 10, 4 );
 ```
 
 ## Parameters

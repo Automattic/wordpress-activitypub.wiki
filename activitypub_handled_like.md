@@ -11,13 +11,11 @@ Fires after an ActivityPub Like activity has been handled.
  * @param Activitypub\int[]                            $user_ids 
  * @param bool                                         $success 
  * @param array|false|int|string|\WP_Comment|\WP_Error $result 
- * @return array The filtered value.
  */
 function my_activitypub_handled_like_callback( array $like, Activitypub\int[] $user_ids, bool $success, array|false|int|string|\WP_Comment|\WP_Error $result ) {
     // Your code here.
-    return $like;
 }
-add_filter( 'activitypub_handled_like', 'my_activitypub_handled_like_callback', 10, 4 );
+add_action( 'activitypub_handled_like', 'my_activitypub_handled_like_callback', 10, 4 );
 ```
 
 ## Parameters

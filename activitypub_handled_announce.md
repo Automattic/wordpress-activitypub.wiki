@@ -11,13 +11,11 @@ Fires after an ActivityPub Announce activity has been handled.
  * @param Activitypub\int[]                $user_ids 
  * @param bool                             $success 
  * @param array|string|int|\WP_Error|false $result 
- * @return array The filtered value.
  */
 function my_activitypub_handled_announce_callback( array $activity, Activitypub\int[] $user_ids, bool $success, array|string|int|\WP_Error|false $result ) {
     // Your code here.
-    return $activity;
 }
-add_filter( 'activitypub_handled_announce', 'my_activitypub_handled_announce_callback', 10, 4 );
+add_action( 'activitypub_handled_announce', 'my_activitypub_handled_announce_callback', 10, 4 );
 ```
 
 ## Parameters

@@ -6,12 +6,11 @@ Register additional schedulers.
 ```php
 /**
  * Register additional schedulers.
- * @return mixed The filtered value.
  */
 function my_activitypub_register_schedulers_callback() {
     // Your code here.
 }
-add_filter( 'activitypub_register_schedulers', 'my_activitypub_register_schedulers_callback' );
+add_action( 'activitypub_register_schedulers', 'my_activitypub_register_schedulers_callback' );
 ```
 
 ## Files

@@ -11,13 +11,11 @@ Action triggered after an object has been added to the outbox.
  * @param Activitypub\Activity $activity 
  * @param int                  $user_id 
  * @param string               $content_visibility 
- * @return int The filtered value.
  */
 function my_post_activitypub_add_to_outbox_callback( int $outbox_activity_id, Activitypub\Activity $activity, int $user_id, string $content_visibility ) {
     // Your code here.
-    return $outbox_activity_id;
 }
-add_filter( 'post_activitypub_add_to_outbox', 'my_post_activitypub_add_to_outbox_callback', 10, 4 );
+add_action( 'post_activitypub_add_to_outbox', 'my_post_activitypub_add_to_outbox_callback', 10, 4 );
 ```
 
 ## Parameters

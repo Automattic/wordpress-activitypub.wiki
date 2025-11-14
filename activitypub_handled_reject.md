@@ -11,13 +11,11 @@ Fires after an ActivityPub Reject activity has been handled.
  * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
  * @param WP_Post|\WP_Error $result 
- * @return array The filtered value.
  */
 function my_activitypub_handled_reject_callback( array $reject, Activitypub\int[] $user_ids, bool $success, WP_Post|\WP_Error $result ) {
     // Your code here.
-    return $reject;
 }
-add_filter( 'activitypub_handled_reject', 'my_activitypub_handled_reject_callback', 10, 4 );
+add_action( 'activitypub_handled_reject', 'my_activitypub_handled_reject_callback', 10, 4 );
 ```
 
 ## Parameters

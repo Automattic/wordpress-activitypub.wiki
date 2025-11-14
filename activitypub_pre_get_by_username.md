@@ -7,11 +7,11 @@ Filter the username before we do anything else.
 /**
  * Filter the username before we do anything else.
  *
- * @param Activitypub\null $pre 
- * @param string           $username 
- * @return Activitypub\null The filtered value.
+ * @param null   $pre 
+ * @param string $username 
+ * @return null The filtered value.
  */
-function my_activitypub_pre_get_by_username_callback( Activitypub\null $pre, string $username ) {
+function my_activitypub_pre_get_by_username_callback( null $pre, string $username ) {
     // Your code here.
     return $pre;
 }
@@ -20,7 +20,7 @@ add_filter( 'activitypub_pre_get_by_username', 'my_activitypub_pre_get_by_userna
 
 ## Parameters
 
-- *`Activitypub\null`* `$pre` The pre-existing value.
+- *`null`* `$pre` The pre-existing value.
 - *`string`* `$username` The username.
 
 ## Files
