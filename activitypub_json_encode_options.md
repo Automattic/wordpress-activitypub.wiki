@@ -23,7 +23,7 @@ add_filter( 'activitypub_json_encode_options', 'my_activitypub_json_encode_optio
 
 ## Files
 
-- [includes/activity/class-generic-object.php:314](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/activity/class-generic-object.php#L314)
+- [includes/activity/class-generic-object.php:318](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/activity/class-generic-object.php#L318)
 ```php
 \apply_filters( 'activitypub_json_encode_options', $options )
 ```

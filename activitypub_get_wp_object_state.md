@@ -25,7 +25,7 @@ add_filter( 'activitypub_get_wp_object_state', 'my_activitypub_get_wp_object_sta
 
 ## Files
 
-- [includes/functions.php:886](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L886)
+- [includes/functions.php:902](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L902)
 ```php
 \apply_filters( 'activitypub_get_wp_object_state', false, $wp_object )
 ```

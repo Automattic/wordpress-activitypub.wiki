@@ -25,12 +25,12 @@ add_action( 'activitypub_inbox_update', 'my_activitypub_inbox_update_callback', 
 
 ## Files
 
-- [includes/handler/class-create.php:87](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L87)
+- [includes/handler/class-create.php:88](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L88)
 ```php
 \do_action( 'activitypub_inbox_update', $activity, (array) $user_ids, $activity_object )
 ```
 
-- [includes/handler/class-create.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L125)
+- [includes/handler/class-create.php:126](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L126)
 ```php
 \do_action( 'activitypub_inbox_update', $activity, (array) $user_ids, $activity_object )
 ```

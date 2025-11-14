@@ -33,7 +33,7 @@ add_filter( 'activitypub_activity_object_array', 'my_activitypub_activity_object
 
 ## Files
 
-- [includes/activity/class-generic-object.php:284](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/activity/class-generic-object.php#L284)
+- [includes/activity/class-generic-object.php:288](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/activity/class-generic-object.php#L288)
 ```php
 \apply_filters( 'activitypub_activity_object_array', $array, $class, $this->id, $this )
 ```
