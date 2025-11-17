@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_quote_request', 'my_activitypub_handled_quote_r
 
 ## Files
 
-- [includes/handler/class-quote-request.php:82](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-quote-request.php#L82)
+- [includes/handler/class-quote-request.php:84](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-quote-request.php#L84)
 ```php
 \do_action( 'activitypub_handled_quote_request', $activity, (array) $user_ids, $state, $content_policy )
 ```

@@ -244,6 +244,7 @@
 ## class-quote-request.php
 
 - [`activitypub_handled_quote_request`](activitypub_handled_quote_request) Fires after an ActivityPub QuoteRequest activity has been handled.
+- [`activitypub_quote_comment_deleted`](activitypub_quote_comment_deleted) Fires after a quote comment has been deleted and Reject activity sent.
 
 ## class-reject.php
 
