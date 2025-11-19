@@ -18,9 +18,7 @@
 
 ## class-actors-inbox-controller.php
 
-- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
 - [`activitypub_inbox_post`](activitypub_inbox_post) Fires after the ActivityPub inbox has been created and sent to the client.
-- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filters the ActivityPub inbox data before it is sent to the client.
 - [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Fires before the ActivityPub inbox is created and sent to the client.
@@ -61,6 +59,13 @@
 - [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
+## class-cli.php
+
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
+- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
+
 ## class-collection-sync.php
 
 - [`activitypub_collection_sync`](activitypub_collection_sync) Action triggered Collection Sync.
@@ -76,7 +81,6 @@
 ## class-create.php
 
 - [`activitypub_handled_create`](activitypub_handled_create) Fires after an ActivityPub Create activity has been handled.
-- [`activitypub_inbox_update`](activitypub_inbox_update) Fires when a Create activity is received for an existing object.
 
 ## class-delete.php
 
@@ -257,8 +261,6 @@
 ## class-scheduler.php
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
-- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_register_schedulers`](activitypub_register_schedulers) Register additional schedulers.
 - [`activitypub_scheduler_async_batch_pause`](activitypub_scheduler_async_batch_pause) Filters the pause between async batches (in seconds).
 - [`activitypub_update_remote_actors_number`](activitypub_update_remote_actors_number) Filter the number of remote Actors to update.
@@ -290,7 +292,6 @@
 ## class-update.php
 
 - [`activitypub_handled_update`](activitypub_handled_update) Fires after an ActivityPub Update activity has been handled.
-- [`activitypub_inbox_create`](activitypub_inbox_create) Fires when a Create activity is received for an existing object.
 
 ## class-webfinger-controller.php
 

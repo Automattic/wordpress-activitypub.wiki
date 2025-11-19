@@ -29,6 +29,11 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 
 ## Files
 
+- [local/class-cli.php:235](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L235)
+```php
+\do_action( 'activitypub_inbox', $activity_data, $user_ids, $type, $activity, Inbox::CONTEXT_INBOX )
+```
+
 - [includes/rest/class-actors-inbox-controller.php:192](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L192)
 ```php
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity, Inbox::CONTEXT_INBOX )
