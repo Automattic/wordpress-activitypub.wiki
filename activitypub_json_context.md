@@ -31,7 +31,7 @@ add_filter( 'activitypub_json_context', 'my_activitypub_json_context_callback' )
 
 ## Files
 
-- [includes/functions.php:41](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L41)
+- [includes/functions.php:42](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L42)
 ```php
 \apply_filters( 'activitypub_json_context', $context )
 ```

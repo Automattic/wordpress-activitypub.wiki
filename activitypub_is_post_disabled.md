@@ -25,7 +25,7 @@ add_filter( 'activitypub_is_post_disabled', 'my_activitypub_is_post_disabled_cal
 
 ## Files
 
-- [includes/functions.php:350](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L350)
+- [includes/functions.php:351](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L351)
 ```php
 \apply_filters( 'activitypub_is_post_disabled', $disabled, $post )
 ```
