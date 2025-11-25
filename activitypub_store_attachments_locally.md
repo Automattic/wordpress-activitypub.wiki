@@ -35,7 +35,7 @@ add_filter( 'activitypub_store_attachments_locally', 'my_activitypub_store_attac
 
 ## Files
 
-- [includes/collection/class-posts.php:254](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-posts.php#L254)
+- [includes/collection/class-posts.php:325](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-posts.php#L325)
 ```php
 \apply_filters( 'activitypub_store_attachments_locally', true, $activity_object, $post_id )
 ```
