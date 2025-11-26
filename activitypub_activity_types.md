@@ -23,7 +23,7 @@ add_filter( 'activitypub_activity_types', 'my_activitypub_activity_types_callbac
 
 ## Files
 
-- [includes/functions.php:1715](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1715)
+- [includes/functions.php:1717](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1717)
 ```php
 apply_filters( 'activitypub_activity_types', Activity::TYPES )
 ```

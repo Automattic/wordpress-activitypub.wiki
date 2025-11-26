@@ -23,7 +23,7 @@ add_filter( 'activitypub_mark_wp_object_as_federated', 'my_activitypub_mark_wp_o
 
 ## Files
 
-- [includes/functions.php:896](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L896)
+- [includes/functions.php:898](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L898)
 ```php
 \apply_filters( 'activitypub_mark_wp_object_as_federated', $wp_object )
 ```

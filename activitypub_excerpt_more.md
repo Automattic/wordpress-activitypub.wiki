@@ -23,7 +23,7 @@ add_filter( 'activitypub_excerpt_more', 'my_activitypub_excerpt_more_callback' )
 
 ## Files
 
-- [includes/functions.php:1285](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1285)
+- [includes/functions.php:1287](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1287)
 ```php
 \apply_filters( 'activitypub_excerpt_more', '[…]' )
 ```

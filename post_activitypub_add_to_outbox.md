@@ -27,7 +27,7 @@ add_action( 'post_activitypub_add_to_outbox', 'my_post_activitypub_add_to_outbox
 
 ## Files
 
-- [includes/functions.php:1633](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1633)
+- [includes/functions.php:1635](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1635)
 ```php
 \do_action( 'post_activitypub_add_to_outbox', $outbox_activity_id, $activity, $user_id, $content_visibility )
 ```
