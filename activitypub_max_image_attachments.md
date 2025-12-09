@@ -25,7 +25,7 @@ add_filter( 'activitypub_max_image_attachments', 'my_activitypub_max_image_attac
 
 ## Files
 
-- [includes/transformer/class-post.php:316](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L316)
+- [includes/transformer/class-post.php:364](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L364)
 ```php
 \apply_filters( 'activitypub_max_image_attachments', $max_media )
 ```
