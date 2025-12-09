@@ -25,7 +25,7 @@ add_filter( 'activitypub_import_mastodon_post_data', 'my_activitypub_import_mast
 
 ## Files
 
-- [includes/wp-admin/import/class-mastodon.php:319](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/import/class-mastodon.php#L319)
+- [includes/wp-admin/import/class-mastodon.php:432](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/import/class-mastodon.php#L432)
 ```php
 \apply_filters( 'activitypub_import_mastodon_post_data', $post_data, $post )
 ```
