@@ -34,7 +34,7 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 \do_action( 'activitypub_handled_inbox_' . $type, $activity_data, $user_ids, $activity, $post_id, Inbox::CONTEXT_INBOX )
 ```
 
-- [includes/class-scheduler.php:424](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L424)
+- [includes/class-scheduler.php:390](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L390)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```

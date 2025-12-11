@@ -237,6 +237,7 @@
 
 ## class-posts.php
 
+- [`activitypub_preserve_ap_post`](activitypub_preserve_ap_post) Filter whether to preserve a specific ap_post from being purged.
 - [`activitypub_store_attachments_locally`](activitypub_store_attachments_locally) Filters whether to store attachments locally for incoming ActivityPub posts.
 
 ## class-query.php
