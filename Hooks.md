@@ -259,6 +259,11 @@
 
 - [`activitypub_preview_template`](activitypub_preview_template) Filter the template used for the ActivityPub preview.
 
+## class-sanitize.php
+
+- [`activitypub_allowed_html`](activitypub_allowed_html) Filter the final allowed HTML for ActivityPub content.
+- [`activitypub_remove_html_attributes`](activitypub_remove_html_attributes) Filter the global attributes to remove from all elements.
+
 ## class-scheduler.php
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
