@@ -15,7 +15,7 @@ add_action( 'activitypub_after_register_post_type', 'my_activitypub_after_regist
 
 ## Files
 
-- [includes/class-post-types.php:446](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-post-types.php#L446)
+- [includes/class-post-types.php:456](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-post-types.php#L456)
 ```php
 \do_action( 'activitypub_after_register_post_type' )
 ```
