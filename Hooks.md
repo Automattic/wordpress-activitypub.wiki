@@ -77,6 +77,7 @@
 - [`activitypub_comment_attachment_ids`](activitypub_comment_attachment_ids) Filter the attachment IDs for a comment.
 - [`activitypub_comment_attachments`](activitypub_comment_attachments) Filter the attachments for a comment.
 - [`activitypub_comment_reply_link`](activitypub_comment_reply_link) Filters the HTML markup for the ActivityPub remote comment reply container.
+- [`activitypub_hide_comments_for`](activitypub_hide_comments_for) Filters the list of post types to hide comments for.
 
 ## class-create.php
 
