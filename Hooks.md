@@ -259,6 +259,7 @@
 ## class-router.php
 
 - [`activitypub_preview_template`](activitypub_preview_template) Filter the template used for the ActivityPub preview.
+- [`activitypub_supported_taxonomies`](activitypub_supported_taxonomies) Filters the taxonomies supported for term redirects.
 
 ## class-sanitize.php
 
