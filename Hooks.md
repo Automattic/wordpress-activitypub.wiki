@@ -352,3 +352,8 @@
 ## new-mention.php
 
 - [`activitypub_new_mention_email`](activitypub_new_mention_email) Fires at the bottom of the new mention emails.
+
+## trait-actor-list-table.php
+
+- [`activitypub_{$key}`](activitypub_{$key}) Filters the columns displayed in the ActivityPub Following list table.
+- [`activitypub_{$this}`](activitypub_{$this}) Filters the sortable columns in the ActivityPub Following list table.
