@@ -29,12 +29,12 @@ add_action( 'activitypub_add_to_outbox_failed', 'my_activitypub_add_to_outbox_fa
 
 ## Files
 
-- [includes/functions.php:1608](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1608)
+- [includes/functions.php:1641](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1641)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $activity, $data, $activity_type, $user_id, $content_visibility )
 ```
 
-- [includes/functions.php:1625](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1625)
+- [includes/functions.php:1658](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1658)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $outbox_activity_id, $data, $activity_type, $user_id, $content_visibility )
 ```

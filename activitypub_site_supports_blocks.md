@@ -25,7 +25,7 @@ add_filter( 'activitypub_site_supports_blocks', 'my_activitypub_site_supports_bl
 
 ## Files
 
-- [includes/functions.php:514](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L514)
+- [includes/functions.php:547](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L547)
 ```php
 apply_filters( 'activitypub_site_supports_blocks', true )
 ```
