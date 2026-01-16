@@ -23,7 +23,7 @@ add_filter( 'activitypub_is_blog_public', 'my_activitypub_is_blog_public_callbac
 
 ## Files
 
-- [includes/functions.php:576](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L576)
+- [includes/functions.php:543](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L543)
 ```php
 apply_filters( 'activitypub_is_blog_public', \get_option( 'blog_public', 1 ) )
 ```
