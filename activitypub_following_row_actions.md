@@ -29,7 +29,7 @@ add_filter( 'activitypub_following_row_actions', 'my_activitypub_following_row_a
 
 ## Files
 
-- [includes/wp-admin/table/class-following.php:470](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/table/class-following.php#L470)
+- [includes/wp-admin/table/class-following.php:486](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/table/class-following.php#L486)
 ```php
 apply_filters( 'activitypub_following_row_actions', $actions, $item )
 ```
