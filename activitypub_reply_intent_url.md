@@ -23,7 +23,7 @@ add_filter( 'activitypub_reply_intent_url', 'my_activitypub_reply_intent_url_cal
 
 ## Files
 
-- [includes/functions.php:1191](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1191)
+- [includes/functions-comment.php:224](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-comment.php#L224)
 ```php
 \apply_filters( 'activitypub_reply_intent_url', $url )
 ```

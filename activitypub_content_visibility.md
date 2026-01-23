@@ -1,9 +1,10 @@
 
 Filters the visibility of a post.
 
-- 'public': Post is public and federated.
-- 'quiet_public': Post is public but not federated.
-- 'local': Post is only visible locally.
+- ACTIVITYPUB_CONTENT_VISIBILITY_PUBLIC
+- ACTIVITYPUB_CONTENT_VISIBILITY_QUIET_PUBLIC
+- ACTIVITYPUB_CONTENT_VISIBILITY_PRIVATE
+- ACTIVITYPUB_CONTENT_VISIBILITY_LOCAL
 
 ## Auto-generated Example
 
@@ -11,9 +12,10 @@ Filters the visibility of a post.
 /**
  * Filters the visibility of a post.
  * 
- * - 'public': Post is public and federated.
- * - 'quiet_public': Post is public but not federated.
- * - 'local': Post is only visible locally.
+ * - ACTIVITYPUB_CONTENT_VISIBILITY_PUBLIC
+ * - ACTIVITYPUB_CONTENT_VISIBILITY_QUIET_PUBLIC
+ * - ACTIVITYPUB_CONTENT_VISIBILITY_PRIVATE
+ * - ACTIVITYPUB_CONTENT_VISIBILITY_LOCAL.
  *
  * @param string  $_visibility 
  * @param WP_Post $post 
@@ -33,7 +35,7 @@ add_filter( 'activitypub_content_visibility', 'my_activitypub_content_visibility
 
 ## Files
 
-- [includes/functions.php:1456](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L1456)
+- [includes/functions-post.php:284](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L284)
 ```php
 \apply_filters( 'activitypub_content_visibility', $_visibility, $post )
 ```

@@ -315,33 +315,54 @@
 
 - [`activitypub_post_follow_form`](activitypub_post_follow_form) Action to add custom content after the follow form.
 
-## functions.php
+## functions-activity.php
 
 - [`activitypub_activity_object_types`](activitypub_activity_object_types) Filters the activity object types.
 - [`activitypub_activity_types`](activitypub_activity_types) Filters the activity types.
 - [`activitypub_actor_types`](activitypub_actor_types) Filters the actor types.
-- [`activitypub_add_to_outbox_failed`](activitypub_add_to_outbox_failed) Action triggered when adding an object to the outbox fails.
 - [`activitypub_collection_types`](activitypub_collection_types) Filters the collection types.
-- [`activitypub_content_visibility`](activitypub_content_visibility) Filters the visibility of a post.
-- [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
-- [`activitypub_excerpt_more`](activitypub_excerpt_more) Filters the excerpt more value.
-- [`activitypub_get_upload_baseurl`](activitypub_get_upload_baseurl) Filters the upload base URL.
-- [`activitypub_get_wp_object_state`](activitypub_get_wp_object_state) Allow plugins to get the federation state of a WordPress object.
-- [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
-- [`activitypub_is_post_disabled`](activitypub_is_post_disabled) Allow plugins to disable posts for ActivityPub.
-- [`activitypub_is_user_type_disabled`](activitypub_is_user_type_disabled) Allow plugins to disable user types for ActivityPub.
 - [`activitypub_json_context`](activitypub_json_context) Filters the ActivityPub JSON-LD context.
-- [`activitypub_mark_wp_object_as_federated`](activitypub_mark_wp_object_as_federated) Allow plugins to mark WordPress objects as federated.
-- [`activitypub_post_type_description`](activitypub_post_type_description) Allow plugins to get the description of a post type.
+
+## functions-comment.php
+
 - [`activitypub_registered_comment_type`](activitypub_registered_comment_type) Fires after a ActivityPub comment type is registered.
 - [`activitypub_reply_intent_params`](activitypub_reply_intent_params) Filters the reply intent parameters.
 - [`activitypub_reply_intent_url`](activitypub_reply_intent_url) Filters the reply intent URL.
-- [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
-- [`activitypub_use_authorized_fetch`](activitypub_use_authorized_fetch) Filters whether to use Authorized-Fetch.
-- [`activitypub_user_can_activitypub`](activitypub_user_can_activitypub) Allow plugins to enable/disable users for ActivityPub.
+
+## functions-federation.php
+
+- [`activitypub_add_to_outbox_failed`](activitypub_add_to_outbox_failed) Action triggered when adding an object to the outbox fails.
+- [`activitypub_get_wp_object_state`](activitypub_get_wp_object_state) Allow plugins to get the federation state of a WordPress object.
+- [`activitypub_mark_wp_object_as_federated`](activitypub_mark_wp_object_as_federated) Allow plugins to mark WordPress objects as federated.
 - [`post_activitypub_add_to_outbox`](post_activitypub_add_to_outbox) Action triggered after an object has been added to the outbox.
-- [`pre_activitypub_get_upload_baseurl`](pre_activitypub_get_upload_baseurl) Early filter to allow plugins to set the upload base URL.
+
+## functions-post.php
+
+- [`activitypub_content_visibility`](activitypub_content_visibility) Filters the visibility of a post.
+- [`activitypub_excerpt_more`](activitypub_excerpt_more) Filters the excerpt more value.
+- [`activitypub_is_post_disabled`](activitypub_is_post_disabled) Allow plugins to disable posts for ActivityPub.
+- [`activitypub_post_type_description`](activitypub_post_type_description) Allow plugins to get the description of a post type.
+
+## functions-request.php
+
+- [`activitypub_use_authorized_fetch`](activitypub_use_authorized_fetch) Filters whether to use Authorized-Fetch.
 - [`pre_get_remote_metadata_by_actor`](pre_get_remote_metadata_by_actor) Filters the metadata before it is retrieved from a remote actor.
+
+## functions-url.php
+
+- [`activitypub_get_upload_baseurl`](activitypub_get_upload_baseurl) Filters the upload base URL.
+- [`pre_activitypub_get_upload_baseurl`](pre_activitypub_get_upload_baseurl) Early filter to allow plugins to set the upload base URL.
+
+## functions-user.php
+
+- [`activitypub_is_user_type_disabled`](activitypub_is_user_type_disabled) Allow plugins to disable user types for ActivityPub.
+- [`activitypub_user_can_activitypub`](activitypub_user_can_activitypub) Allow plugins to enable/disable users for ActivityPub.
+
+## functions.php
+
+- [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
+- [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
+- [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
 
 ## new-dm.php
 
