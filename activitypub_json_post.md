@@ -26,7 +26,7 @@ add_action( 'activitypub_json_post', 'my_activitypub_json_post_callback' );
 \do_action( 'activitypub_json_post', $object )
 ```
 
-- [templates/tombstone-json.php:27](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/tombstone-json.php#L27)
+- [templates/tombstone-json.php:51](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/tombstone-json.php#L51)
 ```php
 \do_action( 'activitypub_json_post', $object )
 ```
