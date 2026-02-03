@@ -25,7 +25,7 @@ add_filter( 'activitypub_federation_warning', 'my_activitypub_federation_warning
 
 ## Files
 
-- [includes/class-comment.php:111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L111)
+- [includes/class-comment.php:112](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L112)
 ```php
 \apply_filters( 'activitypub_federation_warning', $warning, $comment )
 ```
