@@ -19,13 +19,13 @@ add_filter( 'activitypub_remote_get_timeout', 'my_activitypub_remote_get_timeout
 
 ## Parameters
 
-- *`int`* `$timeout` The timeout value in seconds. Default 100 seconds.
+- *`int`* `$timeout` The timeout value in seconds. Default 10 seconds.
 
 ## Files
 
-- [includes/class-http.php:135](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L135)
+- [includes/class-http.php:157](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L157)
 ```php
-\apply_filters( 'activitypub_remote_get_timeout', 100 )
+\apply_filters( 'activitypub_remote_get_timeout', 10 )
 ```
 
 

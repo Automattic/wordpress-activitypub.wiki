@@ -23,12 +23,12 @@ add_action( 'activitypub_safe_remote_get_response', 'my_activitypub_safe_remote_
 
 ## Files
 
-- [includes/class-http.php:114](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L114)
+- [includes/class-http.php:136](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L136)
 ```php
 \do_action( 'activitypub_safe_remote_get_response', $response, $url )
 ```
 
-- [includes/class-http.php:164](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L164)
+- [includes/class-http.php:204](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L204)
 ```php
 \do_action( 'activitypub_safe_remote_get_response', $response, $url )
 ```

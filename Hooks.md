@@ -151,6 +151,7 @@
 - [`activitypub_pre_http_get_remote_object`](activitypub_pre_http_get_remote_object) Filters the preemptive return value of a remote object request.
 - [`activitypub_pre_http_post`](activitypub_pre_http_post) Fires before an HTTP POST request is made.
 - [`activitypub_remote_get_timeout`](activitypub_remote_get_timeout) Filters the timeout duration for remote GET requests in ActivityPub.
+- [`activitypub_remote_post_timeout`](activitypub_remote_post_timeout) Filters the timeout duration for remote POST requests in ActivityPub.
 - [`activitypub_safe_remote_get_response`](activitypub_safe_remote_get_response) Action to save the response of the remote GET request.
 - [`activitypub_safe_remote_post_response`](activitypub_safe_remote_post_response) Action to save the response of the remote POST request.
 
