@@ -29,7 +29,7 @@ add_filter( 'activitypub_image_src', 'my_activitypub_image_src_callback' );
 
 ## Files
 
-- [includes/transformer/class-base.php:430](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L430)
+- [includes/transformer/class-base.php:443](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L443)
 ```php
 \apply_filters( 'activitypub_image_src', $tags->get_attribute( 'src' ) )
 ```
