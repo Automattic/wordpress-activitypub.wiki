@@ -27,7 +27,7 @@ add_action( 'activitypub_quote_comment_deleted', 'my_activitypub_quote_comment_d
 
 ## Files
 
-- [includes/handler/class-quote-request.php:182](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-quote-request.php#L182)
+- [includes/handler/class-quote-request.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-quote-request.php#L187)
 ```php
 \do_action( 'activitypub_quote_comment_deleted', $comment_id, $post_id, $instrument_url, $activity_object )
 ```
