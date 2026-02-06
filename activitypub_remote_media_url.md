@@ -31,12 +31,12 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 ## Files
 
-- [includes/class-attachments.php:224](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L224)
+- [includes/class-attachments.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L419)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $emoji_url, 'image', 'emoji' )
 ```
 
-- [includes/class-attachments.php:786](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L786)
+- [includes/class-attachments.php:987](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L987)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $attachment_data['url'], $main_type, 'attachment' )
 ```

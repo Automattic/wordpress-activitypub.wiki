@@ -23,7 +23,7 @@ add_filter( 'activitypub_sideloading_enabled', 'my_activitypub_sideloading_enabl
 
 ## Files
 
-- [includes/class-attachments.php:94](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L94)
+- [includes/class-attachments.php:289](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L289)
 ```php
 \apply_filters( 'activitypub_sideloading_enabled', true )
 ```
