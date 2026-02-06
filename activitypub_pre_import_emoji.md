@@ -35,7 +35,7 @@ add_filter( 'activitypub_pre_import_emoji', 'my_activitypub_pre_import_emoji_cal
 
 ## Files
 
-- [includes/class-attachments.php:201](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L201)
+- [includes/class-attachments.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L237)
 ```php
 \apply_filters( 'activitypub_pre_import_emoji', null, $emoji_url, $updated )
 ```

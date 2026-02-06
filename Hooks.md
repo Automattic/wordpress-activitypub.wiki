@@ -38,6 +38,8 @@
 - [`activitypub_attachments_media_markup`](activitypub_attachments_media_markup) Filters the media markup for ActivityPub attachments.
 - [`activitypub_files_media_markup`](activitypub_files_media_markup) Filters the media markup for ActivityPub file-based attachments.
 - [`activitypub_pre_import_emoji`](activitypub_pre_import_emoji) Filters the result of emoji import before processing.
+- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters remote avatar URLs when local caching is skipped.
+- [`activitypub_sideloading_enabled`](activitypub_sideloading_enabled) Filters whether direct file sideloading is enabled.
 
 ## class-base.php
 
@@ -102,6 +104,10 @@
 - [`activitypub_send_activity`](activitypub_send_activity)
 - [`activitypub_send_activity_to_followers`](activitypub_send_activity_to_followers) Filters whether to send an Activity to followers.
 - [`activitypub_sent_to_inbox`](activitypub_sent_to_inbox) Fires after an Activity has been sent to an inbox.
+
+## class-emoji.php
+
+- [`activitypub_validate_emoji_src`](activitypub_validate_emoji_src) Filters whether an emoji src URL is valid.
 
 ## class-extra-fields.php
 
