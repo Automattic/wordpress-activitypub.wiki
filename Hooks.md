@@ -35,11 +35,9 @@
 
 ## class-attachments.php
 
+- [`activitypub_allowed_import_directories`](activitypub_allowed_import_directories) Filters the allowed directories for local file imports.
 - [`activitypub_attachments_media_markup`](activitypub_attachments_media_markup) Filters the media markup for ActivityPub attachments.
 - [`activitypub_files_media_markup`](activitypub_files_media_markup) Filters the media markup for ActivityPub file-based attachments.
-- [`activitypub_pre_import_emoji`](activitypub_pre_import_emoji) Filters the result of emoji import before processing.
-- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters remote avatar URLs when local caching is skipped.
-- [`activitypub_sideloading_enabled`](activitypub_sideloading_enabled) Filters whether direct file sideloading is enabled.
 
 ## class-base.php
 
@@ -61,6 +59,11 @@
 
 - [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
+
+## class-cache.php
+
+- [`activitypub_register_caches`](activitypub_register_caches) Fires after all built-in cache handlers are registered.
+- [`activitypub_remote_cache_enabled`](activitypub_remote_cache_enabled) Filters whether remote media caching is enabled.
 
 ## class-cli.php
 
@@ -107,7 +110,8 @@
 
 ## class-emoji.php
 
-- [`activitypub_validate_emoji_src`](activitypub_validate_emoji_src) Filters whether an emoji src URL is valid.
+- [`activitypub_pre_import_emoji`](activitypub_pre_import_emoji) Filters the result of emoji import before processing.
+- [`activitypub_validate_emoji_src`](activitypub_validate_emoji_src) Filters whether a remote emoji URL is valid.
 
 ## class-extra-fields.php
 
@@ -118,6 +122,14 @@
 ## class-factory.php
 
 - [`activitypub_transformer`](activitypub_transformer) Filter the transformer for a given object.
+
+## class-file.php
+
+- [`activitypub_cache_allowed_mime_types`](activitypub_cache_allowed_mime_types) Filters the allowed MIME types for a cache type.
+- [`activitypub_cache_is_safe_url`](activitypub_cache_is_safe_url) Filters whether a URL passes safety validation.
+- [`activitypub_media_cached`](activitypub_media_cached) Fires after a remote media file has been successfully cached.
+- [`activitypub_pre_download_url`](activitypub_pre_download_url) Filters the download result before fetching a URL.
+- [`activitypub_should_cache_url`](activitypub_should_cache_url) Filters whether a URL should be cached.
 
 ## class-follow.php
 
@@ -249,7 +261,6 @@
 ## class-posts.php
 
 - [`activitypub_preserve_ap_post`](activitypub_preserve_ap_post) Filter whether to preserve a specific ap_post from being purged.
-- [`activitypub_store_attachments_locally`](activitypub_store_attachments_locally) Filters whether to store attachments locally for incoming ActivityPub posts.
 
 ## class-query.php
 
@@ -265,6 +276,10 @@
 ## class-reject.php
 
 - [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
+
+## class-remote-actors.php
+
+- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote video URL for caching.
 
 ## class-router.php
 

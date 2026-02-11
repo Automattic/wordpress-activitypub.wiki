@@ -3,6 +3,7 @@ Filters the result of emoji import before processing.
 
 Allows short-circuiting the emoji import, useful for testing.
 
+
 false to indicate failure, or null to proceed normally.
 
 ## Auto-generated Example
@@ -12,6 +13,7 @@ false to indicate failure, or null to proceed normally.
  * Filters the result of emoji import before processing.
  * 
  * Allows short-circuiting the emoji import, useful for testing.
+ * 
  * 
  * false to indicate failure, or null to proceed normally.
  *
@@ -35,7 +37,7 @@ add_filter( 'activitypub_pre_import_emoji', 'my_activitypub_pre_import_emoji_cal
 
 ## Files
 
-- [includes/class-attachments.php:432](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L432)
+- [includes/cache/class-emoji.php:147](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-emoji.php#L147)
 ```php
 \apply_filters( 'activitypub_pre_import_emoji', null, $emoji_url, $updated )
 ```

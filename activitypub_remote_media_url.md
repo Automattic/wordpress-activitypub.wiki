@@ -1,49 +1,74 @@
 
-Filters remote avatar URLs when local caching is skipped.
-
-Allows modifying remote URLs to use a CDN or image proxy service.
+Filters a remote video URL for caching.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filters remote avatar URLs when local caching is skipped.
- * 
- * Allows modifying remote URLs to use a CDN or image proxy service.
+ * Filters a remote video URL for caching.
  *
  * @param string $url 
- * @param string $string_main_type_the_media_main_type 
- * @param string $string 
+ * @param string $string_context_the_context 
+ * @param int    $entity_id 
+ * @param array  $options 
  * @return string The filtered value.
  */
-function my_activitypub_remote_media_url_callback( string $url, string $string_main_type_the_media_main_type, string string ) {
+function my_activitypub_remote_media_url_callback( string $url, string $string_context_the_context, int $entity_id = null, array $options ) {
     // Your code here.
     return $url;
 }
-add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_callback', 10, 3 );
+add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_callback', 10, 4 );
 ```
 
 ## Parameters
 
-- *`string`* `$url` The remote avatar URL.
-- *`string`* `$string_main_type_the_media_main_type` Other variable names: `$image`, `$main_type`, `string $context The context: 'avatar'.`
-- *`string`* `string` $context   The context: 'attachment'. Other variable names: `$emoji`, `$attachment`, `$avatar`
+- *`string`* `$url` The remote image URL.
+- *`string`* `$string_context_the_context` Other variable names: `$avatar`, `$emoji`, `$media`, `$audio`, `$video`
+- *`int|null`* `$entity_id` The entity ID.
+- *`array`* `$options` Additional options.
 
 ## Files
 
-- [includes/class-attachments.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L419)
+- [includes/collection/class-remote-actors.php:742](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L742)
 ```php
-\apply_filters( 'activitypub_remote_media_url', $emoji_url, 'image', 'emoji' )
+\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```
 
-- [includes/class-attachments.php:987](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L987)
+- [includes/class-emoji.php:231](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L231)
 ```php
-\apply_filters( 'activitypub_remote_media_url', $attachment_data['url'], $main_type, 'attachment' )
+\apply_filters(
+				'activitypub_remote_media_url',
+				$url,
+				'emoji',
+				null,
+				array( 'updated' => $tag['updated'] ?? null )
+			)
 ```
 
-- [includes/collection/class-remote-actors.php:780](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L780)
+- [includes/class-blocks.php:453](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L453)
 ```php
-\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'image', 'avatar' )
+\apply_filters(
+			'activitypub_remote_media_url',
+			$url,
+			'emoji',
+			null,
+			array( 'updated' => $attrs['updated'] ?? null )
+		)
+```
+
+- [includes/class-blocks.php:496](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L496)
+```php
+\apply_filters( 'activitypub_remote_media_url', $url, 'media', $entity_id, array() )
+```
+
+- [includes/class-blocks.php:537](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L537)
+```php
+\apply_filters( 'activitypub_remote_media_url', $url, 'audio', $entity_id, array() )
+```
+
+- [includes/class-blocks.php:578](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L578)
+```php
+\apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
 ```
 
 

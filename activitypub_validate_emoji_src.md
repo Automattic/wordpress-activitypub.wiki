@@ -1,41 +1,39 @@
 
-Filters whether an emoji src URL is valid.
+Filters whether a remote emoji URL is valid.
 
-By default, only URLs from the local emoji directory are allowed.
-This filter allows additional URLs (e.g., from a CDN) to be accepted
-when sideloading is disabled.
+Use this filter to explicitly allow remote emoji URLs when needed
+(e.g., for CDN proxying).
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filters whether an emoji src URL is valid.
+ * Filters whether a remote emoji URL is valid.
  * 
- * By default, only URLs from the local emoji directory are allowed.
- * This filter allows additional URLs (e.g., from a CDN) to be accepted
- * when sideloading is disabled.
+ * Use this filter to explicitly allow remote emoji URLs when needed
+ * (e.g., for CDN proxying).
  *
- * @param bool   $is_valid 
+ * @param bool   $valid 
  * @param string $value 
  * @return bool The filtered value.
  */
-function my_activitypub_validate_emoji_src_callback( bool $is_valid, string $value ) {
+function my_activitypub_validate_emoji_src_callback( bool $valid, string $value ) {
     // Your code here.
-    return $is_valid;
+    return $valid;
 }
 add_filter( 'activitypub_validate_emoji_src', 'my_activitypub_validate_emoji_src_callback', 10, 2 );
 ```
 
 ## Parameters
 
-- *`bool`* `$is_valid` Whether the URL is valid.
-- *`string`* `$value` The emoji src URL being validated.
+- *`bool`* `$valid` Whether the URL is valid.
+- *`string`* `$value` The emoji src URL.
 
 ## Files
 
-- [includes/class-emoji.php:82](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L82)
+- [includes/class-emoji.php:161](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L161)
 ```php
-\apply_filters( 'activitypub_validate_emoji_src', $is_valid, $value )
+\apply_filters( 'activitypub_validate_emoji_src', $allow_remote, $value )
 ```
 
 

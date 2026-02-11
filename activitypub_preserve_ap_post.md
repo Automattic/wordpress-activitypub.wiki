@@ -29,7 +29,7 @@ add_filter( 'activitypub_preserve_ap_post', 'my_activitypub_preserve_ap_post_cal
 
 ## Files
 
-- [includes/collection/class-posts.php:523](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-posts.php#L523)
+- [includes/collection/class-posts.php:536](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-posts.php#L536)
 ```php
 \apply_filters( 'activitypub_preserve_ap_post', false, $post_id )
 ```
