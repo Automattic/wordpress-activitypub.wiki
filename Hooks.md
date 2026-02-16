@@ -380,6 +380,10 @@
 - [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
 - [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
 
+## locale-from-tags.php
+
+- [`activitypub_snippet_locale_from_tags_codes`](activitypub_snippet_locale_from_tags_codes) Filters the list of language codes to detect in post tags.
+
 ## new-dm.php
 
 - [`activitypub_new_dm_email`](activitypub_new_dm_email) Fires at the bottom of the new direct message emails.
