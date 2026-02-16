@@ -23,7 +23,7 @@ add_filter( 'activitypub_supported_taxonomies', 'my_activitypub_supported_taxono
 
 ## Files
 
-- [includes/class-router.php:287](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-router.php#L287)
+- [includes/class-router.php:293](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-router.php#L293)
 ```php
 \apply_filters( 'activitypub_supported_taxonomies', array( 'category', 'post_tag' ) )
 ```
