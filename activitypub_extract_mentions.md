@@ -1,11 +1,11 @@
 
-Filter the mentions in the post content.
+Filter the mentions in the comment.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filter the mentions in the post content.
+ * Filter the mentions in the comment.
  *
  * @param array      $mentions 
  * @param string     $content 
@@ -41,6 +41,16 @@ apply_filters(
 		)
 ```
 
+- [includes/transformer/class-base.php:388](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L388)
+```php
+apply_filters(
+			'activitypub_extract_mentions',
+			array(),
+			$content,
+			$this->item
+		)
+```
+
 - [includes/transformer/class-post.php:804](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L804)
 ```php
 apply_filters(
@@ -54,16 +64,6 @@ apply_filters(
 - [includes/transformer/class-comment.php:242](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L242)
 ```php
 apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
-```
-
-- [includes/transformer/class-base.php:388](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L388)
-```php
-apply_filters(
-			'activitypub_extract_mentions',
-			array(),
-			$content,
-			$this->item
-		)
 ```
 
 
