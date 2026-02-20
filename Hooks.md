@@ -408,3 +408,7 @@
 
 - [`activitypub_{$key}`](activitypub_{$key}) Filters the columns displayed in the ActivityPub Following list table.
 - [`activitypub_{$this}`](activitypub_{$this}) Filters the sortable columns in the ActivityPub Following list table.
+
+## trait-language-map.php
+
+- [`activitypub_preferred_languages`](activitypub_preferred_languages) Filters the preferred language codes for language map resolution.

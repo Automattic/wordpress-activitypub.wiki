@@ -41,12 +41,12 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:303](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L303)
+- [includes/rest/class-actors-inbox-controller.php:305](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L305)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
 ```
 
-- [includes/rest/class-inbox-controller.php:260](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L260)
+- [includes/rest/class-inbox-controller.php:263](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L263)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $allowed_recipients, $type, $activity, $result, Inbox::CONTEXT_SHARED_INBOX )
 ```
