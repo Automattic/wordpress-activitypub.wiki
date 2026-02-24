@@ -23,7 +23,7 @@ add_filter( 'activitypub_remote_cache_enabled', 'my_activitypub_remote_cache_ena
 
 ## Files
 
-- [includes/class-cache.php:56](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-cache.php#L56)
+- [includes/class-cache.php:71](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-cache.php#L71)
 ```php
 \apply_filters( 'activitypub_remote_cache_enabled', true )
 ```

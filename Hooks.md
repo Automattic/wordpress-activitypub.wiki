@@ -64,6 +64,7 @@
 
 - [`activitypub_register_caches`](activitypub_register_caches) Fires after all built-in cache handlers are registered.
 - [`activitypub_remote_cache_enabled`](activitypub_remote_cache_enabled) Filters whether remote media caching is enabled.
+- [~~`activitypub_sideloading_enabled`~~](activitypub_sideloading_enabled) **DEPRECATED** Use `activitypub_remote_cache_enabled` instead
 
 ## class-cli.php
 
