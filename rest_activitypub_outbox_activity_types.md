@@ -23,14 +23,14 @@ add_filter( 'rest_activitypub_outbox_activity_types', 'my_rest_activitypub_outbo
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:121](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L121)
-```php
-apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
-```
-
 - [includes/collection/class-outbox.php:378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L378)
 ```php
 \apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
+```
+
+- [includes/rest/class-outbox-controller.php:121](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L121)
+```php
+apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
 ```
 
 

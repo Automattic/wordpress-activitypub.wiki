@@ -21,15 +21,15 @@ add_action( 'activitypub_inbox_*', 'my_activitypub_inbox_{$type}_callback' );
 ## Parameters
 
 - *`array`* `$data` The data array.
-- *`int`* `$user_id` The user ID.
+- *`int|null`* `$user_id` The user ID.
 - *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
-- *`string`* `$context` The context of the request (shared_inbox when called from shared inbox endpoint).
+- *`string`* `$context` The context of the request.
 
 ## Files
 
-- [local/class-cli.php:236](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L236)
+- [includes/rest/class-inbox-controller.php:202](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L202)
 ```php
-\do_action( 'activitypub_inbox_' . $type, $activity_data, $user_ids, $activity, Inbox::CONTEXT_INBOX )
+\do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity, Inbox::CONTEXT_SHARED_INBOX )
 ```
 
 - [includes/rest/class-actors-inbox-controller.php:204](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L204)
@@ -37,9 +37,9 @@ add_action( 'activitypub_inbox_*', 'my_activitypub_inbox_{$type}_callback' );
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity, Inbox::CONTEXT_INBOX )
 ```
 
-- [includes/rest/class-inbox-controller.php:202](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L202)
+- [local/class-cli.php:236](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L236)
 ```php
-\do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity, Inbox::CONTEXT_SHARED_INBOX )
+\do_action( 'activitypub_inbox_' . $type, $activity_data, $user_ids, $activity, Inbox::CONTEXT_INBOX )
 ```
 
 

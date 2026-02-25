@@ -25,7 +25,7 @@ add_filter( 'activitypub_allowed_import_directories', 'my_activitypub_allowed_im
 
 ## Files
 
-- [includes/class-attachments.php:366](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L366)
+- [includes/class-attachments.php:362](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L362)
 ```php
 \apply_filters( 'activitypub_allowed_import_directories', $allowed_dirs, $file_path )
 ```
