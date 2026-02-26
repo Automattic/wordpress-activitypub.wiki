@@ -29,7 +29,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 ## Files
 
-- [includes/class-blocks.php:453](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L453)
+- [includes/class-blocks.php:459](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L459)
 ```php
 \apply_filters(
 			'activitypub_remote_media_url',
@@ -40,17 +40,17 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 		)
 ```
 
-- [includes/class-blocks.php:496](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L496)
+- [includes/class-blocks.php:502](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L502)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'media', $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:537](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L537)
+- [includes/class-blocks.php:543](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L543)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'audio', $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:578](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L578)
+- [includes/class-blocks.php:584](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L584)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
 ```
