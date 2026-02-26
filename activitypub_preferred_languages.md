@@ -25,7 +25,7 @@ add_filter( 'activitypub_preferred_languages', 'my_activitypub_preferred_languag
 
 ## Files
 
-- [includes/rest/trait-language-map.php:165](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/trait-language-map.php#L165)
+- [includes/rest/trait-language-map.php:156](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/trait-language-map.php#L156)
 ```php
 \apply_filters( 'activitypub_preferred_languages', $languages, $site_lang )
 ```
