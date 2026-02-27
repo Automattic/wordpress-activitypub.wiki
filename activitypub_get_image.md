@@ -47,7 +47,7 @@ apply_filters(
 		)
 ```
 
-- [includes/transformer/class-base.php:522](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L522)
+- [includes/transformer/class-base.php:528](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L528)
 ```php
 \apply_filters( 'activitypub_get_image', $this->get_attachment_image_src( $id, $image_size ), $id, $image_size )
 ```

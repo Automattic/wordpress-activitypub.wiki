@@ -29,7 +29,7 @@ add_filter( 'activitypub_attachment', 'my_activitypub_attachment_callback', 10, 
 
 ## Files
 
-- [includes/transformer/class-base.php:574](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L574)
+- [includes/transformer/class-base.php:583](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L583)
 ```php
 \apply_filters( 'activitypub_attachment', $attachment, $id )
 ```

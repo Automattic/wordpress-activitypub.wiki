@@ -56,7 +56,7 @@ apply_filters(
 apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
 ```
 
-- [includes/transformer/class-base.php:388](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L388)
+- [includes/transformer/class-base.php:394](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L394)
 ```php
 apply_filters(
 			'activitypub_extract_mentions',

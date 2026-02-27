@@ -23,7 +23,7 @@ add_action( 'activitypub_get_image_post', 'my_activitypub_get_image_post_callbac
 
 ## Files
 
-- [includes/transformer/class-base.php:602](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L602)
+- [includes/transformer/class-base.php:611](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L611)
 ```php
 \do_action( 'activitypub_get_image_post', $id, $image_size )
 ```
