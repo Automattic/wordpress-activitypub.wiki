@@ -1,4 +1,8 @@
 
+## atproto-did-for-bridgy-fed.php
+
+- [`atproto_did`](atproto_did) Filters the ATproto DID served at /.well-known/atproto-did.
+
 ## class-accept.php
 
 - [`activitypub_handled_accept`](activitypub_handled_accept) Fires after an ActivityPub Accept activity has been handled.
