@@ -33,7 +33,7 @@ add_action( 'activitypub_inbox_shared_*', 'my_activitypub_inbox_shared_{$type}_c
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:235](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L235)
+- [includes/rest/class-inbox-controller.php:236](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L236)
 ```php
 \do_action( 'activitypub_inbox_shared_' . $type, $data, $allowed_recipients, $activity, Inbox::CONTEXT_SHARED_INBOX )
 ```

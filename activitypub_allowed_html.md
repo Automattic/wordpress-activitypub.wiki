@@ -23,7 +23,7 @@ add_filter( 'activitypub_allowed_html', 'my_activitypub_allowed_html_callback' )
 
 ## Files
 
-- [includes/class-sanitize.php:289](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L289)
+- [includes/class-sanitize.php:321](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L321)
 ```php
 \apply_filters( 'activitypub_allowed_html', $allowed_html )
 ```

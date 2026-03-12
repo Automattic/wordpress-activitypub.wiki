@@ -17,9 +17,11 @@
 
 ## class-actors-inbox-controller.php
 
-- [`activitypub_inbox_post`](activitypub_inbox_post) Fires after the ActivityPub inbox has been created and sent to the client.
-- [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filters the ActivityPub inbox data before it is sent to the client.
-- [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Fires before the ActivityPub inbox is created and sent to the client.
+- [~~`activitypub_inbox_post`~~](activitypub_inbox_post) **DEPRECATED** Use `activitypub_rest_inbox_post` instead
+- [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filter the ActivityPub inbox array.
+- [`activitypub_rest_inbox_post`](activitypub_rest_inbox_post) Action triggered after the ActivityPub inbox has been created and sent to the client.
+- [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Action triggered prior to the ActivityPub inbox being created and sent to the client.
+- [`activitypub_rest_inbox_query`](activitypub_rest_inbox_query) Filters WP_Query arguments when querying Inbox items via the REST API.
 
 ## class-actors.php
 
@@ -29,12 +31,17 @@
 
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an ActivityPub Announce activity has been handled.
 - [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
+- [`activitypub_outbox_announce_sent`](activitypub_outbox_announce_sent) Fires after an outgoing Announce activity has been processed.
 
 ## class-attachments.php
 
 - [`activitypub_allowed_import_directories`](activitypub_allowed_import_directories) Filters the allowed directories for local file imports.
 - [`activitypub_attachments_media_markup`](activitypub_attachments_media_markup) Filters the media markup for ActivityPub attachments.
 - [`activitypub_files_media_markup`](activitypub_files_media_markup) Filters the media markup for ActivityPub file-based attachments.
+
+## class-authorization-code.php
+
+- [`activitypub_oauth_require_pkce`](activitypub_oauth_require_pkce) Filter whether PKCE is required for public OAuth clients.
 
 ## class-base.php
 
@@ -67,6 +74,14 @@
 - [`activitypub_remote_cache_enabled`](activitypub_remote_cache_enabled) Filters whether remote media caching is enabled.
 - [~~`activitypub_sideloading_enabled`~~](activitypub_sideloading_enabled) **DEPRECATED** Use `activitypub_remote_cache_enabled` instead
 
+## class-client.php
+
+- [`activitypub_oauth_allow_http_redirect_uri`](activitypub_oauth_allow_http_redirect_uri)
+
+## class-clients-controller.php
+
+- [`activitypub_allow_dynamic_client_registration`](activitypub_allow_dynamic_client_registration) Filters whether RFC 7591 dynamic client registration is allowed.
+
 ## class-collection-sync.php
 
 - [`activitypub_collection_sync`](activitypub_collection_sync) Action triggered Collection Sync.
@@ -85,10 +100,12 @@
 ## class-create.php
 
 - [`activitypub_handled_create`](activitypub_handled_create) Fires after an ActivityPub Create activity has been handled.
+- [`activitypub_outbox_created_post`](activitypub_outbox_created_post) Fires after a post has been created from an outgoing Create activity.
 
 ## class-delete.php
 
 - [`activitypub_handled_delete`](activitypub_handled_delete) Fires after an ActivityPub Delete activity has been handled.
+- [`activitypub_outbox_handled_delete`](activitypub_outbox_handled_delete) Fires after content has been deleted via an outgoing Delete activity.
 
 ## class-dispatcher.php
 
@@ -97,6 +114,7 @@
 - [`activitypub_dispatcher_retry_delay`](activitypub_dispatcher_retry_delay) Filters the retry delay unit (in seconds).
 - [`activitypub_dispatcher_retry_error_codes`](activitypub_dispatcher_retry_error_codes) Filters the error codes that qualify for a retry.
 - [`activitypub_dispatcher_retry_max_attempts`](activitypub_dispatcher_retry_max_attempts) Filters the maximum number of retry attempts.
+- [`activitypub_handled_outbox_`](activitypub_handled_outbox_) Fires when an activity has been added to the outbox.
 - [`activitypub_outbox_processing_batch_complete`](activitypub_outbox_processing_batch_complete) Fires when the batch of followers is complete.
 - [`activitypub_outbox_processing_complete`](activitypub_outbox_processing_complete) Fires when the followers are complete.
 - [`activitypub_pre_send_to_inboxes`](activitypub_pre_send_to_inboxes) Fires before sending an Activity to inboxes.
@@ -158,6 +176,7 @@
 ## class-handler.php
 
 - [`activitypub_register_handlers`](activitypub_register_handlers) Register additional handlers.
+- [`activitypub_register_outbox_handlers`](activitypub_register_outbox_handlers) Register additional outbox handlers.
 
 ## class-http.php
 
@@ -188,6 +207,7 @@
 ## class-like.php
 
 - [`activitypub_handled_like`](activitypub_handled_like) Fires after an ActivityPub Like activity has been handled.
+- [`activitypub_outbox_like_sent`](activitypub_outbox_like_sent) Fires after an outgoing Like activity has been processed.
 
 ## class-link.php
 
@@ -232,6 +252,8 @@
 
 ## class-outbox-controller.php
 
+- [`activitypub_outbox_activity_types`](activitypub_outbox_activity_types) Filters the list of activity types to include in the outbox.
+- [`activitypub_outbox_{$type}`](activitypub_outbox_{$type}) Filters the activity to add to outbox.
 - [`activitypub_rest_outbox_array`](activitypub_rest_outbox_array) Filter the ActivityPub outbox array.
 - [`activitypub_rest_outbox_item_error`](activitypub_rest_outbox_item_error) Action triggered when an outbox item is not a WP_Post.
 - [`activitypub_rest_outbox_post`](activitypub_rest_outbox_post) Action triggered after the ActivityPub profile has been created and sent to the client.
@@ -241,7 +263,7 @@
 ## class-outbox.php
 
 - [`activitypub_get_outbox_activity`](activitypub_get_outbox_activity) Filters the Activity object before it is returned.
-- [`rest_activitypub_outbox_activity_types`](rest_activitypub_outbox_activity_types) Filters the list of activity types to include in the outbox.
+- [`rest_activitypub_outbox_activity_types`](rest_activitypub_outbox_activity_types)
 
 ## class-post-types.php
 
@@ -259,10 +281,6 @@
 - [`activitypub_the_content`](activitypub_the_content) Filter the content of the comment.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 
-## class-posts.php
-
-- [`activitypub_preserve_ap_post`](activitypub_preserve_ap_post) Filter whether to preserve a specific ap_post from being purged.
-
 ## class-query.php
 
 - [`activitypub_is_activitypub_request`](activitypub_is_activitypub_request) Filters whether the current request is an ActivityPub request.
@@ -277,6 +295,10 @@
 ## class-reject.php
 
 - [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
+
+## class-remote-posts.php
+
+- [`activitypub_preserve_ap_post`](activitypub_preserve_ap_post) Filter whether to preserve a specific ap_post from being purged.
 
 ## class-router.php
 
@@ -303,7 +325,7 @@
 
 ## class-server.php
 
-- [`activitypub_defer_signature_verification`](activitypub_defer_signature_verification) Filter to defer signature verification.
+- [`activitypub_oauth_check_permission`](activitypub_oauth_check_permission) Filter to override OAuth permission check.
 
 ## class-settings.php
 
@@ -324,6 +346,7 @@
 ## class-update.php
 
 - [`activitypub_handled_update`](activitypub_handled_update) Fires after an ActivityPub Update activity has been handled.
+- [`activitypub_outbox_updated_post`](activitypub_outbox_updated_post) Fires after a post has been updated from an outgoing Update activity.
 
 ## class-webfinger-controller.php
 
@@ -382,6 +405,7 @@
 
 ## functions.php
 
+- [`activitypub_client_ip`](activitypub_client_ip) Filter the client IP address used for rate limiting.
 - [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
 - [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
 - [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
@@ -415,3 +439,7 @@
 ## trait-language-map.php
 
 - [`activitypub_preferred_languages`](activitypub_preferred_languages) Filters the preferred language codes for language map resolution.
+
+## trait-verification.php
+
+- [`activitypub_defer_signature_verification`](activitypub_defer_signature_verification) Filter to defer signature verification.

@@ -1,36 +1,28 @@
-
-Filters the list of activity types to include in the outbox.
-
 ## Auto-generated Example
 
 ```php
 /**
- * Filters the list of activity types to include in the outbox.
+ * Callback function for the 'rest_activitypub_outbox_activity_types' filter.
  *
- * @param Activitypub\string[] $activity_types 
- * @return Activitypub\string[] The filtered value.
+ * @param array $string_list 
+ * @return array The filtered value.
  */
-function my_rest_activitypub_outbox_activity_types_callback( Activitypub\string[] $activity_types ) {
+function my_rest_activitypub_outbox_activity_types_callback( array $string_list ) {
     // Your code here.
-    return $activity_types;
+    return $string_list;
 }
 add_filter( 'rest_activitypub_outbox_activity_types', 'my_rest_activitypub_outbox_activity_types_callback' );
 ```
 
 ## Parameters
 
-- *`Activitypub\string[]`* `$activity_types` The list of activity types.
+- *`array`* `$string_list`
 
 ## Files
 
-- [includes/collection/class-outbox.php:378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L378)
+- [includes/collection/class-outbox.php:429](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L429)
 ```php
 \apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
-```
-
-- [includes/rest/class-outbox-controller.php:121](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L121)
-```php
-apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
 ```
 
 

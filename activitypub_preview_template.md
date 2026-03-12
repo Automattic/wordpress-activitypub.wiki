@@ -23,7 +23,7 @@ add_filter( 'activitypub_preview_template', 'my_activitypub_preview_template_cal
 
 ## Files
 
-- [includes/class-router.php:113](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-router.php#L113)
+- [includes/class-router.php:131](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-router.php#L131)
 ```php
 apply_filters( 'activitypub_preview_template', ACTIVITYPUB_PLUGIN_DIR . '/templates/post-preview.php' )
 ```

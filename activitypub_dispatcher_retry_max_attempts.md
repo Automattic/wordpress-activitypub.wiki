@@ -23,7 +23,7 @@ add_filter( 'activitypub_dispatcher_retry_max_attempts', 'my_activitypub_dispatc
 
 ## Files
 
-- [includes/class-dispatcher.php:73](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L73)
+- [includes/class-dispatcher.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L74)
 ```php
 apply_filters( 'activitypub_dispatcher_retry_max_attempts', 3 )
 ```

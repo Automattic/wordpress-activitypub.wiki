@@ -29,12 +29,12 @@ add_filter( 'activitypub_validate_object', 'my_activitypub_validate_object_callb
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:91](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L91)
+- [includes/rest/class-inbox-controller.php:92](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L92)
 ```php
 \apply_filters( 'activitypub_validate_object', true, $param, $request, $key )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:101](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L101)
+- [includes/rest/class-actors-inbox-controller.php:104](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L104)
 ```php
 \apply_filters( 'activitypub_validate_object', true, $param, $request, $key )
 ```

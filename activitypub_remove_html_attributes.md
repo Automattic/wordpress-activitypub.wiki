@@ -23,7 +23,7 @@ add_filter( 'activitypub_remove_html_attributes', 'my_activitypub_remove_html_at
 
 ## Files
 
-- [includes/class-sanitize.php:270](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L270)
+- [includes/class-sanitize.php:302](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L302)
 ```php
 \apply_filters( 'activitypub_remove_html_attributes', $remove_attrs )
 ```

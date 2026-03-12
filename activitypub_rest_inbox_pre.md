@@ -1,23 +1,29 @@
 
-Fires before the ActivityPub inbox is created and sent to the client.
+Action triggered prior to the ActivityPub inbox being created and sent to the client.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires before the ActivityPub inbox is created and sent to the client.
+ * Action triggered prior to the ActivityPub inbox being created and sent to the client.
+ *
+ * @param WP_REST_Request $request 
  */
-function my_activitypub_rest_inbox_pre_callback() {
+function my_activitypub_rest_inbox_pre_callback( WP_REST_Request $request ) {
     // Your code here.
 }
 add_action( 'activitypub_rest_inbox_pre', 'my_activitypub_rest_inbox_pre_callback' );
 ```
 
+## Parameters
+
+- *`WP_REST_Request`* `$request` The request object.
+
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L125)
+- [includes/rest/class-actors-inbox-controller.php:136](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L136)
 ```php
-\do_action( 'activitypub_rest_inbox_pre' )
+\do_action( 'activitypub_rest_inbox_pre', $request )
 ```
 
 

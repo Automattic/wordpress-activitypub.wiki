@@ -35,7 +35,7 @@ add_action( 'activitypub_inbox_shared', 'my_activitypub_inbox_shared_callback', 
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:220](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L220)
+- [includes/rest/class-inbox-controller.php:221](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L221)
 ```php
 \do_action( 'activitypub_inbox_shared', $data, $allowed_recipients, $type, $activity, Inbox::CONTEXT_SHARED_INBOX )
 ```

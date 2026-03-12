@@ -15,7 +15,7 @@ add_action( 'activitypub_rest_followers_pre', 'my_activitypub_rest_followers_pre
 
 ## Files
 
-- [includes/rest/class-followers-controller.php:140](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-followers-controller.php#L140)
+- [includes/rest/class-followers-controller.php:139](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-followers-controller.php#L139)
 ```php
 \do_action( 'activitypub_rest_followers_pre' )
 ```
