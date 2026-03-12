@@ -41,6 +41,7 @@
 - [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
 - [`activitypub_get_image_post`](activitypub_get_image_post) Hook into the image retrieval process. After image retrieval.
 - [`activitypub_get_image_pre`](activitypub_get_image_pre) Hook into the image retrieval process. Before image retrieval.
+- [`activitypub_image_exif`](activitypub_image_exif) Filter the EXIF data for an image attachment.
 - [`activitypub_image_src`](activitypub_image_src) Filter the image source URL.
 - [`activitypub_locale`](activitypub_locale) Filter the locale of the post.
 - [`activitypub_transform_set`](activitypub_transform_set) Filter the value before it is set to the Activity-Object `$activity_object`.
