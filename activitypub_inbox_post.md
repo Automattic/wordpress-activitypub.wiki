@@ -29,7 +29,7 @@ add_action( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback', 10, 
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:205](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L205)
+- [includes/rest/class-actors-inbox-controller.php:229](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L229)
 ```php
 \do_action_deprecated(
 			'activitypub_inbox_post',

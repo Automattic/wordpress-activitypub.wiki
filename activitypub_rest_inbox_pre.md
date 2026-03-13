@@ -21,7 +21,7 @@ add_action( 'activitypub_rest_inbox_pre', 'my_activitypub_rest_inbox_pre_callbac
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:136](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L136)
+- [includes/rest/class-actors-inbox-controller.php:159](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L159)
 ```php
 \do_action( 'activitypub_rest_inbox_pre', $request )
 ```
