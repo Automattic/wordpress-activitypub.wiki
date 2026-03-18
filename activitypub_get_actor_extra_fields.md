@@ -31,7 +31,7 @@ add_filter( 'activitypub_get_actor_extra_fields', 'my_activitypub_get_actor_extr
 
 ## Files
 
-- [includes/collection/class-extra-fields.php:65](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L65)
+- [includes/collection/class-extra-fields.php:66](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L66)
 ```php
 apply_filters( 'activitypub_get_actor_extra_fields', $fields, $user_id )
 ```

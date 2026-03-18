@@ -30,7 +30,7 @@ add_filter( 'activitypub_max_image_attachments', 'my_activitypub_max_image_attac
 \apply_filters( 'activitypub_max_image_attachments', $max_media )
 ```
 
-- [includes/transformer/class-comment.php:378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L378)
+- [includes/transformer/class-comment.php:379](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L379)
 ```php
 \apply_filters( 'activitypub_max_image_attachments', $max_media, $this->item )
 ```

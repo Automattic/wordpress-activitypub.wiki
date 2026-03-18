@@ -311,8 +311,7 @@
 
 ## class-sanitize.php
 
-- [`activitypub_allowed_html`](activitypub_allowed_html) Filter the final allowed HTML for ActivityPub content.
-- [`activitypub_remove_html_attributes`](activitypub_remove_html_attributes) Filter the global attributes to remove from all elements.
+- [`activitypub_allowed_html`](activitypub_allowed_html) Filters the allowed HTML for ActivityPub content.
 
 ## class-scheduler.php
 

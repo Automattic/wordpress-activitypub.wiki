@@ -1,11 +1,19 @@
 
-Filter the final allowed HTML for ActivityPub content.
+Filters the allowed HTML for ActivityPub content.
+
+The default allowlist is based on FEP-b2b8 (Long-form Text),
+extended with common WordPress content elements like figures,
+tables, definition lists, and horizontal rules.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filter the final allowed HTML for ActivityPub content.
+ * Filters the allowed HTML for ActivityPub content.
+ * 
+ * The default allowlist is based on FEP-b2b8 (Long-form Text),
+ * extended with common WordPress content elements like figures,
+ * tables, definition lists, and horizontal rules.
  *
  * @param array $allowed_html 
  * @return array The filtered value.
@@ -23,9 +31,9 @@ add_filter( 'activitypub_allowed_html', 'my_activitypub_allowed_html_callback' )
 
 ## Files
 
-- [includes/class-sanitize.php:321](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L321)
+- [includes/class-sanitize.php:342](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L342)
 ```php
-\apply_filters( 'activitypub_allowed_html', $allowed_html )
+\apply_filters( 'activitypub_allowed_html', self::get_allowed_html() )
 ```
 
 
