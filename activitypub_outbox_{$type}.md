@@ -43,7 +43,7 @@ add_filter( 'activitypub_outbox_*', 'my_activitypub_outbox_{$type}_callback' );
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:436](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L436)
+- [includes/rest/class-outbox-controller.php:446](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L446)
 ```php
 \apply_filters( 'activitypub_outbox_' . $type, $data, $user_id, $visibility )
 ```
