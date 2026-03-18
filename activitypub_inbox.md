@@ -44,7 +44,7 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity, Inbox::CONTEXT_INBOX )
 ```
 
-- [local/class-cli.php:235](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L235)
+- [local/class-cli.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L237)
 ```php
 \do_action( 'activitypub_inbox', $activity_data, $user_ids, $type, $activity, Inbox::CONTEXT_INBOX )
 ```

@@ -35,7 +35,7 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 
 ## Files
 
-- [includes/class-scheduler.php:368](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L368)
+- [includes/class-scheduler.php:443](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L443)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
 ```
@@ -50,7 +50,7 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
 ```
 
-- [local/class-cli.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L237)
+- [local/class-cli.php:239](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L239)
 ```php
 \do_action( 'activitypub_handled_inbox', $activity_data, $user_ids, $type, $activity, $post_id, Inbox::CONTEXT_INBOX )
 ```

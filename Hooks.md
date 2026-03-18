@@ -217,6 +217,10 @@
 
 - [`activitypub_litespeed_cache_htaccess_file`](activitypub_litespeed_cache_htaccess_file) Filter the htaccess file path.
 
+## class-mailer.php
+
+- [`activitypub_email_template`](activitypub_email_template) Filter the email template file path.
+
 ## class-mastodon.php
 
 - [`activitypub_import_mastodon_post_data`](activitypub_import_mastodon_post_data) Filter the post data before inserting it into the database.
@@ -331,6 +335,12 @@
 
 - [`activitypub_admin_settings_tabs`](activitypub_admin_settings_tabs) Filters the tabs displayed in the ActivityPub settings.
 
+## class-statistics.php
+
+- [`activitypub_annual_stats_compiled`](activitypub_annual_stats_compiled) Fires after annual statistics have been compiled for all users.
+- [`activitypub_monthly_stats_collected`](activitypub_monthly_stats_collected) Fires after monthly statistics have been collected for all users.
+- [`activitypub_stats_comment_types`](activitypub_stats_comment_types) Filter the comment types tracked in statistics.
+
 ## class-surge.php
 
 - [`activitypub_surge_cache_config_file`](activitypub_surge_cache_config_file) Filter the config file path.
@@ -425,6 +435,10 @@
 ## new-mention.php
 
 - [`activitypub_new_mention_email`](activitypub_new_mention_email) Fires at the bottom of the new mention emails.
+
+## stats-report.php
+
+- [`activitypub_stats_report_email`](activitypub_stats_report_email) Fires at the bottom of the stats report email.
 
 ## tombstone-json.php
 
