@@ -60,7 +60,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 \apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```
 
-- [includes/class-emoji.php:231](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L231)
+- [includes/class-emoji.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L237)
 ```php
 \apply_filters(
 				'activitypub_remote_media_url',
