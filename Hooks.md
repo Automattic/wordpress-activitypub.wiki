@@ -1,9 +1,4 @@
 
-## activitypub-json.php
-
-- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
-- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
-
 ## atproto-did-for-bridgy-fed.php
 
 - [`atproto_did`](atproto_did) Filters the ATproto DID served at /.well-known/atproto-did.
@@ -14,7 +9,7 @@
 
 ## class-activity-object.php
 
-- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
+- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
 
 ## class-actors-controller.php
 
@@ -35,6 +30,7 @@
 ## class-announce.php
 
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an ActivityPub Announce activity has been handled.
+- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 - [`activitypub_outbox_announce_sent`](activitypub_outbox_announce_sent) Fires after an outgoing Announce activity has been processed.
 
 ## class-attachments.php
@@ -63,8 +59,13 @@
 - [`activitypub_blocked_actors_row_actions`](activitypub_blocked_actors_row_actions) Filters the array of row action links on the Blocked Actors list table.
 - [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when a domain or keyword is unblocked.
 
+## class-blocks.php
+
+- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote media URL for caching.
+
 ## class-blog.php
 
+- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
 ## class-cache.php
@@ -72,13 +73,6 @@
 - [`activitypub_register_caches`](activitypub_register_caches) Fires after all built-in cache handlers are registered.
 - [`activitypub_remote_cache_enabled`](activitypub_remote_cache_enabled) Filters whether remote media caching is enabled.
 - [~~`activitypub_sideloading_enabled`~~](activitypub_sideloading_enabled) **DEPRECATED** Use `activitypub_remote_cache_enabled` instead
-
-## class-cli.php
-
-- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after any ActivityPub Inbox activity has been handled, regardless of activity type.
-- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
-- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 
 ## class-client.php
 
@@ -198,6 +192,7 @@
 
 - [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
 - [`activitypub_inbox_shared_{$type}`](activitypub_inbox_shared_{$type}) ActivityPub shared inbox action for specific activity types.
+- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 - [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
 - [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
 - [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
@@ -305,10 +300,6 @@
 
 - [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
 
-## class-remote-actors.php
-
-- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote video URL for caching.
-
 ## class-remote-posts.php
 
 - [`activitypub_preserve_ap_post`](activitypub_preserve_ap_post) Filter whether to preserve a specific ap_post from being purged.
@@ -325,6 +316,8 @@
 ## class-scheduler.php
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after any ActivityPub Inbox activity has been handled, regardless of activity type.
+- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_register_schedulers`](activitypub_register_schedulers) Register additional schedulers.
 - [`activitypub_scheduler_async_batch_pause`](activitypub_scheduler_async_batch_pause) Filters the pause between async batches (in seconds).
 - [`activitypub_update_remote_actors_number`](activitypub_update_remote_actors_number) Filter the number of remote Actors to update.
@@ -363,10 +356,6 @@
 
 - [`activitypub_handled_update`](activitypub_handled_update) Fires after an ActivityPub Update activity has been handled.
 - [`activitypub_outbox_updated_post`](activitypub_outbox_updated_post) Fires after a post has been updated from an outgoing Update activity.
-
-## class-user.php
-
-- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 
 ## class-webfinger-controller.php
 
@@ -449,6 +438,11 @@
 ## stats-report.php
 
 - [`activitypub_stats_report_email`](activitypub_stats_report_email) Fires at the bottom of the stats report email.
+
+## tombstone-json.php
+
+- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
+- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
 
 ## trait-actor-list-table.php
 
