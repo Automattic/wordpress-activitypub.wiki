@@ -7,13 +7,13 @@ Fires after an ActivityPub Inbox activity has been handled.
 /**
  * Fires after an ActivityPub Inbox activity has been handled.
  *
- * @param array                          $data 
- * @param array                          $user_ids 
- * @param Activitypub\Activity|\WP_Error $activity 
- * @param WP_Error|int                   $result 
- * @param Inbox::CONTEXT_INBOX           $ 
+ * @param array                                      $data 
+ * @param array                                      $user_ids 
+ * @param Activitypub\Activity|\WP_Error             $activity 
+ * @param WP_Error|int                               $result 
+ * @param $string_context_the_context_of_the_request $ 
  */
-function my_activitypub_handled_inbox_{$type}_callback( array $data = null, array $user_ids = null, Activitypub\Activity|\WP_Error $activity = null, WP_Error|int $result = null, Inbox::CONTEXT_INBOX = null ) {
+function my_activitypub_handled_inbox_{$type}_callback( array $data = null, array $user_ids = null, Activitypub\Activity|\WP_Error $activity = null, WP_Error|int $result = null, $string_context_the_context_of_the_request = null ) {
     // Your code here.
 }
 add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}_callback' );
@@ -25,14 +25,9 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 - *`array`* `$user_ids` The user IDs.
 - *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
 - *`WP_Error|int`* `$result` The ID of the inbox item that was created, or WP_Error if failed.
-- `Inbox::CONTEXT_INBOX` Other variable names: `$string_context_the_context_of_the_request`, `$context`, `Inbox::CONTEXT_SHARED_INBOX`
+- `$string_context_the_context_of_the_request` Other variable names: `$context`, `Inbox::CONTEXT_SHARED_INBOX`, `Inbox::CONTEXT_INBOX`
 
 ## Files
-
-- [local/class-cli.php:240](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L240)
-```php
-\do_action( 'activitypub_handled_inbox_' . $type, $activity_data, $user_ids, $activity, $post_id, Inbox::CONTEXT_INBOX )
-```
 
 - [includes/class-scheduler.php:454](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L454)
 ```php
@@ -47,6 +42,11 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 - [includes/rest/class-actors-inbox-controller.php:413](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L413)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
+```
+
+- [local/class-cli.php:240](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L240)
+```php
+\do_action( 'activitypub_handled_inbox_' . $type, $activity_data, $user_ids, $activity, $post_id, Inbox::CONTEXT_INBOX )
 ```
 
 
