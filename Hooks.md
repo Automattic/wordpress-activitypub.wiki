@@ -248,6 +248,7 @@
 
 - [`activitypub_enable_primary_domain_moves`](activitypub_enable_primary_domain_moves) Filter to enable automatically moving Fediverse accounts when the domain changes.
 - [`activitypub_handled_move`](activitypub_handled_move) Fires after an ActivityPub Move activity has been handled.
+- [`activitypub_move_failed`](activitypub_move_failed) Fires when an actor move fails during domain change.
 
 ## class-nodeinfo-controller.php
 
