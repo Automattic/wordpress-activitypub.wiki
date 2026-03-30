@@ -7,9 +7,9 @@ Fires before an ActivityPub object is generated and sent to the client.
 /**
  * Fires before an ActivityPub object is generated and sent to the client.
  *
- * @param object $object 
+ * @param Activitypub\Activitypub\Activity\Base_Object $object 
  */
-function my_activitypub_json_pre_callback( object $object ) {
+function my_activitypub_json_pre_callback( Activitypub\Activitypub\Activity\Base_Object $object ) {
     // Your code here.
 }
 add_action( 'activitypub_json_pre', 'my_activitypub_json_pre_callback' );
@@ -17,16 +17,16 @@ add_action( 'activitypub_json_pre', 'my_activitypub_json_pre_callback' );
 
 ## Parameters
 
-- *`object`* `$object` The ActivityPub object.
+- *`Activitypub\Activitypub\Activity\Base_Object`* `$object` The ActivityPub object.
 
 ## Files
 
-- [templates/tombstone-json.php:41](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/tombstone-json.php#L41)
+- [templates/activitypub-json.php:15](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/activitypub-json.php#L15)
 ```php
 \do_action( 'activitypub_json_pre', $object )
 ```
 
-- [templates/activitypub-json.php:15](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/activitypub-json.php#L15)
+- [templates/tombstone-json.php:41](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/tombstone-json.php#L41)
 ```php
 \do_action( 'activitypub_json_pre', $object )
 ```
