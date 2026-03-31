@@ -29,7 +29,7 @@ add_filter( 'activitypub_rest_outbox_query', 'my_activitypub_rest_outbox_query_c
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:201](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L201)
+- [includes/rest/class-outbox-controller.php:209](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L209)
 ```php
 \apply_filters( 'activitypub_rest_outbox_query', $args, $request )
 ```

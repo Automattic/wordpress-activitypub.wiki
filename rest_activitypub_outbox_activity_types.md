@@ -4,25 +4,25 @@
 /**
  * Callback function for the 'rest_activitypub_outbox_activity_types' filter.
  *
- * @param array $string_list 
- * @return array The filtered value.
+ * @param mixed $self::ACTIVITY_TYPES 
+ * @return mixed The filtered value.
  */
-function my_rest_activitypub_outbox_activity_types_callback( array $string_list ) {
+function my_rest_activitypub_outbox_activity_types_callback( self::ACTIVITY_TYPES ) {
     // Your code here.
-    return $string_list;
+    return self::ACTIVITY_TYPES;
 }
 add_filter( 'rest_activitypub_outbox_activity_types', 'my_rest_activitypub_outbox_activity_types_callback' );
 ```
 
 ## Parameters
 
-- *`array`* `$string_list`
+- `self::ACTIVITY_TYPES`
 
 ## Files
 
-- [includes/collection/class-outbox.php:437](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L437)
+- [includes/collection/class-outbox.php:445](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L445)
 ```php
-\apply_filters( 'rest_activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
+\apply_filters( 'rest_activitypub_outbox_activity_types', self::ACTIVITY_TYPES )
 ```
 
 

@@ -27,7 +27,7 @@ add_action( 'activitypub_rest_outbox_item_error', 'my_activitypub_rest_outbox_it
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:228](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L228)
+- [includes/rest/class-outbox-controller.php:236](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L236)
 ```php
 \do_action( 'activitypub_rest_outbox_item_error', $outbox_item, $args, $query_result, $request )
 ```

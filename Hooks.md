@@ -38,6 +38,10 @@
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an ActivityPub Announce activity has been handled.
 - [`activitypub_outbox_announce_sent`](activitypub_outbox_announce_sent) Fires after an outgoing Announce activity has been processed.
 
+## class-arrive.php
+
+- [`activitypub_outbox_arrive_sent`](activitypub_outbox_arrive_sent) Fires after an Arrive activity has created a local blog post.
+
 ## class-attachments.php
 
 - [`activitypub_allowed_import_directories`](activitypub_allowed_import_directories) Filters the allowed directories for local file imports.
@@ -263,7 +267,7 @@
 
 ## class-outbox-controller.php
 
-- [`activitypub_outbox_activity_types`](activitypub_outbox_activity_types) Filters the list of activity types to include in the outbox.
+- [`activitypub_outbox_activity_types`](activitypub_outbox_activity_types) Filters the activity types included in the outbox collection.
 - [`activitypub_outbox_{$type}`](activitypub_outbox_{$type}) Filters the activity to add to outbox.
 - [`activitypub_rest_outbox_array`](activitypub_rest_outbox_array) Filter the ActivityPub outbox array.
 - [`activitypub_rest_outbox_item_error`](activitypub_rest_outbox_item_error) Action triggered when an outbox item is not a WP_Post.

@@ -1,11 +1,11 @@
 
-Filters the list of activity types to include in the outbox.
+Filters the activity types included in the outbox collection.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filters the list of activity types to include in the outbox.
+ * Filters the activity types included in the outbox collection.
  *
  * @param Activitypub\string[] $activity_types 
  * @return Activitypub\string[] The filtered value.
@@ -19,13 +19,13 @@ add_filter( 'activitypub_outbox_activity_types', 'my_activitypub_outbox_activity
 
 ## Parameters
 
-- *`Activitypub\string[]`* `$activity_types` The list of activity types.
+- *`Activitypub\string[]`* `$activity_types` The activity types.
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:155](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L155)
+- [includes/rest/class-outbox-controller.php:163](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L163)
 ```php
-\apply_filters( 'activitypub_outbox_activity_types', array( 'Announce', 'Create', 'Like', 'Update' ) )
+\apply_filters( 'activitypub_outbox_activity_types', self::PUBLIC_ACTIVITY_TYPES )
 ```
 
 
