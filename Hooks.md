@@ -30,6 +30,7 @@
 
 ## class-actors.php
 
+- [`activitypub_pre_get_by_id`](activitypub_pre_get_by_id) Filter the actor before resolving by ID.
 - [`activitypub_pre_get_by_username`](activitypub_pre_get_by_username) Filter the username before we do anything else.
 
 ## class-announce.php
