@@ -33,7 +33,7 @@ add_filter( 'activitypub_excluded_comment_types', 'my_activitypub_excluded_comme
 
 ## Files
 
-- [includes/class-comment.php:944](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L944)
+- [includes/class-comment.php:948](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L948)
 ```php
 \apply_filters( 'activitypub_excluded_comment_types', $excluded_types, $post_id )
 ```
