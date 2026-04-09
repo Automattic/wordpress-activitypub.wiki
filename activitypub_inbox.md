@@ -1,19 +1,19 @@
 
-ActivityPub inbox action.
+Fires after an Announce has been received.
 
 ## Auto-generated Example
 
 ```php
 /**
- * ActivityPub inbox action.
+ * Fires after an Announce has been received.
  *
- * @param array                          $data 
- * @param int                            $user_id 
- * @param string                         $type 
- * @param Activitypub\Activity|\WP_Error $activity 
- * @param string                         $context 
+ * @param array                         $object 
+ * @param Activitypub\int[]             $user_ids 
+ * @param string                        $type 
+ * @param Activitypub\Activity\Activity $activity 
+ * @param string                        $context 
  */
-function my_activitypub_inbox_callback( array $data, int $user_id = null, string $type, Activitypub\Activity|\WP_Error $activity, string $context = null ) {
+function my_activitypub_inbox_callback( array $object, Activitypub\int[] $user_ids, string $type, Activitypub\Activity\Activity $activity = null, string $context = null ) {
     // Your code here.
 }
 add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
@@ -21,10 +21,10 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 
 ## Parameters
 
-- *`array`* `$data` The data array.
-- *`int|null`* `$user_id` The user ID.
+- *`array`* `$object` The object.
+- *`Activitypub\int[]`* `$user_ids` The ids of the local blog-users.
 - *`string`* `$type` The type of the activity.
-- *`Activitypub\Activity|\WP_Error`* `$activity` The Activity object.
+- *`Activitypub\Activity\Activity|null`* `$activity` The activity object.
 - *`string`* `$context` The context of the request.
 
 ## Files
@@ -32,11 +32,6 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 - [local/class-cli.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L237)
 ```php
 \do_action( 'activitypub_inbox', $activity_data, $user_ids, $type, $activity, Inbox::CONTEXT_INBOX )
-```
-
-- [includes/handler/class-announce.php:80](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L80)
-```php
-\do_action( 'activitypub_inbox', $object, (array) $user_ids, $type, $activity )
 ```
 
 - [includes/rest/class-inbox-controller.php:191](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L191)
@@ -47,6 +42,11 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 - [includes/rest/class-actors-inbox-controller.php:291](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L291)
 ```php
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity, Inbox::CONTEXT_INBOX )
+```
+
+- [includes/handler/class-announce.php:80](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L80)
+```php
+\do_action( 'activitypub_inbox', $object, (array) $user_ids, $type, $activity )
 ```
 
 
