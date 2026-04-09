@@ -1,18 +1,18 @@
 
-Filter the mentions in the comment.
+Filter the mentions in the post content.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filter the mentions in the comment.
+ * Filter the mentions in the post content.
  *
- * @param array      $mentions 
- * @param string     $content 
- * @param WP_Comment $comment 
+ * @param array                         $mentions 
+ * @param string                        $content 
+ * @param Activitypub\Activity\Activity $item 
  * @return array The filtered mentions.
  */
-function my_activitypub_extract_mentions_callback( array $mentions, string $content, WP_Comment $comment ) {
+function my_activitypub_extract_mentions_callback( array $mentions, string $content, Activitypub\Activity\Activity $item ) {
     // Your code here.
     return $mentions;
 }
@@ -21,15 +21,30 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 
 ## Parameters
 
-- *`array`* `$mentions` The list of mentions.
-- *`string`* `$content` The content of the comment.
-- *`WP_Comment`* `$comment` The comment object.
+- *`array`* `$mentions` The mentions.
+- *`string`* `$content` The post content.
+- *`Activitypub\Activity\Activity`* `$item` The Activity object.
 
 ## Returns
 
 `array` The filtered mentions.
 
 ## Files
+
+- [includes/transformer/class-base.php:394](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L394)
+```php
+apply_filters(
+			'activitypub_extract_mentions',
+			array(),
+			$content,
+			$this->item
+		)
+```
+
+- [includes/transformer/class-comment.php:243](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L243)
+```php
+apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
+```
 
 - [includes/transformer/class-activity-object.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-activity-object.php#L69)
 ```php
@@ -49,21 +64,6 @@ apply_filters(
 			$this->item->post_content . ' ' . $this->item->post_excerpt,
 			$this->item
 		)
-```
-
-- [includes/transformer/class-base.php:394](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L394)
-```php
-apply_filters(
-			'activitypub_extract_mentions',
-			array(),
-			$content,
-			$this->item
-		)
-```
-
-- [includes/transformer/class-comment.php:243](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L243)
-```php
-apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
 ```
 
 
