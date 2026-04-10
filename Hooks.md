@@ -12,10 +12,6 @@
 
 - [`activitypub_handled_accept`](activitypub_handled_accept) Fires after an ActivityPub Accept activity has been handled.
 
-## class-activity-object.php
-
-- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
-
 ## class-actors-controller.php
 
 - [`activitypub_rest_users_pre`](activitypub_rest_users_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
@@ -55,6 +51,8 @@
 ## class-base.php
 
 - [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
+- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
+- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
 - [`activitypub_get_image_post`](activitypub_get_image_post) Hook into the image retrieval process. After image retrieval.
 - [`activitypub_get_image_pre`](activitypub_get_image_pre) Hook into the image retrieval process. Before image retrieval.
 - [`activitypub_image_exif`](activitypub_image_exif) Filter the EXIF data for an image attachment.
@@ -82,7 +80,7 @@
 
 - [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after any ActivityPub Inbox activity has been handled, regardless of activity type.
 - [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
+- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 - [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 
 ## class-client.php
@@ -107,6 +105,8 @@
 - [`activitypub_excluded_comment_types`](activitypub_excluded_comment_types) Filters the comment types excluded from the comment count.
 - [`activitypub_federation_warning`](activitypub_federation_warning) Filters the warning message shown to logged-in users without ActivityPub capability.
 - [`activitypub_hide_comments_for`](activitypub_hide_comments_for) Filters the list of post types to hide comments for.
+- [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
+- [`activitypub_the_content`](activitypub_the_content) Filters the post content after it was transformed for ActivityPub.
 
 ## class-create.php
 
@@ -294,11 +294,8 @@
 - [`activitypub_attachment_ids`](activitypub_attachment_ids) Filter the attachment IDs for a post.
 - [`activitypub_attachments`](activitypub_attachments) Filter the attachments for a post.
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
-- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
-- [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a comment.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
 - [`activitypub_post_location`](activitypub_post_location) Filter the location Place object for a post.
-- [`activitypub_the_content`](activitypub_the_content) Filter the content of the comment.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 
 ## class-query.php
@@ -357,6 +354,10 @@
 - [`activitypub_annual_stats_compiled`](activitypub_annual_stats_compiled) Fires after annual statistics have been compiled for all users.
 - [`activitypub_monthly_stats_collected`](activitypub_monthly_stats_collected) Fires after monthly statistics have been collected for all users.
 - [`activitypub_stats_comment_types`](activitypub_stats_comment_types) Filter the comment types tracked in statistics.
+
+## class-stats-image.php
+
+- [`activitypub_stats_image_url`](activitypub_stats_image_url) This filter is documented in includes/cache/class-stats-image.php
 
 ## class-surge.php
 
