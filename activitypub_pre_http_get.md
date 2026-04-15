@@ -21,7 +21,7 @@ add_action( 'activitypub_pre_http_get', 'my_activitypub_pre_http_get_callback' )
 
 ## Files
 
-- [includes/class-http.php:121](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L121)
+- [includes/class-http.php:122](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L122)
 ```php
 \do_action( 'activitypub_pre_http_get', $url )
 ```
