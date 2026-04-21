@@ -418,6 +418,7 @@
 - [`activitypub_content_visibility`](activitypub_content_visibility) Filters the visibility of a post.
 - [`activitypub_excerpt_more`](activitypub_excerpt_more) Filters the excerpt more value.
 - [`activitypub_is_post_disabled`](activitypub_is_post_disabled) Allow plugins to disable posts for ActivityPub.
+- [`activitypub_is_post_publicly_queryable`](activitypub_is_post_publicly_queryable) Filter whether a post is publicly queryable via ActivityPub.
 - [`activitypub_post_type_description`](activitypub_post_type_description) Allow plugins to get the description of a post type.
 
 ## functions-request.php
