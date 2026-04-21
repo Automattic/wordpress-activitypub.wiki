@@ -31,7 +31,7 @@ add_action( 'activitypub_handled_outbox_', 'my_activitypub_handled_outbox__callb
 
 ## Files
 
-- [includes/class-dispatcher.php:588](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L588)
+- [includes/class-dispatcher.php:559](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L559)
 ```php
 \do_action( 'activitypub_handled_outbox_' . \strtolower( $type ), $data, $user_id, $activity, $outbox_id )
 ```
