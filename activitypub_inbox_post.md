@@ -1,5 +1,5 @@
 > **DEPRECATED**
-> This hook was deprecated in version unreleased.
+> This hook was deprecated in version 8.1.0.
 > Use `activitypub_rest_inbox_post` instead.
 
 
@@ -12,10 +12,10 @@ Action triggered after the ActivityPub inbox has been created and sent to the cl
  * Action triggered after the ActivityPub inbox has been created and sent to the client.
  *
  * @param WP_REST_Request $request 
- * @param string          $unreleased 
+ * @param string          $8_1_0 
  * @param string          $activitypub_rest_inbox_post 
  */
-function my_activitypub_inbox_post_callback( WP_REST_Request $request, string $unreleased, string $activitypub_rest_inbox_post ) {
+function my_activitypub_inbox_post_callback( WP_REST_Request $request, string $8_1_0, string $activitypub_rest_inbox_post ) {
     // Your code here.
 }
 add_action( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback', 10, 3 );
@@ -24,7 +24,7 @@ add_action( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback', 10, 
 ## Parameters
 
 - *`WP_REST_Request`* `$request` The request object.
-- *`string`* `$unreleased`
+- *`string`* `$8_1_0`
 - *`string`* `$activitypub_rest_inbox_post`
 
 ## Files
@@ -34,7 +34,7 @@ add_action( 'activitypub_inbox_post', 'my_activitypub_inbox_post_callback', 10, 
 \do_action_deprecated(
 			'activitypub_inbox_post',
 			array( $request ),
-			'unreleased',
+			'8.1.0',
 			'activitypub_rest_inbox_post'
 		)
 ```
