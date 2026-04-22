@@ -296,6 +296,7 @@
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
 - [`activitypub_post_location`](activitypub_post_location) Filter the location Place object for a post.
+- [`activitypub_post_object_type`](activitypub_post_object_type) Filters the ActivityPub object type for a post.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 
 ## class-query.php

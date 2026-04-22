@@ -37,7 +37,7 @@ add_filter( 'activitypub_object_content_template', 'my_activitypub_object_conten
 
 ## Files
 
-- [includes/transformer/class-post.php:1096](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1096)
+- [includes/transformer/class-post.php:1104](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1104)
 ```php
 apply_filters( 'activitypub_object_content_template', $template, $this->item, $type )
 ```
