@@ -441,6 +441,7 @@
 ## functions.php
 
 - [`activitypub_client_ip`](activitypub_client_ip) Filter the client IP address used for rate limiting.
+- [`activitypub_client_ip_sources`](activitypub_client_ip_sources) Filter the ordered list of $_SERVER keys to consult as a source for the
 - [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
 - [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
 - [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
