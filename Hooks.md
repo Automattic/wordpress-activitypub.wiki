@@ -208,6 +208,8 @@
 
 - [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
 - [`activitypub_inbox_shared_{$type}`](activitypub_inbox_shared_{$type}) ActivityPub shared inbox action for specific activity types.
+- [`activitypub_max_remote_recipient_fetches`](activitypub_max_remote_recipient_fetches) Filters the maximum number of remote recipient URLs that can be
+- [`activitypub_remote_recipient_fetch_cap_reached`](activitypub_remote_recipient_fetch_cap_reached) Fires when an incoming activity hits the remote recipient fetch cap.
 - [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
 - [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
 - [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
