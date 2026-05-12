@@ -438,6 +438,7 @@
 ## functions-user.php
 
 - [`activitypub_is_user_type_disabled`](activitypub_is_user_type_disabled) Allow plugins to disable user types for ActivityPub.
+- [`activitypub_user_can_act_as_blog`](activitypub_user_can_act_as_blog) Filters whether the current user is allowed to act as the blog actor.
 - [`activitypub_user_can_activitypub`](activitypub_user_can_activitypub) Allow plugins to enable/disable users for ActivityPub.
 
 ## functions.php
