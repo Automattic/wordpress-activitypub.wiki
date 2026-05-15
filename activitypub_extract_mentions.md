@@ -31,12 +31,12 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 
 ## Files
 
-- [includes/transformer/class-base.php:394](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L394)
+- [includes/transformer/class-post.php:812](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L812)
 ```php
 apply_filters(
 			'activitypub_extract_mentions',
 			array(),
-			$content,
+			$this->item->post_content . ' ' . $this->item->post_excerpt,
 			$this->item
 		)
 ```
@@ -56,12 +56,12 @@ apply_filters(
 		)
 ```
 
-- [includes/transformer/class-post.php:812](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L812)
+- [includes/transformer/class-base.php:394](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L394)
 ```php
 apply_filters(
 			'activitypub_extract_mentions',
 			array(),
-			$this->item->post_content . ' ' . $this->item->post_excerpt,
+			$content,
 			$this->item
 		)
 ```
