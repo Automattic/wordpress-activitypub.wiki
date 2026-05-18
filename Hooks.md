@@ -367,6 +367,8 @@
 ## class-tombstone.php
 
 - [`activitypub_pre_http_is_tombstone`](activitypub_pre_http_is_tombstone) Fires before checking if the URL is a tombstone.
+- [`activitypub_tombstone_bury_failed`](activitypub_tombstone_bury_failed) Fires when `bury()` fails to write a tombstone row.
+- [`activitypub_tombstone_retention_days`](activitypub_tombstone_retention_days) Filters the retention window for local tombstones, in days.
 
 ## class-undo.php
 

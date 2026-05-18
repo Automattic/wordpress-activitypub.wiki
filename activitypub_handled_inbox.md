@@ -31,7 +31,7 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 
 ## Files
 
-- [includes/class-scheduler.php:440](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L440)
+- [includes/class-scheduler.php:454](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L454)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
 ```

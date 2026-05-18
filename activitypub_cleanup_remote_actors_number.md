@@ -23,7 +23,7 @@ add_filter( 'activitypub_cleanup_remote_actors_number', 'my_activitypub_cleanup_
 
 ## Files
 
-- [includes/class-scheduler.php:310](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L310)
+- [includes/class-scheduler.php:312](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L312)
 ```php
 apply_filters( 'activitypub_cleanup_remote_actors_number', $number )
 ```
