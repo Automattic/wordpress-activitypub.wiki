@@ -34,14 +34,14 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L419)
-```php
-\do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
-```
-
 - [includes/rest/class-inbox-controller.php:282](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L282)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $allowed_recipients, $activity, $result, Inbox::CONTEXT_SHARED_INBOX )
+```
+
+- [includes/rest/class-actors-inbox-controller.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L419)
+```php
+\do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```
 
 - [local/class-cli.php:240](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L240)
