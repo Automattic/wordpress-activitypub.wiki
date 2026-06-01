@@ -15,7 +15,7 @@ add_action( 'activitypub_register_handlers', 'my_activitypub_register_handlers_c
 
 ## Files
 
-- [includes/class-handler.php:44](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-handler.php#L44)
+- [includes/class-handler.php:45](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-handler.php#L45)
 ```php
 do_action( 'activitypub_register_handlers' )
 ```

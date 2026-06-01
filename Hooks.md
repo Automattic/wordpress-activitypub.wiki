@@ -145,6 +145,10 @@
 
 - [`activitypub_transformer`](activitypub_transformer) Filter the transformer for a given object.
 
+## class-feature-request.php
+
+- [`activitypub_handled_feature_request`](activitypub_handled_feature_request) Fires after an ActivityPub FeatureRequest activity has been handled.
+
 ## class-file.php
 
 - [`activitypub_cache_allowed_mime_types`](activitypub_cache_allowed_mime_types) Filters the allowed MIME types for a cache type.
