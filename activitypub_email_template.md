@@ -29,7 +29,7 @@ add_filter( 'activitypub_email_template', 'my_activitypub_email_template_callbac
 
 ## Files
 
-- [includes/class-mailer.php:464](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-mailer.php#L464)
+- [includes/class-mailer.php:476](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-mailer.php#L476)
 ```php
 \apply_filters( 'activitypub_email_template', $template_file, $template, $user_id, $args )
 ```
