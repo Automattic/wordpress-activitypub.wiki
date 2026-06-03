@@ -15,7 +15,7 @@ add_action( 'activitypub_register_schedulers', 'my_activitypub_register_schedule
 
 ## Files
 
-- [includes/class-scheduler.php:113](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L113)
+- [includes/class-scheduler.php:120](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L120)
 ```php
 \do_action( 'activitypub_register_schedulers' )
 ```
