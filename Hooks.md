@@ -67,6 +67,10 @@
 
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
+## class-blurhash.php
+
+- [`activitypub_blurhash_encode_failed`](activitypub_blurhash_encode_failed) Fires when the cron-deferred encoder fails to produce a
+
 ## class-cache.php
 
 - [`activitypub_register_caches`](activitypub_register_caches) Fires after all built-in cache handlers are registered.
