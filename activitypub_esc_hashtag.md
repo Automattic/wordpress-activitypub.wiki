@@ -25,7 +25,7 @@ add_filter( 'activitypub_esc_hashtag', 'my_activitypub_esc_hashtag_callback', 10
 
 ## Files
 
-- [includes/functions.php:258](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L258)
+- [includes/functions.php:243](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L243)
 ```php
 apply_filters( 'activitypub_esc_hashtag', $hashtag, $input )
 ```

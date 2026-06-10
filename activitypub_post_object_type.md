@@ -39,7 +39,7 @@ add_filter( 'activitypub_post_object_type', 'my_activitypub_post_object_type_cal
 
 ## Files
 
-- [includes/transformer/class-post.php:513](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L513)
+- [includes/transformer/class-post.php:512](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L512)
 ```php
 \apply_filters( 'activitypub_post_object_type', $object_type, $this->item )
 ```

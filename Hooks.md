@@ -177,7 +177,6 @@
 
 ## class-following-controller.php
 
-- [~~`activitypub_rest_following`~~](activitypub_rest_following) **DEPRECATED** Please migrate your Followings to the new internal Following structure.
 - [`activitypub_rest_following_pre`](activitypub_rest_following_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
 
 ## class-following.php

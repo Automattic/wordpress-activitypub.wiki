@@ -23,7 +23,7 @@ add_filter( 'activitypub_client_ip', 'my_activitypub_client_ip_callback' );
 
 ## Files
 
-- [includes/functions.php:424](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L424)
+- [includes/functions.php:409](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L409)
 ```php
 \apply_filters( 'activitypub_client_ip', $ip )
 ```

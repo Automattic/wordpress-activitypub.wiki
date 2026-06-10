@@ -35,7 +35,7 @@ add_filter( 'pre_get_remote_metadata_by_actor', 'my_pre_get_remote_metadata_by_a
 
 ## Files
 
-- [includes/functions-request.php:109](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L109)
+- [includes/functions-request.php:93](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L93)
 ```php
 apply_filters( 'pre_get_remote_metadata_by_actor', false, $actor )
 ```
