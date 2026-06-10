@@ -46,22 +46,22 @@ apply_filters(
 		)
 ```
 
-- [includes/transformer/class-base.php:392](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L392)
-```php
-apply_filters(
-			'activitypub_extract_mentions',
-			array(),
-			$content,
-			$this->item
-		)
-```
-
 - [includes/transformer/class-activity-object.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-activity-object.php#L69)
 ```php
 apply_filters(
 			'activitypub_extract_mentions',
 			array(),
 			$this->item->get_content() . ' ' . $this->item->get_summary(),
+			$this->item
+		)
+```
+
+- [includes/transformer/class-base.php:392](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L392)
+```php
+apply_filters(
+			'activitypub_extract_mentions',
+			array(),
+			$content,
 			$this->item
 		)
 ```
