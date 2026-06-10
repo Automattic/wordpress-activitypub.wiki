@@ -23,11 +23,16 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 ## Parameters
 
 - *`string`* `$url` The remote image URL.
-- *`string`* `$string_context_the_context` Other variable names: `$emoji`, `$avatar`, `$media`, `$audio`, `$video`
+- *`string`* `$string_context_the_context` Other variable names: `$avatar`, `$emoji`, `$media`, `$audio`, `$video`
 - *`int|null`* `$entity_id` The entity ID.
 - *`array`* `$options` Additional options.
 
 ## Files
+
+- [includes/collection/class-remote-actors.php:859](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L859)
+```php
+\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
+```
 
 - [includes/class-emoji.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L237)
 ```php
@@ -38,11 +43,6 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 				null,
 				array( 'updated' => $tag['updated'] ?? null )
 			)
-```
-
-- [includes/collection/class-remote-actors.php:859](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L859)
-```php
-\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```
 
 - [includes/class-blocks.php:526](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L526)

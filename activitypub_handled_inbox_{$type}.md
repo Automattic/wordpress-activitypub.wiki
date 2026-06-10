@@ -29,7 +29,7 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 
 ## Files
 
-- [includes/class-scheduler.php:465](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L465)
+- [includes/rest/class-actors-inbox-controller.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L419)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```
@@ -39,7 +39,7 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $allowed_recipients, $activity, $result, Inbox::CONTEXT_SHARED_INBOX )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L419)
+- [includes/class-scheduler.php:465](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L465)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```
