@@ -41,6 +41,12 @@
 - [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 - [`activitypub_outbox_announce_sent`](activitypub_outbox_announce_sent) Fires after an outgoing Announce activity has been processed.
 
+## class-app.php
+
+- [`activitypub_app_boot_dependencies`](activitypub_app_boot_dependencies) Filters the ActivityPub app loader module dependencies.
+- [`activitypub_app_prerequisite_dependencies`](activitypub_app_prerequisite_dependencies) Filters the ActivityPub app prerequisite script dependencies.
+- [`activitypub_app_routes`](activitypub_app_routes) Filters the ActivityPub app route registry.
+
 ## class-arrive.php
 
 - [`activitypub_outbox_arrive_sent`](activitypub_outbox_arrive_sent) Fires after an Arrive activity has created a local blog post.
