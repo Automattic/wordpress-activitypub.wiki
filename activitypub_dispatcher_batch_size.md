@@ -25,7 +25,7 @@ add_filter( 'activitypub_dispatcher_batch_size', 'my_activitypub_dispatcher_batc
 
 - [includes/class-dispatcher.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L60)
 ```php
-apply_filters( 'activitypub_dispatcher_batch_size', ACTIVITYPUB_OUTBOX_PROCESSING_BATCH_SIZE )
+\apply_filters( 'activitypub_dispatcher_batch_size', ACTIVITYPUB_OUTBOX_PROCESSING_BATCH_SIZE )
 ```
 
 

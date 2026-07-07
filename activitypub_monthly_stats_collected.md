@@ -23,7 +23,7 @@ add_action( 'activitypub_monthly_stats_collected', 'my_activitypub_monthly_stats
 
 ## Files
 
-- [includes/scheduler/class-statistics.php:58](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-statistics.php#L58)
+- [includes/scheduler/class-statistics.php:59](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-statistics.php#L59)
 ```php
 \do_action( 'activitypub_monthly_stats_collected', $year, $month )
 ```

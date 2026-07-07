@@ -31,7 +31,7 @@ add_filter( 'activitypub_send_activity_to_followers', 'my_activitypub_send_activ
 
 - [includes/class-dispatcher.php:502](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L502)
 ```php
-apply_filters( 'activitypub_send_activity_to_followers', $send, $activity, $outbox_item->post_author, $outbox_item )
+\apply_filters( 'activitypub_send_activity_to_followers', $send, $activity, $outbox_item->post_author, $outbox_item )
 ```
 
 

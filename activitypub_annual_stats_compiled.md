@@ -21,7 +21,7 @@ add_action( 'activitypub_annual_stats_compiled', 'my_activitypub_annual_stats_co
 
 ## Files
 
-- [includes/scheduler/class-statistics.php:91](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-statistics.php#L91)
+- [includes/scheduler/class-statistics.php:92](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-statistics.php#L92)
 ```php
 \do_action( 'activitypub_annual_stats_compiled', $year )
 ```

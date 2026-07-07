@@ -25,7 +25,7 @@ add_filter( 'activitypub_use_authorized_fetch', 'my_activitypub_use_authorized_f
 
 - [includes/functions-request.php:53](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L53)
 ```php
-apply_filters( 'activitypub_use_authorized_fetch', $use )
+\apply_filters( 'activitypub_use_authorized_fetch', $use )
 ```
 
 

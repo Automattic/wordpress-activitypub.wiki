@@ -25,7 +25,7 @@ add_filter( 'activitypub_get_upload_baseurl', 'my_activitypub_get_upload_baseurl
 
 - [includes/functions-url.php:105](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-url.php#L105)
 ```php
-apply_filters( 'activitypub_get_upload_baseurl', $upload_dir['baseurl'] )
+\apply_filters( 'activitypub_get_upload_baseurl', $upload_dir['baseurl'] )
 ```
 
 

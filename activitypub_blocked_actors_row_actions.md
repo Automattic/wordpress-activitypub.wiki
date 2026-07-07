@@ -37,7 +37,7 @@ add_filter( 'activitypub_blocked_actors_row_actions', 'my_activitypub_blocked_ac
 
 - [includes/wp-admin/table/class-blocked-actors.php:369](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/table/class-blocked-actors.php#L369)
 ```php
-apply_filters( 'activitypub_blocked_actors_row_actions', $actions, $item )
+\apply_filters( 'activitypub_blocked_actors_row_actions', $actions, $item )
 ```
 
 

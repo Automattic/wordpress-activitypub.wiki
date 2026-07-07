@@ -25,7 +25,7 @@ add_filter( 'activitypub_dispatcher_retry_error_codes', 'my_activitypub_dispatch
 
 - [includes/class-dispatcher.php:108](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L108)
 ```php
-apply_filters( 'activitypub_dispatcher_retry_error_codes', ACTIVITYPUB_RETRY_ERROR_CODES )
+\apply_filters( 'activitypub_dispatcher_retry_error_codes', ACTIVITYPUB_RETRY_ERROR_CODES )
 ```
 
 

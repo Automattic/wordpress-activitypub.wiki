@@ -25,7 +25,7 @@ add_filter( 'activitypub_dispatcher_retry_max_attempts', 'my_activitypub_dispatc
 
 - [includes/class-dispatcher.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L74)
 ```php
-apply_filters( 'activitypub_dispatcher_retry_max_attempts', 3 )
+\apply_filters( 'activitypub_dispatcher_retry_max_attempts', 3 )
 ```
 
 

@@ -27,7 +27,7 @@ add_filter( 'activitypub_scheduler_async_batch_pause', 'my_activitypub_scheduler
 
 - [includes/class-scheduler.php:71](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L71)
 ```php
-apply_filters( 'activitypub_scheduler_async_batch_pause', 30, $hook )
+\apply_filters( 'activitypub_scheduler_async_batch_pause', 30, $hook )
 ```
 
 

@@ -17,7 +17,7 @@ add_action( 'activitypub_register_outbox_handlers', 'my_activitypub_register_out
 
 - [includes/class-handler.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-handler.php#L69)
 ```php
-do_action( 'activitypub_register_outbox_handlers' )
+\do_action( 'activitypub_register_outbox_handlers' )
 ```
 
 

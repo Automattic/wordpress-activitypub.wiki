@@ -25,7 +25,7 @@ add_action( 'activitypub_registered_comment_type', 'my_activitypub_registered_co
 
 - [includes/functions-comment.php:172](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-comment.php#L172)
 ```php
-do_action( 'activitypub_registered_comment_type', $comment_type, $args )
+\do_action( 'activitypub_registered_comment_type', $comment_type, $args )
 ```
 
 

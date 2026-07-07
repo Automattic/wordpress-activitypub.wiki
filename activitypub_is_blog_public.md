@@ -25,7 +25,7 @@ add_filter( 'activitypub_is_blog_public', 'my_activitypub_is_blog_public_callbac
 
 - [includes/functions.php:116](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L116)
 ```php
-apply_filters( 'activitypub_is_blog_public', \get_option( 'blog_public', 1 ) )
+\apply_filters( 'activitypub_is_blog_public', \get_option( 'blog_public', 1 ) )
 ```
 
 

@@ -27,7 +27,7 @@ add_filter( 'activitypub_user_can_activitypub', 'my_activitypub_user_can_activit
 
 - [includes/functions-user.php:124](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-user.php#L124)
 ```php
-apply_filters( 'activitypub_user_can_activitypub', $enabled, $user_id )
+\apply_filters( 'activitypub_user_can_activitypub', $enabled, $user_id )
 ```
 
 
