@@ -21,7 +21,7 @@ add_action( 'activitypub_construct_model_actor', 'my_activitypub_construct_model
 
 ## Files
 
-- [includes/model/class-blog.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L60)
+- [includes/model/class-blog.php:61](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L61)
 ```php
 \do_action( 'activitypub_construct_model_actor', $this )
 ```

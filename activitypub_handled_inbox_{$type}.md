@@ -29,7 +29,7 @@ add_action( 'activitypub_handled_inbox_*', 'my_activitypub_handled_inbox_{$type}
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:419](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L419)
+- [includes/rest/class-actors-inbox-controller.php:460](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L460)
 ```php
 \do_action( 'activitypub_handled_inbox_' . $type, $data, $user_ids, $activity, $inbox_item->ID, $context )
 ```

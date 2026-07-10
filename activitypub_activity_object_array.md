@@ -11,7 +11,7 @@ Filter the array of the ActivityPub object.
  * @param string                     $class 
  * @param string                     $id 
  * @param Activitypub\Generic_Object $object 
- * @return array The filtered array of the ActivityPub object.
+ * @return array The filtered value.
  */
 function my_activitypub_activity_object_array_callback( array $array, string $class, string $id, Activitypub\Generic_Object $object ) {
     // Your code here.
@@ -27,11 +27,12 @@ add_filter( 'activitypub_activity_object_array', 'my_activitypub_activity_object
 - *`string`* `$id` The ID of the ActivityPub object.
 - *`Activitypub\Generic_Object`* `$object` The ActivityPub object.
 
-## Returns
-
-`array` The filtered array of the ActivityPub object.
-
 ## Files
+
+- [includes/rest/class-application-controller.php:126](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-application-controller.php#L126)
+```php
+\apply_filters( 'activitypub_activity_object_array', $json, $class, $id, $object )
+```
 
 - [includes/activity/class-generic-object.php:295](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/activity/class-generic-object.php#L295)
 ```php

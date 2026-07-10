@@ -27,17 +27,17 @@ add_filter( 'activitypub_stats_image_url', 'my_activitypub_stats_image_url_callb
 
 ## Files
 
-- [includes/cache/class-stats-image.php:114](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-stats-image.php#L114)
+- [includes/cache/class-stats-image.php:113](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-stats-image.php#L113)
 ```php
 \apply_filters( 'activitypub_stats_image_url', $url, $user_id, $year )
 ```
 
-- [includes/cache/class-stats-image.php:128](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-stats-image.php#L128)
+- [includes/cache/class-stats-image.php:127](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-stats-image.php#L127)
 ```php
 \apply_filters( 'activitypub_stats_image_url', $url, $user_id, $year )
 ```
 
-- [includes/cache/class-stats-image.php:141](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-stats-image.php#L141)
+- [includes/cache/class-stats-image.php:140](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-stats-image.php#L140)
 ```php
 \apply_filters( 'activitypub_stats_image_url', $url, $user_id, $year )
 ```

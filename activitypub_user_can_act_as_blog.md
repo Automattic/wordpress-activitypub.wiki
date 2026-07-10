@@ -39,7 +39,7 @@ add_filter( 'activitypub_user_can_act_as_blog', 'my_activitypub_user_can_act_as_
 
 ## Files
 
-- [includes/functions-user.php:155](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-user.php#L155)
+- [includes/functions-user.php:151](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-user.php#L151)
 ```php
 \apply_filters( 'activitypub_user_can_act_as_blog', \current_user_can( 'manage_options' ) )
 ```

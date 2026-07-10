@@ -27,7 +27,7 @@ add_action( 'activitypub_inbox_*', 'my_activitypub_inbox_{$type}_callback' );
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:306](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L306)
+- [includes/rest/class-actors-inbox-controller.php:347](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L347)
 ```php
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity, Inbox::CONTEXT_INBOX )
 ```

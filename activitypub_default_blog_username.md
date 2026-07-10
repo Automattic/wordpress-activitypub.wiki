@@ -31,7 +31,7 @@ add_filter( 'activitypub_default_blog_username', 'my_activitypub_default_blog_us
 
 ## Files
 
-- [includes/model/class-blog.php:194](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L194)
+- [includes/model/class-blog.php:195](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L195)
 ```php
 \apply_filters( 'activitypub_default_blog_username', $host )
 ```

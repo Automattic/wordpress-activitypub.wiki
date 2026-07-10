@@ -33,7 +33,7 @@ add_filter( 'activitypub_pre_get_by_id', 'my_activitypub_pre_get_by_id_callback'
 
 ## Files
 
-- [includes/collection/class-actors.php:66](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-actors.php#L66)
+- [includes/collection/class-actors.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-actors.php#L69)
 ```php
 \apply_filters( 'activitypub_pre_get_by_id', null, $user_id )
 ```

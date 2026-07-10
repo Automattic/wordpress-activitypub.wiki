@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_follow', 'my_activitypub_handled_follow_callbac
 
 ## Files
 
-- [includes/handler/class-follow.php:83](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L83)
+- [includes/handler/class-follow.php:84](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L84)
 ```php
 \do_action( 'activitypub_handled_follow', $activity, (array) $user_ids, $success, $remote_actor )
 ```

@@ -11,7 +11,7 @@ Fires before an HTTP POST request is made.
  * @param string $body 
  * @param int    $user_id 
  */
-function my_activitypub_pre_http_post_callback( string $url, string $body, int $user_id ) {
+function my_activitypub_pre_http_post_callback( string $url, string $body, int $user_id = null ) {
     // Your code here.
 }
 add_action( 'activitypub_pre_http_post', 'my_activitypub_pre_http_post_callback', 10, 3 );
@@ -21,7 +21,7 @@ add_action( 'activitypub_pre_http_post', 'my_activitypub_pre_http_post_callback'
 
 - *`string`* `$url` The URL endpoint.
 - *`string`* `$body` The POST body.
-- *`int`* `$user_id` The WordPress User ID.
+- *`int|null`* `$user_id` The WordPress User ID, or null when signing with the Application key.
 
 ## Files
 

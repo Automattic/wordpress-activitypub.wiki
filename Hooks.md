@@ -47,6 +47,10 @@
 - [`activitypub_app_prerequisite_dependencies`](activitypub_app_prerequisite_dependencies) Filters the ActivityPub app prerequisite script dependencies.
 - [`activitypub_app_routes`](activitypub_app_routes) Filters the ActivityPub app route registry.
 
+## class-application-controller.php
+
+- [`activitypub_activity_object_array`](activitypub_activity_object_array) Filter the array of the ActivityPub object.
+
 ## class-arrive.php
 
 - [`activitypub_outbox_arrive_sent`](activitypub_outbox_arrive_sent) Fires after an Arrive activity has created a local blog post.
@@ -197,7 +201,6 @@
 
 ## class-generic-object.php
 
-- [`activitypub_activity_object_array`](activitypub_activity_object_array) Filter the array of the ActivityPub object.
 - [`activitypub_json_encode_options`](activitypub_json_encode_options) Options to be passed to json_encode().
 
 ## class-handler.php
