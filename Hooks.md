@@ -438,6 +438,7 @@
 
 ## functions-request.php
 
+- [`activitypub_allow_non_public_host`](activitypub_allow_non_public_host) Filters whether a non-public host may be used.
 - [`activitypub_pre_resolve_public_host`](activitypub_pre_resolve_public_host) Filters the resolved addresses for a hostname before validation.
 - [`activitypub_use_authorized_fetch`](activitypub_use_authorized_fetch) Filters whether to use Authorized-Fetch.
 - [`pre_get_remote_metadata_by_actor`](pre_get_remote_metadata_by_actor) Filters the metadata before it is retrieved from a remote actor.
