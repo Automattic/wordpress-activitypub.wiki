@@ -1,11 +1,17 @@
 
-Filters a remote video URL for caching.
+Filters a remote media URL before use.
+
+Cache handlers hook into this filter to provide lazy caching.
+Returns cached local URL if available, otherwise original URL.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filters a remote video URL for caching.
+ * Filters a remote media URL before use.
+ * 
+ * Cache handlers hook into this filter to provide lazy caching.
+ * Returns cached local URL if available, otherwise original URL.
  *
  * @param string $url 
  * @param string $string_context_the_context 
@@ -22,17 +28,12 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 ## Parameters
 
-- *`string`* `$url` The remote image URL.
-- *`string`* `$string_context_the_context` Other variable names: `$avatar`, `$emoji`, `$media`, `$audio`, `$video`
-- *`int|null`* `$entity_id` The entity ID.
+- *`string`* `$url` The remote avatar URL.
+- *`string`* `$string_context_the_context` Other variable names: `$emoji`, `$media`, `$audio`, `$video`, `$avatar`
+- *`int|null`* `$entity_id` The entity ID (actor post ID, post ID, or null for emoji).
 - *`array`* `$options` Additional options.
 
 ## Files
-
-- [includes/collection/class-remote-actors.php:864](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L864)
-```php
-\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
-```
 
 - [includes/class-emoji.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L237)
 ```php
@@ -69,6 +70,11 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 - [includes/class-blocks.php:654](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L654)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
+```
+
+- [includes/collection/class-remote-actors.php:864](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L864)
+```php
+\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```
 
 
