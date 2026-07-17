@@ -16,6 +16,11 @@
 
 - [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
 
+## class-actor-autocomplete-controller.php
+
+- [`activitypub_actor_autocomplete_min_length`](activitypub_actor_autocomplete_min_length) Filters the minimum number of characters required before actors are searched.
+- [`activitypub_actor_autocomplete_number`](activitypub_actor_autocomplete_number) Filters the maximum number of actors returned by the autocomplete endpoint.
+
 ## class-actors-controller.php
 
 - [`activitypub_rest_users_pre`](activitypub_rest_users_pre) Action triggered prior to the ActivityPub profile being created and sent to the client.
