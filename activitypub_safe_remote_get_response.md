@@ -28,7 +28,7 @@ add_action( 'activitypub_safe_remote_get_response', 'my_activitypub_safe_remote_
 \do_action( 'activitypub_safe_remote_get_response', $response, $url )
 ```
 
-- [includes/class-http.php:215](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L215)
+- [includes/class-http.php:223](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L223)
 ```php
 \do_action( 'activitypub_safe_remote_get_response', $response, $url )
 ```

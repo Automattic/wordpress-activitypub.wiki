@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_accept', 'my_activitypub_handled_accept_callbac
 
 ## Files
 
-- [includes/handler/class-accept.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L74)
+- [includes/handler/class-accept.php:73](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L73)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, $success, $result )
 ```

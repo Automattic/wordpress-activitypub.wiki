@@ -23,7 +23,7 @@ add_filter( 'activitypub_activity_object_types', 'my_activitypub_activity_object
 
 ## Files
 
-- [includes/functions-activity.php:280](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-activity.php#L280)
+- [includes/functions-activity.php:355](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-activity.php#L355)
 ```php
 \apply_filters( 'activitypub_activity_object_types', Base_Object::TYPES )
 ```
