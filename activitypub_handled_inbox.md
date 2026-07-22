@@ -16,9 +16,9 @@ This hook is triggered for all activity types processed by the inbox handler.
  * @param string               $type 
  * @param Activitypub\Activity $activity 
  * @param int                  $result 
- * @param mixed $string_context_the_context_of_the_request 
+ * @param mixed $Inbox::CONTEXT_INBOX 
  */
-function my_activitypub_handled_inbox_callback( array $data, array $user_ids, string $type, Activitypub\Activity $activity, int $result, $string_context_the_context_of_the_request ) {
+function my_activitypub_handled_inbox_callback( array $data, array $user_ids, string $type, Activitypub\Activity $activity, int $result, Inbox::CONTEXT_INBOX ) {
     // Your code here.
 }
 add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback', 10, 6 );
@@ -31,9 +31,14 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 - *`string`* `$type` The type of the activity.
 - *`Activitypub\Activity`* `$activity` The Activity object.
 - *`int`* `$result` The ID of the inbox item that was created, or WP_Error if failed.
-- `$string_context_the_context_of_the_request` Other variable names: `Inbox::CONTEXT_SHARED_INBOX`, `$context`, `Inbox::CONTEXT_INBOX`
+- `Inbox::CONTEXT_INBOX` Other variable names: `$string_context_the_context_of_the_request`, `Inbox::CONTEXT_SHARED_INBOX`, `$context`
 
 ## Files
+
+- [local/class-cli.php:239](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L239)
+```php
+\do_action( 'activitypub_handled_inbox', $activity_data, $user_ids, $type, $activity, $post_id, Inbox::CONTEXT_INBOX )
+```
 
 - [includes/rest/class-inbox-controller.php:271](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L271)
 ```php
@@ -48,11 +53,6 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 - [includes/class-scheduler.php:492](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L492)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
-```
-
-- [local/class-cli.php:239](https://github.com/Automattic/wordpress-activitypub/blob/trunk/local/class-cli.php#L239)
-```php
-\do_action( 'activitypub_handled_inbox', $activity_data, $user_ids, $type, $activity, $post_id, Inbox::CONTEXT_INBOX )
 ```
 
 
