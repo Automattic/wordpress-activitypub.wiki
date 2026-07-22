@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_reject', 'my_activitypub_handled_reject_callbac
 
 ## Files
 
-- [includes/handler/class-reject.php:78](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-reject.php#L78)
+- [includes/handler/class-reject.php:88](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-reject.php#L88)
 ```php
 \do_action( 'activitypub_handled_reject', $reject, (array) $user_ids, $success, $result )
 ```
