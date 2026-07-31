@@ -23,7 +23,7 @@ add_filter( 'activitypub_should_negotiate_content', 'my_activitypub_should_negot
 
 ## Files
 
-- [includes/class-query.php:358](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-query.php#L358)
+- [includes/class-query.php:363](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-query.php#L363)
 ```php
 \apply_filters( 'activitypub_should_negotiate_content', $return )
 ```

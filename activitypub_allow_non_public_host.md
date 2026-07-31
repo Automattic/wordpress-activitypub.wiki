@@ -43,7 +43,7 @@ add_filter( 'activitypub_allow_non_public_host', 'my_activitypub_allow_non_publi
 
 ## Files
 
-- [includes/functions-request.php:153](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L153)
+- [includes/functions-request.php:219](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L219)
 ```php
 \apply_filters( 'activitypub_allow_non_public_host', false, $host )
 ```
