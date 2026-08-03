@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_announce', 'my_activitypub_handled_announce_cal
 
 ## Files
 
-- [includes/handler/class-announce.php:161](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L161)
+- [includes/handler/class-announce.php:179](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L179)
 ```php
 \do_action( 'activitypub_handled_announce', $activity, (array) $user_ids, $success, $result )
 ```

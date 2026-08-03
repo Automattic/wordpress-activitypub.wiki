@@ -55,7 +55,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
 ```
 
-- [includes/collection/class-remote-actors.php:916](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L916)
+- [includes/collection/class-remote-actors.php:917](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L917)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```
