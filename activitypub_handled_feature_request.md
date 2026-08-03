@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_feature_request', 'my_activitypub_handled_featu
 
 ## Files
 
-- [includes/handler/class-feature-request.php:99](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-feature-request.php#L99)
+- [includes/handler/class-feature-request.php:100](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-feature-request.php#L100)
 ```php
 \do_action( 'activitypub_handled_feature_request', $activity, (array) $user_ids, $state, $policy )
 ```
