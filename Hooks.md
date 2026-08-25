@@ -1,4 +1,9 @@
 
+## activitypub-json.php
+
+- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
+- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
+
 ## atproto-did-for-bridgy-fed.php
 
 - [`atproto_did`](atproto_did) Filters the ATproto DID served at /.well-known/atproto-did.
@@ -24,9 +29,12 @@
 
 - [~~`activitypub_inbox_post`~~](activitypub_inbox_post) **DEPRECATED** Use `activitypub_rest_inbox_post` instead
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filter the ActivityPub inbox array.
+- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_post`](activitypub_rest_inbox_post) Action triggered after the ActivityPub inbox has been created and sent to the client.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Action triggered prior to the ActivityPub inbox being created and sent to the client.
 - [`activitypub_rest_inbox_query`](activitypub_rest_inbox_query) Filters WP_Query arguments when querying Inbox items via the REST API.
+- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
+- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-actors.php
 
@@ -43,10 +51,6 @@
 - [`activitypub_app_boot_dependencies`](activitypub_app_boot_dependencies) Filters the ActivityPub app loader module dependencies.
 - [`activitypub_app_prerequisite_dependencies`](activitypub_app_prerequisite_dependencies) Filters the ActivityPub app prerequisite script dependencies.
 - [`activitypub_app_routes`](activitypub_app_routes) Filters the ActivityPub app route registry.
-
-## class-application-controller.php
-
-- [`activitypub_activity_object_array`](activitypub_activity_object_array) Filter the array of the ActivityPub object.
 
 ## class-arrive.php
 
@@ -79,7 +83,7 @@
 
 ## class-blocks.php
 
-- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote media URL for caching.
+- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote media URL before use.
 
 ## class-blog.php
 
@@ -97,9 +101,9 @@
 
 ## class-cli.php
 
-- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after any ActivityPub Inbox activity has been handled, regardless of activity type.
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_inbox`](activitypub_inbox) Fires after an Announce has been received.
+- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 - [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 
 ## class-client.php
@@ -208,6 +212,7 @@
 
 ## class-generic-object.php
 
+- [`activitypub_activity_object_array`](activitypub_activity_object_array) This filter is documented in includes/activity/class-generic-object.php
 - [`activitypub_json_encode_options`](activitypub_json_encode_options) Options to be passed to json_encode().
 
 ## class-handler.php
@@ -231,9 +236,6 @@
 - [`activitypub_inbox_shared_{$type}`](activitypub_inbox_shared_{$type}) ActivityPub shared inbox action for specific activity types.
 - [`activitypub_max_remote_recipient_fetches`](activitypub_max_remote_recipient_fetches) Filters the maximum number of remote recipient URLs that can be
 - [`activitypub_remote_recipient_fetch_cap_reached`](activitypub_remote_recipient_fetch_cap_reached) Fires when an incoming activity hits the remote recipient fetch cap.
-- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
-- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
-- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-interaction-controller.php
 
@@ -490,11 +492,6 @@
 ## stats-report.php
 
 - [`activitypub_stats_report_email`](activitypub_stats_report_email) Fires at the bottom of the stats report email.
-
-## tombstone-json.php
-
-- [`activitypub_json_post`](activitypub_json_post) Fires after an ActivityPub object is generated and sent to the client.
-- [`activitypub_json_pre`](activitypub_json_pre) Fires before an ActivityPub object is generated and sent to the client.
 
 ## trait-actor-list-table.php
 

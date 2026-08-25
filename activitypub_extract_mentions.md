@@ -7,12 +7,12 @@ Filter the mentions in the post content.
 /**
  * Filter the mentions in the post content.
  *
- * @param array      $mentions 
- * @param string     $content 
- * @param WP_Comment $comment 
+ * @param array   $mentions 
+ * @param string  $content 
+ * @param WP_Post $post 
  * @return array The filtered mentions.
  */
-function my_activitypub_extract_mentions_callback( array $mentions, string $content, WP_Comment $comment ) {
+function my_activitypub_extract_mentions_callback( array $mentions, string $content, WP_Post $post ) {
     // Your code here.
     return $mentions;
 }
@@ -21,9 +21,9 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 
 ## Parameters
 
-- *`array`* `$mentions` The list of mentions.
-- *`string`* `$content` The content of the comment.
-- *`WP_Comment`* `$comment` The comment object.
+- *`array`* `$mentions` The mentions.
+- *`string`* `$content` The post content.
+- *`WP_Post`* `$post` The post object.
 
 ## Returns
 
@@ -41,6 +41,11 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 		)
 ```
 
+- [includes/transformer/class-comment.php:243](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L243)
+```php
+\apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
+```
+
 - [includes/transformer/class-base.php:392](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L392)
 ```php
 \apply_filters(
@@ -49,11 +54,6 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 			$content,
 			$this->item
 		)
-```
-
-- [includes/transformer/class-comment.php:243](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L243)
-```php
-\apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
 ```
 
 - [includes/transformer/class-post.php:811](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L811)
