@@ -23,7 +23,7 @@ add_action( 'activitypub_remove_site_block', 'my_activitypub_remove_site_block_c
 
 ## Files
 
-- [includes/class-moderation.php:283](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L283)
+- [includes/class-moderation.php:346](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L346)
 ```php
 \do_action( 'activitypub_remove_site_block', $value, $type )
 ```

@@ -25,7 +25,7 @@ add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_c
 
 ## Files
 
-- [includes/class-moderation.php:166](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L166)
+- [includes/class-moderation.php:229](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L229)
 ```php
 \do_action( 'activitypub_remove_user_block', $value, $type, $user_id )
 ```
