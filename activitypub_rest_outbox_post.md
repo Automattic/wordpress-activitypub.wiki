@@ -21,7 +21,7 @@ add_action( 'activitypub_rest_outbox_post', 'my_activitypub_rest_outbox_post_cal
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:280](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L280)
+- [includes/rest/class-outbox-controller.php:283](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L283)
 ```php
 \do_action( 'activitypub_rest_outbox_post', $request )
 ```

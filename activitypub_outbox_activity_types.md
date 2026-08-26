@@ -23,7 +23,7 @@ add_filter( 'activitypub_outbox_activity_types', 'my_activitypub_outbox_activity
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:163](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L163)
+- [includes/rest/class-outbox-controller.php:165](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L165)
 ```php
 \apply_filters( 'activitypub_outbox_activity_types', self::PUBLIC_ACTIVITY_TYPES )
 ```

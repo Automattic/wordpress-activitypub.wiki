@@ -31,7 +31,7 @@ add_filter( 'activitypub_oauth_check_permission', 'my_activitypub_oauth_check_pe
 
 ## Files
 
-- [includes/oauth/class-server.php:272](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/oauth/class-server.php#L272)
+- [includes/oauth/class-server.php:290](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/oauth/class-server.php#L290)
 ```php
 \apply_filters( 'activitypub_oauth_check_permission', null, $request, $scope )
 ```
