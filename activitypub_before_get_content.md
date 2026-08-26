@@ -25,7 +25,7 @@ add_action( 'activitypub_before_get_content', 'my_activitypub_before_get_content
 
 ## Files
 
-- [includes/transformer/class-post.php:639](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L639)
+- [includes/transformer/class-post.php:625](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L625)
 ```php
 \do_action( 'activitypub_before_get_content', $post )
 ```

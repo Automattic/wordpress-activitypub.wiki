@@ -56,7 +56,7 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 		)
 ```
 
-- [includes/transformer/class-post.php:811](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L811)
+- [includes/transformer/class-post.php:797](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L797)
 ```php
 \apply_filters(
 			'activitypub_extract_mentions',
