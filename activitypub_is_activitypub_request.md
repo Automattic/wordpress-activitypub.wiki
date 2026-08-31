@@ -23,7 +23,7 @@ add_filter( 'activitypub_is_activitypub_request', 'my_activitypub_is_activitypub
 
 ## Files
 
-- [includes/class-query.php:331](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-query.php#L331)
+- [includes/class-query.php:338](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-query.php#L338)
 ```php
 \apply_filters( 'activitypub_is_activitypub_request', $this->is_activitypub_request )
 ```
