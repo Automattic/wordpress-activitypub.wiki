@@ -21,7 +21,7 @@ add_action( 'activitypub_new_follower_email', 'my_activitypub_new_follower_email
 
 ## Files
 
-- [templates/emails/new-follower.php:156](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-follower.php#L156)
+- [templates/emails/new-follower.php:171](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-follower.php#L171)
 ```php
 do_action( 'activitypub_new_follower_email', $args )
 ```
