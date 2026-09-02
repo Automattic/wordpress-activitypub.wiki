@@ -220,6 +220,10 @@
 - [`activitypub_register_handlers`](activitypub_register_handlers) Register additional handlers.
 - [`activitypub_register_outbox_handlers`](activitypub_register_outbox_handlers) Register additional outbox handlers.
 
+## class-http-signature-draft.php
+
+- [`activitypub_signature_original_hosts`](activitypub_signature_original_hosts) Filters the hosts a signature may legitimately have been made out to.
+
 ## class-http.php
 
 - [`activitypub_pre_http_get`](activitypub_pre_http_get) Fires before an HTTP GET request is made.
