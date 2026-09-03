@@ -7,9 +7,9 @@ Fires when a model actor is constructed.
 /**
  * Fires when a model actor is constructed.
  *
- * @param Activitypub\Blog $this 
+ * @param Activitypub\User $this 
  */
-function my_activitypub_construct_model_actor_callback( Activitypub\Blog $this ) {
+function my_activitypub_construct_model_actor_callback( Activitypub\User $this ) {
     // Your code here.
 }
 add_action( 'activitypub_construct_model_actor', 'my_activitypub_construct_model_actor_callback' );
@@ -17,16 +17,16 @@ add_action( 'activitypub_construct_model_actor', 'my_activitypub_construct_model
 
 ## Parameters
 
-- *`Activitypub\Blog`* `$this` The Blog model.
+- *`Activitypub\User`* `$this` The User object.
 
 ## Files
 
-- [includes/model/class-user.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-user.php#L75)
+- [includes/model/class-blog.php:61](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L61)
 ```php
 \do_action( 'activitypub_construct_model_actor', $this )
 ```
 
-- [includes/model/class-blog.php:61](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-blog.php#L61)
+- [includes/model/class-user.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/model/class-user.php#L75)
 ```php
 \do_action( 'activitypub_construct_model_actor', $this )
 ```
