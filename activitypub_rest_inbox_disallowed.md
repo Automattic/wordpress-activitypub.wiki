@@ -37,7 +37,7 @@ add_action( 'activitypub_rest_inbox_disallowed', 'my_activitypub_rest_inbox_disa
 \do_action( 'activitypub_rest_inbox_disallowed', $data, $user_id, $type, $activity )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:326](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L326)
+- [includes/rest/class-actors-inbox-controller.php:324](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L324)
 ```php
 \do_action( 'activitypub_rest_inbox_disallowed', $data, $user_id, $type, $activity )
 ```

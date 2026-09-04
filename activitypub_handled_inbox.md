@@ -45,11 +45,6 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 \do_action( 'activitypub_handled_inbox', $data, $allowed_recipients, $type, $activity, $result, Inbox::CONTEXT_SHARED_INBOX )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:449](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L449)
-```php
-\do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
-```
-
 - [includes/class-scheduler.php:492](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L492)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
