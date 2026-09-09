@@ -1,11 +1,15 @@
 
-Filters the taxonomies supported for term redirects.
+Filters the taxonomies whose terms are federated.
+
+Decides both what a term URL redirects to and what content negotiation answers with.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filters the taxonomies supported for term redirects.
+ * Filters the taxonomies whose terms are federated.
+ * 
+ * Decides both what a term URL redirects to and what content negotiation answers with.
  *
  * @param array $supported_taxonomies_array_of_taxonomy_names_default 
  * @return array The filtered value.
@@ -23,7 +27,7 @@ add_filter( 'activitypub_supported_taxonomies', 'my_activitypub_supported_taxono
 
 ## Files
 
-- [includes/class-router.php:400](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-router.php#L400)
+- [includes/functions.php:478](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L478)
 ```php
 \apply_filters( 'activitypub_supported_taxonomies', array( 'category', 'post_tag' ) )
 ```

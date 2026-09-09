@@ -350,7 +350,6 @@
 ## class-router.php
 
 - [`activitypub_preview_template`](activitypub_preview_template) Filter the template used for the ActivityPub preview.
-- [`activitypub_supported_taxonomies`](activitypub_supported_taxonomies) Filters the taxonomies supported for term redirects.
 
 ## class-sanitize.php
 
@@ -470,6 +469,7 @@
 - [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
 - [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
 - [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
+- [`activitypub_supported_taxonomies`](activitypub_supported_taxonomies) Filters the taxonomies whose terms are federated.
 
 ## locale-from-tags.php
 
