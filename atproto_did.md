@@ -23,7 +23,7 @@ add_filter( 'atproto_did', 'my_atproto_did_callback' );
 
 ## Files
 
-- [snippets/atproto-did-for-bridgy-fed/atproto-did-for-bridgy-fed.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/snippets/atproto-did-for-bridgy-fed/atproto-did-for-bridgy-fed.php#L75)
+- [snippets/atproto-did-for-bridgy-fed/atproto-did-for-bridgy-fed.php:76](https://github.com/Automattic/wordpress-activitypub/blob/trunk/snippets/atproto-did-for-bridgy-fed/atproto-did-for-bridgy-fed.php#L76)
 ```php
 \apply_filters( 'atproto_did', $did )
 ```

@@ -29,7 +29,7 @@ add_filter( 'activitypub_snippet_locale_from_tags_codes', 'my_activitypub_snippe
 
 ## Files
 
-- [snippets/locale-from-tags/locale-from-tags.php:59](https://github.com/Automattic/wordpress-activitypub/blob/trunk/snippets/locale-from-tags/locale-from-tags.php#L59)
+- [snippets/locale-from-tags/locale-from-tags.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/snippets/locale-from-tags/locale-from-tags.php#L60)
 ```php
 \apply_filters(
 		'activitypub_snippet_locale_from_tags_codes',
