@@ -411,6 +411,11 @@
 
 - [`activitypub_onboarding_steps`](activitypub_onboarding_steps)
 
+## class-wpml.php
+
+- [`wpml_active_languages`](wpml_active_languages)
+- [`wpml_set_element_language_details`](wpml_set_element_language_details)
+
 ## following-list.php
 
 - [`activitypub_post_follow_form`](activitypub_post_follow_form) Action to add custom content after the follow form.

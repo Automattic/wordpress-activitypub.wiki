@@ -22,7 +22,7 @@ add_filter( 'mastodon_api_status_by_url', 'my_mastodon_api_status_by_url_callbac
 
 ## Files
 
-- [integration/class-enable-mastodon-apps.php:526](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-enable-mastodon-apps.php#L526)
+- [integration/class-enable-mastodon-apps.php:553](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-enable-mastodon-apps.php#L553)
 ```php
 \apply_filters( 'mastodon_api_status_by_url', null, $request->get_param( 'q' ) )
 ```
