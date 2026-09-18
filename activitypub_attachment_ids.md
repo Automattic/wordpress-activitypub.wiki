@@ -29,7 +29,7 @@ add_filter( 'activitypub_attachment_ids', 'my_activitypub_attachment_ids_callbac
 
 ## Files
 
-- [includes/transformer/class-post.php:439](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L439)
+- [includes/transformer/class-post.php:451](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L451)
 ```php
 \apply_filters( 'activitypub_attachment_ids', $media, $this->item )
 ```
