@@ -23,7 +23,7 @@ add_filter( 'activitypub_enable_primary_domain_moves', 'my_activitypub_enable_pr
 
 ## Files
 
-- [includes/class-move.php:32](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-move.php#L32)
+- [includes/class-move.php:35](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-move.php#L35)
 ```php
 \apply_filters( 'activitypub_enable_primary_domain_moves', false )
 ```
