@@ -29,7 +29,7 @@ add_filter( 'activitypub_comment_attachments', 'my_activitypub_comment_attachmen
 
 ## Files
 
-- [includes/transformer/class-comment.php:417](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L417)
+- [includes/transformer/class-comment.php:427](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L427)
 ```php
 \apply_filters( 'activitypub_comment_attachments', $attachments, $this->item )
 ```
