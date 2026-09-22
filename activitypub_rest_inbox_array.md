@@ -25,7 +25,7 @@ add_filter( 'activitypub_rest_inbox_array', 'my_activitypub_rest_inbox_array_cal
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:250](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L250)
+- [includes/rest/class-actors-inbox-controller.php:235](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L235)
 ```php
 \apply_filters( 'activitypub_rest_inbox_array', $response, $request )
 ```

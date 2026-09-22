@@ -40,7 +40,7 @@ add_filter( 'activitypub_skip_inbox_storage', 'my_activitypub_skip_inbox_storage
 \apply_filters( 'activitypub_skip_inbox_storage', false, $data )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:358](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L358)
+- [includes/rest/class-actors-inbox-controller.php:442](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L442)
 ```php
 \apply_filters( 'activitypub_skip_inbox_storage', false, $data )
 ```
