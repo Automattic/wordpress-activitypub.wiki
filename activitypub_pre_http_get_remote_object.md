@@ -31,7 +31,7 @@ add_filter( 'activitypub_pre_http_get_remote_object', 'my_activitypub_pre_http_g
 
 ## Files
 
-- [includes/class-http.php:300](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L300)
+- [includes/class-http.php:306](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L306)
 ```php
 \apply_filters( 'activitypub_pre_http_get_remote_object', null, $url_or_object )
 ```
