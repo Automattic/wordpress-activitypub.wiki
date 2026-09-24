@@ -29,7 +29,7 @@ add_action( 'activitypub_sent_to_inbox', 'my_activitypub_sent_to_inbox_callback'
 
 ## Files
 
-- [includes/class-dispatcher.php:296](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L296)
+- [includes/class-dispatcher.php:303](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L303)
 ```php
 \do_action( 'activitypub_sent_to_inbox', $result, $inbox, $json, $outbox_item->post_author, $outbox_item_id )
 ```

@@ -22,7 +22,7 @@ add_action( 'activitypub_send_activity', 'my_activitypub_send_activity_callback'
 
 ## Files
 
-- [includes/class-dispatcher.php:138](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L138)
+- [includes/class-dispatcher.php:145](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L145)
 ```php
 \do_action(
 				'activitypub_send_activity',

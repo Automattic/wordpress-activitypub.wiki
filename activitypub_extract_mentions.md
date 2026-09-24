@@ -46,22 +46,22 @@ add_filter( 'activitypub_extract_mentions', 'my_activitypub_extract_mentions_cal
 \apply_filters( 'activitypub_extract_mentions', array(), $this->item->comment_content, $this->item )
 ```
 
-- [includes/transformer/class-post.php:893](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L893)
-```php
-\apply_filters(
-			'activitypub_extract_mentions',
-			array(),
-			$this->item->post_content . ' ' . $this->item->post_excerpt,
-			$this->item
-		)
-```
-
 - [includes/transformer/class-activity-object.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-activity-object.php#L69)
 ```php
 \apply_filters(
 			'activitypub_extract_mentions',
 			array(),
 			$this->item->get_content() . ' ' . $this->item->get_summary(),
+			$this->item
+		)
+```
+
+- [includes/transformer/class-post.php:893](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L893)
+```php
+\apply_filters(
+			'activitypub_extract_mentions',
+			array(),
+			$this->item->post_content . ' ' . $this->item->post_excerpt,
 			$this->item
 		)
 ```
