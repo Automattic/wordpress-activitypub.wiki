@@ -19,7 +19,7 @@ add_action( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callbac
 
 ## Parameters
 
-- *`string`* `$value` The blocked actor URI.
+- *`string`* `$value` The blocked domain or keyword.
 - *`string`* `$type` The block type (actor, domain, keyword).
 - *`int`* `$user_id` The user ID.
 
@@ -32,7 +32,7 @@ add_action( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callbac
 
 - [includes/collection/class-blocked-actors.php:40](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-blocked-actors.php#L40)
 ```php
-\do_action( 'activitypub_add_user_block', $value, Moderation::TYPE_ACTOR, $user_id )
+\do_action( 'activitypub_add_user_block', $actor_post->guid, Moderation::TYPE_ACTOR, $user_id )
 ```
 
 

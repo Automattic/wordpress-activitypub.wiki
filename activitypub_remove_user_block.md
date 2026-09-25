@@ -7,11 +7,11 @@ Fired when an actor is unblocked.
 /**
  * Fired when an actor is unblocked.
  *
- * @param string $value 
+ * @param string $actor_id 
  * @param string $type 
  * @param int    $user_id 
  */
-function my_activitypub_remove_user_block_callback( string $value, string $type, int $user_id ) {
+function my_activitypub_remove_user_block_callback( string $actor_id, string $type, int $user_id ) {
     // Your code here.
 }
 add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_callback', 10, 3 );
@@ -19,7 +19,7 @@ add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_c
 
 ## Parameters
 
-- *`string`* `$value` The unblocked actor URI.
+- *`string`* `$actor_id` The ActivityPub ID of the unblocked actor.
 - *`string`* `$type` The block type (actor, domain, keyword).
 - *`int`* `$user_id` The user ID.
 
@@ -30,9 +30,9 @@ add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_c
 \do_action( 'activitypub_remove_user_block', $value, $type, $user_id )
 ```
 
-- [includes/collection/class-blocked-actors.php:78](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-blocked-actors.php#L78)
+- [includes/collection/class-blocked-actors.php:77](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-blocked-actors.php#L77)
 ```php
-\do_action( 'activitypub_remove_user_block', $value, Moderation::TYPE_ACTOR, $user_id )
+\do_action( 'activitypub_remove_user_block', $actor_post->guid, Moderation::TYPE_ACTOR, $user_id )
 ```
 
 

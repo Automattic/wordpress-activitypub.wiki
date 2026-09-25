@@ -25,7 +25,7 @@ add_action( 'activitypub_followers_pre_remove_follower', 'my_activitypub_followe
 
 ## Files
 
-- [includes/collection/class-followers.php:127](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-followers.php#L127)
+- [includes/collection/class-followers.php:125](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-followers.php#L125)
 ```php
 \do_action( 'activitypub_followers_pre_remove_follower', $post, $user_id, Remote_Actors::get_actor( $post ) )
 ```
