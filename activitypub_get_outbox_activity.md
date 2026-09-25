@@ -31,7 +31,7 @@ add_filter( 'activitypub_get_outbox_activity', 'my_activitypub_get_outbox_activi
 
 ## Files
 
-- [includes/collection/class-outbox.php:433](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L433)
+- [includes/collection/class-outbox.php:434](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L434)
 ```php
 \apply_filters( 'activitypub_get_outbox_activity', $activity, $outbox_item )
 ```

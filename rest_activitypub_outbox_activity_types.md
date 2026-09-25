@@ -20,7 +20,7 @@ add_filter( 'rest_activitypub_outbox_activity_types', 'my_rest_activitypub_outbo
 
 ## Files
 
-- [includes/collection/class-outbox.php:508](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L508)
+- [includes/collection/class-outbox.php:511](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-outbox.php#L511)
 ```php
 \apply_filters( 'rest_activitypub_outbox_activity_types', self::ACTIVITY_TYPES )
 ```
