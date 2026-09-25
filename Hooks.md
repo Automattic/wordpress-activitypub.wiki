@@ -5,7 +5,7 @@
 
 ## class-accept.php
 
-- [`activitypub_handled_accept`](activitypub_handled_accept) Fires after an ActivityPub Accept activity has been handled.
+- [`activitypub_handled_accept`](activitypub_handled_accept) This action is documented in includes/handler/class-accept.php
 
 ## class-actor-autocomplete-controller.php
 
@@ -329,7 +329,7 @@
 
 ## class-reject.php
 
-- [`activitypub_handled_reject`](activitypub_handled_reject) Fires after an ActivityPub Reject activity has been handled.
+- [`activitypub_handled_reject`](activitypub_handled_reject) This action is documented in includes/handler/class-reject.php
 
 ## class-remote-posts.php
 

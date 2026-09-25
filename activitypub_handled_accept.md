@@ -1,11 +1,11 @@
 
-Fires after an ActivityPub Accept activity has been handled.
+This action is documented in includes/handler/class-accept.php
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires after an ActivityPub Accept activity has been handled.
+ * This action is documented in includes/handler/class-accept.php.
  *
  * @param array             $accept 
  * @param Activitypub\int[] $user_ids 
@@ -27,9 +27,19 @@ add_action( 'activitypub_handled_accept', 'my_activitypub_handled_accept_callbac
 
 ## Files
 
-- [includes/handler/class-accept.php:73](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L73)
+- [includes/handler/class-accept.php:93](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L93)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, $success, $result )
+```
+
+- [includes/handler/class-accept.php:167](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L167)
+```php
+\do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, false, $post )
+```
+
+- [includes/handler/class-accept.php:178](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L178)
+```php
+\do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, true, $post )
 ```
 
 

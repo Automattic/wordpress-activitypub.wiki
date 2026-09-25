@@ -1,11 +1,11 @@
 
-Fires after an ActivityPub Reject activity has been handled.
+This action is documented in includes/handler/class-reject.php
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires after an ActivityPub Reject activity has been handled.
+ * This action is documented in includes/handler/class-reject.php.
  *
  * @param array             $reject 
  * @param Activitypub\int[] $user_ids 
@@ -27,9 +27,14 @@ add_action( 'activitypub_handled_reject', 'my_activitypub_handled_reject_callbac
 
 ## Files
 
-- [includes/handler/class-reject.php:88](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-reject.php#L88)
+- [includes/handler/class-reject.php:93](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-reject.php#L93)
 ```php
 \do_action( 'activitypub_handled_reject', $reject, (array) $user_ids, $success, $result )
+```
+
+- [includes/handler/class-reject.php:137](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-reject.php#L137)
+```php
+\do_action( 'activitypub_handled_reject', $reject, (array) $user_ids, true, $post )
 ```
 
 
