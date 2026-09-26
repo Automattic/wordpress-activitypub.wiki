@@ -230,6 +230,7 @@
 ## class-interaction-controller.php
 
 - [`activitypub_interactions_follow_url`](activitypub_interactions_follow_url) Filters the URL used for following an ActivityPub actor.
+- [`activitypub_interactions_quote_url`](activitypub_interactions_quote_url) Filters the URL used for quoting an ActivityPub object.
 - [`activitypub_interactions_reply_url`](activitypub_interactions_reply_url) Filters the URL used for replying to an ActivityPub object.
 - [`activitypub_interactions_starter_kit_url`](activitypub_interactions_starter_kit_url) Filters the URL used for importing a Starter Kit collection.
 - [`activitypub_interactions_url`](activitypub_interactions_url) Filters the redirect URL.
@@ -438,6 +439,8 @@
 - [`activitypub_is_post_disabled`](activitypub_is_post_disabled) Allow plugins to disable posts for ActivityPub.
 - [`activitypub_is_post_publicly_queryable`](activitypub_is_post_publicly_queryable) Filter whether a post is publicly queryable via ActivityPub.
 - [`activitypub_post_type_description`](activitypub_post_type_description) Allow plugins to get the description of a post type.
+- [`activitypub_quote_intent_params`](activitypub_quote_intent_params) Filters the quote intent parameters.
+- [`activitypub_quote_intent_url`](activitypub_quote_intent_url) Filters the quote intent URL.
 
 ## functions-request.php
 
