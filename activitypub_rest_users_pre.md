@@ -15,7 +15,7 @@ add_action( 'activitypub_rest_users_pre', 'my_activitypub_rest_users_pre_callbac
 
 ## Files
 
-- [includes/rest/class-actors-controller.php:105](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-controller.php#L105)
+- [includes/rest/class-actors-controller.php:108](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-controller.php#L108)
 ```php
 \do_action( 'activitypub_rest_users_pre' )
 ```

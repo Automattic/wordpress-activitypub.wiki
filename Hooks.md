@@ -445,6 +445,8 @@
 ## functions-request.php
 
 - [`activitypub_allow_non_public_host`](activitypub_allow_non_public_host) Filters whether a non-public host may be used.
+- [`activitypub_client_ip`](activitypub_client_ip) Filter the client IP address used for rate limiting.
+- [`activitypub_client_ip_sources`](activitypub_client_ip_sources) Filter the ordered list of $_SERVER keys to consult as a source for the
 - [`activitypub_pre_resolve_public_host`](activitypub_pre_resolve_public_host) Filters the resolved addresses for a hostname before validation.
 - [`activitypub_use_authorized_fetch`](activitypub_use_authorized_fetch) Filters whether to use Authorized-Fetch.
 - [`pre_get_remote_metadata_by_actor`](pre_get_remote_metadata_by_actor) Filters the metadata before it is retrieved from a remote actor.
@@ -462,8 +464,6 @@
 
 ## functions.php
 
-- [`activitypub_client_ip`](activitypub_client_ip) Filter the client IP address used for rate limiting.
-- [`activitypub_client_ip_sources`](activitypub_client_ip_sources) Filter the ordered list of $_SERVER keys to consult as a source for the
 - [`activitypub_esc_hashtag`](activitypub_esc_hashtag) Allow defining your own custom hashtag generation rules.
 - [`activitypub_is_blog_public`](activitypub_is_blog_public) Filter whether the blog is public.
 - [`activitypub_site_supports_blocks`](activitypub_site_supports_blocks) Allow plugins to disable block editor support,
@@ -506,6 +506,10 @@
 ## trait-language-map.php
 
 - [`activitypub_preferred_languages`](activitypub_preferred_languages) Filters the preferred language codes for language map resolution.
+
+## trait-rate-limit.php
+
+- [`activitypub_rate_limit`](activitypub_rate_limit) Filters how many requests a caller may make per minute.
 
 ## trait-verification.php
 

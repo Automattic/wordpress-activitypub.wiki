@@ -29,7 +29,7 @@ add_filter( 'activitypub_interactions_quote_url', 'my_activitypub_interactions_q
 
 ## Files
 
-- [includes/rest/class-interaction-controller.php:191](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L191)
+- [includes/rest/class-interaction-controller.php:196](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L196)
 ```php
 \apply_filters( 'activitypub_interactions_quote_url', $redirect_url, $uri, $object, $intent )
 ```

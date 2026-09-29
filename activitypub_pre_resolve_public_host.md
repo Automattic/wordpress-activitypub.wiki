@@ -33,7 +33,7 @@ add_filter( 'activitypub_pre_resolve_public_host', 'my_activitypub_pre_resolve_p
 
 ## Files
 
-- [includes/functions-request.php:289](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L289)
+- [includes/functions-request.php:384](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L384)
 ```php
 \apply_filters( 'activitypub_pre_resolve_public_host', null, $host )
 ```
