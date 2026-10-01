@@ -23,7 +23,7 @@ add_action( 'activitypub_followers_sync_reconciled', 'my_activitypub_followers_s
 
 ## Files
 
-- [includes/scheduler/class-collection-sync.php:100](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-collection-sync.php#L100)
+- [includes/scheduler/class-collection-sync.php:106](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-collection-sync.php#L106)
 ```php
 \do_action( 'activitypub_followers_sync_reconciled', $user_id, $actor_url )
 ```

@@ -27,12 +27,12 @@ add_action( 'activitypub_inbox_*', 'my_activitypub_inbox_{$type}_callback' );
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:210](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L210)
+- [includes/rest/class-inbox-controller.php:212](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L212)
 ```php
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity, Inbox::CONTEXT_SHARED_INBOX )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:448](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L448)
+- [includes/rest/class-actors-inbox-controller.php:450](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L450)
 ```php
 \do_action( 'activitypub_inbox_' . $type, $data, $user_id, $activity, Inbox::CONTEXT_INBOX )
 ```

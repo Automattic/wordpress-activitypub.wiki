@@ -33,7 +33,7 @@ add_action( 'activitypub_remote_recipient_fetch_cap_reached', 'my_activitypub_re
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:463](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L463)
+- [includes/rest/class-inbox-controller.php:465](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L465)
 ```php
 \do_action( 'activitypub_remote_recipient_fetch_cap_reached', $activity, $recipient, $max_remote_fetches )
 ```

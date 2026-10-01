@@ -31,7 +31,7 @@ add_action( 'activitypub_tombstone_bury_failed', 'my_activitypub_tombstone_bury_
 
 ## Files
 
-- [includes/class-tombstone.php:303](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-tombstone.php#L303)
+- [includes/class-tombstone.php:305](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-tombstone.php#L305)
 ```php
 \do_action( 'activitypub_tombstone_bury_failed', $normalized, $post_id )
 ```

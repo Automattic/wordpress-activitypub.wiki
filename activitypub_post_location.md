@@ -31,7 +31,7 @@ add_filter( 'activitypub_post_location', 'my_activitypub_post_location_callback'
 
 ## Files
 
-- [includes/transformer/class-post.php:871](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L871)
+- [includes/transformer/class-post.php:873](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L873)
 ```php
 \apply_filters( 'activitypub_post_location', $place, $this->item, $post_id )
 ```

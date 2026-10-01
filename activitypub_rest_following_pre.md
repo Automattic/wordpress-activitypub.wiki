@@ -15,7 +15,7 @@ add_action( 'activitypub_rest_following_pre', 'my_activitypub_rest_following_pre
 
 ## Files
 
-- [includes/rest/class-following-controller.php:93](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-following-controller.php#L93)
+- [includes/rest/class-following-controller.php:95](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-following-controller.php#L95)
 ```php
 \do_action( 'activitypub_rest_following_pre' )
 ```

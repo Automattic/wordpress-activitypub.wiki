@@ -20,7 +20,7 @@ add_filter( 'wpml_active_languages', 'my_wpml_active_languages_callback' );
 
 ## Files
 
-- [integration/class-wpml.php:68](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-wpml.php#L68)
+- [integration/class-wpml.php:70](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-wpml.php#L70)
 ```php
 \apply_filters( 'wpml_active_languages', null )
 ```

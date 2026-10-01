@@ -25,7 +25,7 @@ add_filter( 'activitypub_max_remote_recipient_fetches', 'my_activitypub_max_remo
 
 ## Files
 
-- [includes/rest/class-inbox-controller.php:394](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L394)
+- [includes/rest/class-inbox-controller.php:396](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L396)
 ```php
 \apply_filters( 'activitypub_max_remote_recipient_fetches', 10 )
 ```

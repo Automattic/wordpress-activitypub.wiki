@@ -29,7 +29,7 @@ add_filter( 'activitypub_allow_dynamic_client_registration', 'my_activitypub_all
 
 ## Files
 
-- [includes/rest/oauth/class-clients-controller.php:115](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/oauth/class-clients-controller.php#L115)
+- [includes/rest/oauth/class-clients-controller.php:117](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/oauth/class-clients-controller.php#L117)
 ```php
 \apply_filters( 'activitypub_allow_dynamic_client_registration', true )
 ```

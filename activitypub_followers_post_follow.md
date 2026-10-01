@@ -31,7 +31,7 @@ add_action( 'activitypub_followers_post_follow', 'my_activitypub_followers_post_
 
 ## Files
 
-- [includes/handler/class-follow.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L74)
+- [includes/handler/class-follow.php:78](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-follow.php#L78)
 ```php
 \do_action_deprecated( 'activitypub_followers_post_follow', array( $activity['actor'], $activity, $user_id, $remote_actor ), '7.5.0', 'activitypub_handled_follow' )
 ```

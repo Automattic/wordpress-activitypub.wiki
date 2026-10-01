@@ -23,7 +23,7 @@ add_filter( 'activitypub_actor_autocomplete_min_length', 'my_activitypub_actor_a
 
 ## Files
 
-- [includes/rest/class-actor-autocomplete-controller.php:89](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actor-autocomplete-controller.php#L89)
+- [includes/rest/class-actor-autocomplete-controller.php:91](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actor-autocomplete-controller.php#L91)
 ```php
 \apply_filters( 'activitypub_actor_autocomplete_min_length', 2 )
 ```

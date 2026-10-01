@@ -15,7 +15,7 @@ add_action( 'activitypub_rest_webfinger_pre', 'my_activitypub_rest_webfinger_pre
 
 ## Files
 
-- [includes/rest/class-webfinger-controller.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-webfinger-controller.php#L69)
+- [includes/rest/class-webfinger-controller.php:71](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-webfinger-controller.php#L71)
 ```php
 \do_action( 'activitypub_rest_webfinger_pre' )
 ```

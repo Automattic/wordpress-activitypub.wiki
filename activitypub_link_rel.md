@@ -23,7 +23,7 @@ add_filter( 'activitypub_link_rel', 'my_activitypub_link_rel_callback' );
 
 ## Files
 
-- [includes/class-link.php:117](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-link.php#L117)
+- [includes/class-link.php:119](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-link.php#L119)
 ```php
 \apply_filters( 'activitypub_link_rel', 'nofollow noopener noreferrer' )
 ```

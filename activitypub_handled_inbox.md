@@ -31,12 +31,12 @@ add_action( 'activitypub_handled_inbox', 'my_activitypub_handled_inbox_callback'
 
 ## Files
 
-- [includes/class-scheduler.php:494](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L494)
+- [includes/class-scheduler.php:522](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-scheduler.php#L522)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $user_ids, $type, $activity, $inbox_item->ID, $context )
 ```
 
-- [includes/rest/class-inbox-controller.php:271](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L271)
+- [includes/rest/class-inbox-controller.php:273](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L273)
 ```php
 \do_action( 'activitypub_handled_inbox', $data, $allowed_recipients, $type, $activity, $result, Inbox::CONTEXT_SHARED_INBOX )
 ```

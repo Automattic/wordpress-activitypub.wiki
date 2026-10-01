@@ -28,7 +28,7 @@ add_action( 'activitypub_add_site_block', 'my_activitypub_add_site_block_callbac
 \do_action( 'activitypub_add_site_block', $value, $type )
 ```
 
-- [includes/class-moderation.php:314](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L314)
+- [includes/class-moderation.php:316](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L316)
 ```php
 \do_action( 'activitypub_add_site_block', $value, $type )
 ```

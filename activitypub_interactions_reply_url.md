@@ -33,7 +33,7 @@ add_filter( 'activitypub_interactions_reply_url', 'my_activitypub_interactions_r
 
 ## Files
 
-- [includes/rest/class-interaction-controller.php:212](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L212)
+- [includes/rest/class-interaction-controller.php:214](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L214)
 ```php
 \apply_filters( 'activitypub_interactions_reply_url', $redirect_url, $uri, $object, $intent )
 ```

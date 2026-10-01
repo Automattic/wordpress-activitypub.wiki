@@ -33,7 +33,7 @@ add_filter( 'activitypub_attachments_media_markup', 'my_activitypub_attachments_
 
 ## Files
 
-- [includes/class-attachments.php:512](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L512)
+- [includes/class-attachments.php:514](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-attachments.php#L514)
 ```php
 \apply_filters( 'activitypub_attachments_media_markup', '', $attachment_ids )
 ```

@@ -25,7 +25,7 @@ add_action( 'activitypub_outbox_handled_delete', 'my_activitypub_outbox_handled_
 
 ## Files
 
-- [includes/handler/outbox/class-delete.php:58](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-delete.php#L58)
+- [includes/handler/outbox/class-delete.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-delete.php#L60)
 ```php
 \do_action( 'activitypub_outbox_handled_delete', $result, $data, $user_id )
 ```

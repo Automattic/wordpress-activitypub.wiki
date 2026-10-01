@@ -61,7 +61,7 @@ add_filter( 'activitypub_client_ip_sources', 'my_activitypub_client_ip_sources_c
 
 ## Files
 
-- [includes/functions-request.php:270](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L270)
+- [includes/functions-request.php:272](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-request.php#L272)
 ```php
 \apply_filters( 'activitypub_client_ip_sources', array( 'REMOTE_ADDR' ) )
 ```

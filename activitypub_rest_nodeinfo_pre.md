@@ -21,7 +21,7 @@ add_action( 'activitypub_rest_nodeinfo_pre', 'my_activitypub_rest_nodeinfo_pre_c
 
 ## Files
 
-- [includes/rest/class-nodeinfo-controller.php:127](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-nodeinfo-controller.php#L127)
+- [includes/rest/class-nodeinfo-controller.php:129](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-nodeinfo-controller.php#L129)
 ```php
 \do_action( 'activitypub_rest_nodeinfo_pre', $version )
 ```

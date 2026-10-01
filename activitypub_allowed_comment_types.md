@@ -29,7 +29,7 @@ add_filter( 'activitypub_allowed_comment_types', 'my_activitypub_allowed_comment
 
 ## Files
 
-- [includes/scheduler/class-comment.php:77](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-comment.php#L77)
+- [includes/scheduler/class-comment.php:81](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/scheduler/class-comment.php#L81)
 ```php
 \apply_filters( 'activitypub_allowed_comment_types', $allowed_types, $comment )
 ```

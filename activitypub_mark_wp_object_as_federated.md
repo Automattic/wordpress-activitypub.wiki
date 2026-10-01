@@ -21,7 +21,7 @@ add_action( 'activitypub_mark_wp_object_as_federated', 'my_activitypub_mark_wp_o
 
 ## Files
 
-- [includes/functions-federation.php:38](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-federation.php#L38)
+- [includes/functions-federation.php:40](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-federation.php#L40)
 ```php
 \do_action( 'activitypub_mark_wp_object_as_federated', $wp_object )
 ```

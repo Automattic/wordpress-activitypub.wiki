@@ -27,7 +27,7 @@ add_filter( 'activitypub_collection_sync_frequency', 'my_activitypub_collection_
 
 ## Files
 
-- [includes/handler/class-collection-sync.php:223](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-collection-sync.php#L223)
+- [includes/handler/class-collection-sync.php:227](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-collection-sync.php#L227)
 ```php
 \apply_filters( 'activitypub_collection_sync_frequency', WEEK_IN_SECONDS )
 ```

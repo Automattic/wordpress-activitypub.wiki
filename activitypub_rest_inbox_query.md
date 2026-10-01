@@ -29,7 +29,7 @@ add_filter( 'activitypub_rest_inbox_query', 'my_activitypub_rest_inbox_query_cal
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:302](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L302)
+- [includes/rest/class-actors-inbox-controller.php:304](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L304)
 ```php
 \apply_filters( 'activitypub_rest_inbox_query', $args, $request )
 ```

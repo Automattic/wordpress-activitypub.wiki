@@ -35,7 +35,7 @@ add_filter( 'activitypub_sideloading_enabled', 'my_activitypub_sideloading_enabl
 
 ## Files
 
-- [includes/class-cache.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-cache.php#L60)
+- [includes/class-cache.php:62](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-cache.php#L62)
 ```php
 \apply_filters_deprecated( 'activitypub_sideloading_enabled', array( true ), '8.0.0', 'activitypub_remote_cache_enabled' )
 ```

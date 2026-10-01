@@ -23,7 +23,7 @@ add_filter( 'activitypub_screen_options', 'my_activitypub_screen_options_callbac
 
 ## Files
 
-- [includes/wp-admin/class-screen-options.php:148](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-screen-options.php#L148)
+- [includes/wp-admin/class-screen-options.php:158](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-screen-options.php#L158)
 ```php
 \apply_filters( 'activitypub_screen_options', $screen_options )
 ```

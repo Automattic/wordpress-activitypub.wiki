@@ -29,17 +29,17 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 
 ## Files
 
-- [includes/handler/class-announce.php:124](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L124)
+- [includes/handler/class-announce.php:128](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L128)
 ```php
 \do_action( 'activitypub_inbox', $object, (array) $user_ids, $type, $activity )
 ```
 
-- [includes/rest/class-inbox-controller.php:198](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L198)
+- [includes/rest/class-inbox-controller.php:200](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L200)
 ```php
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity, Inbox::CONTEXT_SHARED_INBOX )
 ```
 
-- [includes/rest/class-actors-inbox-controller.php:438](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L438)
+- [includes/rest/class-actors-inbox-controller.php:440](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L440)
 ```php
 \do_action( 'activitypub_inbox', $data, $user_id, $type, $activity, Inbox::CONTEXT_INBOX )
 ```

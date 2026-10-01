@@ -29,12 +29,12 @@ add_action( 'activitypub_add_to_outbox_failed', 'my_activitypub_add_to_outbox_fa
 
 ## Files
 
-- [includes/functions-federation.php:171](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-federation.php#L171)
+- [includes/functions-federation.php:179](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-federation.php#L179)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $activity, $data, $activity_type, $user_id, $content_visibility )
 ```
 
-- [includes/functions-federation.php:188](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-federation.php#L188)
+- [includes/functions-federation.php:196](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-federation.php#L196)
 ```php
 \do_action( 'activitypub_add_to_outbox_failed', $outbox_activity_id, $data, $activity_type, $user_id, $content_visibility )
 ```

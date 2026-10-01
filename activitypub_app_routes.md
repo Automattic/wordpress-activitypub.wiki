@@ -23,7 +23,7 @@ add_filter( 'activitypub_app_routes', 'my_activitypub_app_routes_callback' );
 
 ## Files
 
-- [includes/wp-admin/class-app.php:240](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-app.php#L240)
+- [includes/wp-admin/class-app.php:250](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-app.php#L250)
 ```php
 \apply_filters( 'activitypub_app_routes', $routes )
 ```

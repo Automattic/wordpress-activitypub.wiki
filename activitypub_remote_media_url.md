@@ -46,7 +46,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 			)
 ```
 
-- [includes/class-blocks.php:613](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L613)
+- [includes/class-blocks.php:631](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L631)
 ```php
 \apply_filters(
 			'activitypub_remote_media_url',
@@ -57,22 +57,22 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 		)
 ```
 
-- [includes/class-blocks.php:656](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L656)
+- [includes/class-blocks.php:674](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L674)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'media', $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:697](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L697)
+- [includes/class-blocks.php:715](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L715)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'audio', $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:738](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L738)
+- [includes/class-blocks.php:756](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L756)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
 ```
 
-- [includes/collection/class-remote-actors.php:981](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L981)
+- [includes/collection/class-remote-actors.php:983](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L983)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```

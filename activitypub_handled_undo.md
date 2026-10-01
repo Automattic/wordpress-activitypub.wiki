@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_undo', 'my_activitypub_handled_undo_callback', 
 
 ## Files
 
-- [includes/handler/class-undo.php:65](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-undo.php#L65)
+- [includes/handler/class-undo.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-undo.php#L69)
 ```php
 \do_action( 'activitypub_handled_undo', $activity, (array) $user_ids, $success, $result )
 ```

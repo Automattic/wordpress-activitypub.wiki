@@ -27,17 +27,17 @@ add_action( 'activitypub_handled_accept', 'my_activitypub_handled_accept_callbac
 
 ## Files
 
-- [includes/handler/class-accept.php:93](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L93)
+- [includes/handler/class-accept.php:99](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L99)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, $success, $result )
 ```
 
-- [includes/handler/class-accept.php:167](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L167)
+- [includes/handler/class-accept.php:175](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L175)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, false, $post )
 ```
 
-- [includes/handler/class-accept.php:178](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L178)
+- [includes/handler/class-accept.php:186](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L186)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, true, $post )
 ```

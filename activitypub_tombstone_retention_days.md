@@ -27,7 +27,7 @@ add_filter( 'activitypub_tombstone_retention_days', 'my_activitypub_tombstone_re
 
 ## Files
 
-- [includes/class-tombstone.php:411](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-tombstone.php#L411)
+- [includes/class-tombstone.php:415](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-tombstone.php#L415)
 ```php
 \apply_filters( 'activitypub_tombstone_retention_days', 90 )
 ```

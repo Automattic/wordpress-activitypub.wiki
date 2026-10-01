@@ -25,7 +25,7 @@ add_action( 'activitypub_outbox_announce_sent', 'my_activitypub_outbox_announce_
 
 ## Files
 
-- [includes/handler/outbox/class-announce.php:45](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-announce.php#L45)
+- [includes/handler/outbox/class-announce.php:49](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-announce.php#L49)
 ```php
 \do_action( 'activitypub_outbox_announce_sent', $object_url, $data, $user_id )
 ```

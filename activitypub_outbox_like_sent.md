@@ -25,7 +25,7 @@ add_action( 'activitypub_outbox_like_sent', 'my_activitypub_outbox_like_sent_cal
 
 ## Files
 
-- [includes/handler/outbox/class-like.php:45](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-like.php#L45)
+- [includes/handler/outbox/class-like.php:49](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-like.php#L49)
 ```php
 \do_action( 'activitypub_outbox_like_sent', $object_url, $data, $user_id )
 ```

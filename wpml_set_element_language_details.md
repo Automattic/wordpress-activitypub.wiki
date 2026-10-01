@@ -18,7 +18,7 @@ add_action( 'wpml_set_element_language_details', 'my_wpml_set_element_language_d
 
 ## Files
 
-- [integration/class-wpml.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-wpml.php#L74)
+- [integration/class-wpml.php:76](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-wpml.php#L76)
 ```php
 \do_action(
 			'wpml_set_element_language_details',

@@ -23,12 +23,12 @@ Handlers can process the activity and return:
  * - array: Modified activity data (fallback to default handling)
  * - Other: No handler processed the activity (fallback to default).
  *
- * @param array  $data 
- * @param int    $user_id 
- * @param string $visibility 
- * @return array The filtered value.
+ * @param array|\WP_Post|\WP_Comment|int|\WP_Error|false $data 
+ * @param int                                            $user_id 
+ * @param string                                         $visibility 
+ * @return array|\WP_Post|\WP_Comment|int|\WP_Error|false The filtered value.
  */
-function my_activitypub_outbox_{$type}_callback( array $data = null, int $user_id = null, string $visibility = null ) {
+function my_activitypub_outbox_{$type}_callback( array|\WP_Post|\WP_Comment|int|\WP_Error|false $data = null, int $user_id = null, string $visibility = null ) {
     // Your code here.
     return null;
 }
@@ -37,13 +37,13 @@ add_filter( 'activitypub_outbox_*', 'my_activitypub_outbox_{$type}_callback' );
 
 ## Parameters
 
-- *`array`* `$data` The activity data.
+- *`array|\WP_Post|\WP_Comment|int|\WP_Error|false`* `$data` The activity data, or the result of an earlier handler.
 - *`int`* `$user_id` The user ID.
 - *`string`* `$visibility` Content visibility.
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:553](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L553)
+- [includes/rest/class-outbox-controller.php:555](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L555)
 ```php
 \apply_filters( 'activitypub_outbox_' . $type, $data, $user_id, $visibility )
 ```

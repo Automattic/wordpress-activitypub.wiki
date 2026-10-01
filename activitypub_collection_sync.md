@@ -31,7 +31,7 @@ add_action( 'activitypub_collection_sync', 'my_activitypub_collection_sync_callb
 
 ## Files
 
-- [includes/handler/class-collection-sync.php:110](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-collection-sync.php#L110)
+- [includes/handler/class-collection-sync.php:114](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-collection-sync.php#L114)
 ```php
 \do_action( 'activitypub_collection_sync', $collection_type, (array) $user_ids, $actor_url, $params )
 ```

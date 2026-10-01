@@ -21,7 +21,7 @@ add_action( 'activitypub_rest_outbox_pre', 'my_activitypub_rest_outbox_pre_callb
 
 ## Files
 
-- [includes/rest/class-outbox-controller.php:156](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L156)
+- [includes/rest/class-outbox-controller.php:158](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-outbox-controller.php#L158)
 ```php
 \do_action( 'activitypub_rest_outbox_pre', $request )
 ```

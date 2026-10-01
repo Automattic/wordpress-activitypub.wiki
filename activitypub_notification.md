@@ -28,7 +28,7 @@ add_action( 'activitypub_notification', 'my_activitypub_notification_callback', 
 
 ## Files
 
-- [includes/class-notification.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-notification.php#L74)
+- [includes/class-notification.php:76](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-notification.php#L76)
 ```php
 \do_action_deprecated( 'activitypub_notification', array( $this ), '7.5.0', "activitypub_handled_{$type}" )
 ```

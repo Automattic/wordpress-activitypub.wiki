@@ -27,7 +27,7 @@ add_action( 'activitypub_outbox_arrive_sent', 'my_activitypub_outbox_arrive_sent
 
 ## Files
 
-- [includes/handler/outbox/class-arrive.php:131](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-arrive.php#L131)
+- [includes/handler/outbox/class-arrive.php:133](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-arrive.php#L133)
 ```php
 \do_action( 'activitypub_outbox_arrive_sent', $post->ID, $location, $data, $user_id )
 ```

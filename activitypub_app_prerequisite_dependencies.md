@@ -25,7 +25,7 @@ add_filter( 'activitypub_app_prerequisite_dependencies', 'my_activitypub_app_pre
 
 ## Files
 
-- [includes/wp-admin/class-app.php:163](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-app.php#L163)
+- [includes/wp-admin/class-app.php:169](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-app.php#L169)
 ```php
 \apply_filters(
 			'activitypub_app_prerequisite_dependencies',

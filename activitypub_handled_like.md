@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_like', 'my_activitypub_handled_like_callback', 
 
 ## Files
 
-- [includes/handler/class-like.php:71](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-like.php#L71)
+- [includes/handler/class-like.php:75](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-like.php#L75)
 ```php
 \do_action( 'activitypub_handled_like', $like, (array) $user_ids, $success, $result )
 ```

@@ -25,7 +25,7 @@ add_filter( 'activitypub_app_boot_dependencies', 'my_activitypub_app_boot_depend
 
 ## Files
 
-- [includes/wp-admin/class-app.php:358](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-app.php#L358)
+- [includes/wp-admin/class-app.php:372](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/class-app.php#L372)
 ```php
 \apply_filters( 'activitypub_app_boot_dependencies', $dependencies, $routes )
 ```

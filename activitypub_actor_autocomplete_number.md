@@ -25,7 +25,7 @@ add_filter( 'activitypub_actor_autocomplete_number', 'my_activitypub_actor_autoc
 
 ## Files
 
-- [includes/rest/class-actor-autocomplete-controller.php:109](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actor-autocomplete-controller.php#L109)
+- [includes/rest/class-actor-autocomplete-controller.php:111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actor-autocomplete-controller.php#L111)
 ```php
 \apply_filters( 'activitypub_actor_autocomplete_number', 10, $request )
 ```

@@ -27,7 +27,7 @@ add_action( 'activitypub_outbox_created_post', 'my_activitypub_outbox_created_po
 
 ## Files
 
-- [includes/handler/outbox/class-create.php:111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-create.php#L111)
+- [includes/handler/outbox/class-create.php:113](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-create.php#L113)
 ```php
 \do_action( 'activitypub_outbox_created_post', $post->ID, $activity, $user_id, $visibility )
 ```

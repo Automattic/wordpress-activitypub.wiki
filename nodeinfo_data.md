@@ -25,7 +25,7 @@ add_filter( 'nodeinfo_data', 'my_nodeinfo_data_callback', 10, 2 );
 
 ## Files
 
-- [includes/rest/class-nodeinfo-controller.php:178](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-nodeinfo-controller.php#L178)
+- [includes/rest/class-nodeinfo-controller.php:180](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-nodeinfo-controller.php#L180)
 ```php
 \apply_filters( 'nodeinfo_data', $nodeinfo, $version )
 ```
