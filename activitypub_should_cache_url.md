@@ -33,7 +33,7 @@ add_filter( 'activitypub_should_cache_url', 'my_activitypub_should_cache_url_cal
 
 ## Files
 
-- [includes/cache/class-file.php:473](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L473)
+- [includes/cache/class-file.php:611](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L611)
 ```php
 \apply_filters( 'activitypub_should_cache_url', true, $url, $type )
 ```
