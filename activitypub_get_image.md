@@ -32,7 +32,7 @@ add_filter( 'activitypub_get_image', 'my_activitypub_get_image_callback', 10, 3 
 \apply_filters( 'activitypub_get_image', $this->get_attachment_image_src( $id, $image_size ), $id, $image_size )
 ```
 
-- [includes/transformer/class-post.php:319](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L319)
+- [includes/transformer/class-post.php:288](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L288)
 ```php
 \apply_filters(
 			'activitypub_get_image',
@@ -42,7 +42,7 @@ add_filter( 'activitypub_get_image', 'my_activitypub_get_image_callback', 10, 3 
 		)
 ```
 
-- [includes/transformer/class-post.php:387](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L387)
+- [includes/transformer/class-post.php:356](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L356)
 ```php
 \apply_filters(
 			'activitypub_get_image',
