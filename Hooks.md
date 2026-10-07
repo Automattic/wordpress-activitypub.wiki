@@ -209,7 +209,6 @@
 ## class-http.php
 
 - [`activitypub_pre_http_get`](activitypub_pre_http_get) Fires before an HTTP GET request is made.
-- [`activitypub_pre_http_get_remote_object`](activitypub_pre_http_get_remote_object) Filters the preemptive return value of a remote object request.
 - [`activitypub_pre_http_post`](activitypub_pre_http_post) Fires before an HTTP POST request is made.
 - [`activitypub_remote_get_timeout`](activitypub_remote_get_timeout) Filters the timeout duration for remote GET requests in ActivityPub.
 - [`activitypub_remote_post_timeout`](activitypub_remote_post_timeout) Filters the timeout duration for remote POST requests in ActivityPub.
@@ -316,6 +315,11 @@
 - [`activitypub_post_location`](activitypub_post_location) Filter the location Place object for a post.
 - [`activitypub_post_object_type`](activitypub_post_object_type) Filters the ActivityPub object type for a post.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
+
+## class-proxy.php
+
+- [`activitypub_pre_http_get_remote_object`](activitypub_pre_http_get_remote_object) Filters the remote object before the proxy resolves it.
+- [`activitypub_proxy_cache_ttl`](activitypub_proxy_cache_ttl) Filters how long a fetched object stays in the cache.
 
 ## class-query.php
 

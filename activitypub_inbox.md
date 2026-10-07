@@ -29,7 +29,7 @@ add_action( 'activitypub_inbox', 'my_activitypub_inbox_callback', 10, 4 );
 
 ## Files
 
-- [includes/handler/class-announce.php:128](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L128)
+- [includes/handler/class-announce.php:135](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-announce.php#L135)
 ```php
 \do_action( 'activitypub_inbox', $object, (array) $user_ids, $type, $activity )
 ```

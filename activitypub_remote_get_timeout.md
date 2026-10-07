@@ -23,7 +23,7 @@ add_filter( 'activitypub_remote_get_timeout', 'my_activitypub_remote_get_timeout
 
 ## Files
 
-- [includes/class-http.php:163](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L163)
+- [includes/class-http.php:165](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L165)
 ```php
 \apply_filters( 'activitypub_remote_get_timeout', 10 )
 ```

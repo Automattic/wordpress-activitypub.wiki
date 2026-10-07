@@ -32,12 +32,12 @@ add_action( 'activitypub_handled_accept', 'my_activitypub_handled_accept_callbac
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, $success, $result )
 ```
 
-- [includes/handler/class-accept.php:175](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L175)
+- [includes/handler/class-accept.php:181](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L181)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, false, $post )
 ```
 
-- [includes/handler/class-accept.php:186](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L186)
+- [includes/handler/class-accept.php:192](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-accept.php#L192)
 ```php
 \do_action( 'activitypub_handled_accept', $accept, (array) $user_ids, true, $post )
 ```

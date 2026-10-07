@@ -27,12 +27,12 @@ add_action( 'activitypub_handled_update', 'my_activitypub_handled_update_callbac
 
 ## Files
 
-- [includes/handler/class-update.php:132](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L132)
+- [includes/handler/class-update.php:135](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L135)
 ```php
 \do_action( 'activitypub_handled_update', $activity, (array) $user_ids, $success, $result )
 ```
 
-- [includes/handler/class-update.php:186](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L186)
+- [includes/handler/class-update.php:189](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-update.php#L189)
 ```php
 \do_action( 'activitypub_handled_update', $activity, (array) $user_ids, $state, $actor )
 ```
