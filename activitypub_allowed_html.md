@@ -31,7 +31,7 @@ add_filter( 'activitypub_allowed_html', 'my_activitypub_allowed_html_callback' )
 
 ## Files
 
-- [includes/class-sanitize.php:532](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L532)
+- [includes/class-sanitize.php:538](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-sanitize.php#L538)
 ```php
 \apply_filters( 'activitypub_allowed_html', self::get_allowed_html() )
 ```
