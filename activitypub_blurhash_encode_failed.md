@@ -25,7 +25,7 @@ add_action( 'activitypub_blurhash_encode_failed', 'my_activitypub_blurhash_encod
 
 ## Files
 
-- [includes/class-blurhash.php:691](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blurhash.php#L691)
+- [includes/class-blurhash.php:694](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blurhash.php#L694)
 ```php
 \do_action( 'activitypub_blurhash_encode_failed', $attachment_id )
 ```
