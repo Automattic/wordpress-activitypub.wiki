@@ -27,7 +27,7 @@ add_filter( 'activitypub_get_image', 'my_activitypub_get_image_callback', 10, 3 
 
 ## Files
 
-- [includes/transformer/class-base.php:544](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L544)
+- [includes/transformer/class-base.php:556](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L556)
 ```php
 \apply_filters( 'activitypub_get_image', $this->get_attachment_image_src( $id, $image_size ), $id, $image_size )
 ```
