@@ -1,11 +1,15 @@
 
-Fires after an ActivityPub QuoteRequest activity has been handled.
+Fires after an ActivityPub QuoteRequest activity has been answered.
+
+Not fired when the quote post cannot be fetched, since the request is dropped unanswered.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires after an ActivityPub QuoteRequest activity has been handled.
+ * Fires after an ActivityPub QuoteRequest activity has been answered.
+ * 
+ * Not fired when the quote post cannot be fetched, since the request is dropped unanswered.
  *
  * @param array             $activity 
  * @param Activitypub\int[] $user_ids 
@@ -27,7 +31,7 @@ add_action( 'activitypub_handled_quote_request', 'my_activitypub_handled_quote_r
 
 ## Files
 
-- [includes/handler/class-quote-request.php:96](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-quote-request.php#L96)
+- [includes/handler/class-quote-request.php:121](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-quote-request.php#L121)
 ```php
 \do_action( 'activitypub_handled_quote_request', $activity, (array) $user_ids, $state, $content_policy )
 ```
