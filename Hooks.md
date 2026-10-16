@@ -160,7 +160,7 @@
 
 ## class-feature-request.php
 
-- [`activitypub_handled_feature_request`](activitypub_handled_feature_request) Fires after an ActivityPub FeatureRequest activity has been handled.
+- [`activitypub_handled_feature_request`](activitypub_handled_feature_request) Fires after an ActivityPub FeatureRequest activity has been answered.
 
 ## class-file.php
 

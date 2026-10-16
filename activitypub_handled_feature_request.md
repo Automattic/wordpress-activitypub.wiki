@@ -1,11 +1,15 @@
 
-Fires after an ActivityPub FeatureRequest activity has been handled.
+Fires after an ActivityPub FeatureRequest activity has been answered.
+
+Not fired when the featured collection cannot be fetched, since the request is dropped unanswered.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fires after an ActivityPub FeatureRequest activity has been handled.
+ * Fires after an ActivityPub FeatureRequest activity has been answered.
+ * 
+ * Not fired when the featured collection cannot be fetched, since the request is dropped unanswered.
  *
  * @param array             $activity 
  * @param Activitypub\int[] $user_ids 
@@ -27,7 +31,7 @@ add_action( 'activitypub_handled_feature_request', 'my_activitypub_handled_featu
 
 ## Files
 
-- [includes/handler/class-feature-request.php:104](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-feature-request.php#L104)
+- [includes/handler/class-feature-request.php:128](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-feature-request.php#L128)
 ```php
 \do_action( 'activitypub_handled_feature_request', $activity, (array) $user_ids, $state, $policy )
 ```
