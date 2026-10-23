@@ -35,6 +35,17 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 ## Files
 
+- [includes/class-emoji.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L237)
+```php
+\apply_filters(
+				'activitypub_remote_media_url',
+				$url,
+				'emoji',
+				null,
+				array( 'updated' => $tag['updated'] ?? null )
+			)
+```
+
 - [includes/class-blocks.php:638](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L638)
 ```php
 \apply_filters(
@@ -59,17 +70,6 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 - [includes/class-blocks.php:763](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L763)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
-```
-
-- [includes/class-emoji.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L237)
-```php
-\apply_filters(
-				'activitypub_remote_media_url',
-				$url,
-				'emoji',
-				null,
-				array( 'updated' => $tag['updated'] ?? null )
-			)
 ```
 
 - [includes/collection/class-remote-actors.php:1001](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L1001)
