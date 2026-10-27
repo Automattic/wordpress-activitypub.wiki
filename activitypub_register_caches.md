@@ -19,7 +19,7 @@ add_action( 'activitypub_register_caches', 'my_activitypub_register_caches_callb
 
 ## Files
 
-- [includes/class-cache.php:93](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-cache.php#L93)
+- [includes/class-cache.php:98](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-cache.php#L98)
 ```php
 \do_action( 'activitypub_register_caches' )
 ```

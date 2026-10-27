@@ -23,7 +23,7 @@ add_filter( 'activitypub_hide_comments_for', 'my_activitypub_hide_comments_for_c
 
 ## Files
 
-- [includes/class-comment.php:1109](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L1109)
+- [includes/class-comment.php:1128](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L1128)
 ```php
 \apply_filters( 'activitypub_hide_comments_for', $post_types )
 ```

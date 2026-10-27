@@ -234,6 +234,10 @@
 - [`activitypub_interactions_starter_kit_url`](activitypub_interactions_starter_kit_url) Filters the URL used for importing a Starter Kit collection.
 - [`activitypub_interactions_url`](activitypub_interactions_url) Filters the redirect URL.
 
+## class-interactions.php
+
+- [`activitypub_comment_image_limit`](activitypub_comment_image_limit) Filters the maximum number of image attachments displayed in a Fediverse comment.
+
 ## class-like.php
 
 - [`activitypub_handled_like`](activitypub_handled_like) Fires after an ActivityPub Like activity has been handled.

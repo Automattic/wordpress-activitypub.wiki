@@ -29,7 +29,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 ## Parameters
 
 - *`string`* `$url` The remote avatar URL.
-- *`string`* `$string_context_the_context` Other variable names: `$emoji`, `$media`, `$audio`, `$video`, `$avatar`
+- *`string`* `$string_context_the_context` Other variable names: `$emoji`, `$cache_context`, `$audio`, `$video`, `$avatar`
 - *`int|null`* `$entity_id` The entity ID (actor post ID, post ID, or null for emoji).
 - *`array`* `$options` Additional options.
 
@@ -46,7 +46,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 			)
 ```
 
-- [includes/class-blocks.php:638](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L638)
+- [includes/class-blocks.php:643](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L643)
 ```php
 \apply_filters(
 			'activitypub_remote_media_url',
@@ -57,17 +57,17 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 		)
 ```
 
-- [includes/class-blocks.php:681](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L681)
+- [includes/class-blocks.php:696](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L696)
 ```php
-\apply_filters( 'activitypub_remote_media_url', $url, 'media', $entity_id, array() )
+\apply_filters( 'activitypub_remote_media_url', $url, $cache_context, $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:722](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L722)
+- [includes/class-blocks.php:779](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L779)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'audio', $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:763](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L763)
+- [includes/class-blocks.php:820](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L820)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
 ```
