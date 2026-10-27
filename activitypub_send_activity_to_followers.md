@@ -29,7 +29,7 @@ add_filter( 'activitypub_send_activity_to_followers', 'my_activitypub_send_activ
 
 ## Files
 
-- [includes/class-dispatcher.php:529](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L529)
+- [includes/class-dispatcher.php:538](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L538)
 ```php
 \apply_filters( 'activitypub_send_activity_to_followers', $send, $activity, $outbox_item->post_author, $outbox_item )
 ```

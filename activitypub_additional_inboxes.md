@@ -27,7 +27,7 @@ add_filter( 'activitypub_additional_inboxes', 'my_activitypub_additional_inboxes
 
 ## Files
 
-- [includes/class-dispatcher.php:399](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L399)
+- [includes/class-dispatcher.php:408](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-dispatcher.php#L408)
 ```php
 \apply_filters( 'activitypub_additional_inboxes', array(), $actor_id, $activity )
 ```
