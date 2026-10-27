@@ -1,9 +1,8 @@
 
 Filters the hosts a signature may legitimately have been made out to.
 
-Sites whose proxy terminates on a name other than `home_url()` add it here.
-Write them the way they appear in a URL; they are folded before they are
-compared.
+Sites reached under a name other than `home_url()`, for example behind a proxy, add it
+here. Write them the way they appear in a URL; they are folded before they are compared.
 
 ## Auto-generated Example
 
@@ -11,9 +10,8 @@ compared.
 /**
  * Filters the hosts a signature may legitimately have been made out to.
  * 
- * Sites whose proxy terminates on a name other than `home_url()` add it here.
- * Write them the way they appear in a URL; they are folded before they are
- * compared.
+ * Sites reached under a name other than `home_url()`, for example behind a proxy, add it
+ * here. Write them the way they appear in a URL; they are folded before they are compared.
  *
  * @param Activitypub\string[] $hosts 
  * @return Activitypub\string[] The filtered value.
@@ -31,12 +29,9 @@ add_filter( 'activitypub_signature_original_hosts', 'my_activitypub_signature_or
 
 ## Files
 
-- [includes/signature/class-http-signature-draft.php:314](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/signature/class-http-signature-draft.php#L314)
+- [includes/functions-url.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-url.php#L187)
 ```php
-\apply_filters(
-					'activitypub_signature_original_hosts',
-					array( home_host() )
-				)
+\apply_filters( 'activitypub_signature_original_hosts', array( home_host() ) )
 ```
 
 

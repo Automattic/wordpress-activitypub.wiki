@@ -202,10 +202,6 @@
 - [`activitypub_register_handlers`](activitypub_register_handlers) Register additional handlers.
 - [`activitypub_register_outbox_handlers`](activitypub_register_outbox_handlers) Register additional outbox handlers.
 
-## class-http-signature-draft.php
-
-- [`activitypub_signature_original_hosts`](activitypub_signature_original_hosts) Filters the hosts a signature may legitimately have been made out to.
-
 ## class-http.php
 
 - [`activitypub_pre_http_get`](activitypub_pre_http_get) Fires before an HTTP GET request is made.
@@ -462,6 +458,7 @@
 ## functions-url.php
 
 - [`activitypub_get_upload_baseurl`](activitypub_get_upload_baseurl) Filters the upload base URL.
+- [`activitypub_signature_original_hosts`](activitypub_signature_original_hosts) Filters the hosts a signature may legitimately have been made out to.
 - [`pre_activitypub_get_upload_baseurl`](pre_activitypub_get_upload_baseurl) Early filter to allow plugins to set the upload base URL.
 
 ## functions-user.php
