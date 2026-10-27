@@ -23,7 +23,7 @@ add_filter( 'pre_activitypub_get_upload_baseurl', 'my_pre_activitypub_get_upload
 
 ## Files
 
-- [includes/functions-url.php:239](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-url.php#L239)
+- [includes/functions-url.php:273](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-url.php#L273)
 ```php
 \apply_filters( 'pre_activitypub_get_upload_baseurl', false )
 ```
