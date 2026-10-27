@@ -29,7 +29,7 @@ add_filter( 'activitypub_signature_original_hosts', 'my_activitypub_signature_or
 
 ## Files
 
-- [includes/functions-url.php:187](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-url.php#L187)
+- [includes/functions-url.php:192](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-url.php#L192)
 ```php
 \apply_filters( 'activitypub_signature_original_hosts', array( home_host() ) )
 ```
