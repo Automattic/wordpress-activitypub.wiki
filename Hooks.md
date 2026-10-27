@@ -246,6 +246,7 @@
 ## class-litespeed-cache.php
 
 - [`activitypub_litespeed_cache_htaccess_file`](activitypub_litespeed_cache_htaccess_file) Filter the htaccess file path.
+- [`litespeed_control_set_nocache`](litespeed_control_set_nocache)
 
 ## class-mailer.php
 
