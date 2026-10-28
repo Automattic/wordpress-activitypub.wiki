@@ -4,9 +4,9 @@
 /**
  * Callback function for the 'litespeed_control_set_nocache' action.
  *
- * @param string $activitypub__accept_order_and_quality_disagree 
+ * @param string $activitypub__cache_bucket_and_request_disagree 
  */
-function my_litespeed_control_set_nocache_callback( string $activitypub__accept_order_and_quality_disagree ) {
+function my_litespeed_control_set_nocache_callback( string $activitypub__cache_bucket_and_request_disagree ) {
     // Your code here.
 }
 add_action( 'litespeed_control_set_nocache', 'my_litespeed_control_set_nocache_callback' );
@@ -14,13 +14,13 @@ add_action( 'litespeed_control_set_nocache', 'my_litespeed_control_set_nocache_c
 
 ## Parameters
 
-- *`string`* `$activitypub__accept_order_and_quality_disagree`
+- *`string`* `$activitypub__cache_bucket_and_request_disagree`
 
 ## Files
 
-- [integration/class-litespeed-cache.php:99](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-litespeed-cache.php#L99)
+- [integration/class-litespeed-cache.php:104](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-litespeed-cache.php#L104)
 ```php
-\do_action( 'litespeed_control_set_nocache', 'ActivityPub: Accept order and quality disagree' )
+\do_action( 'litespeed_control_set_nocache', 'ActivityPub: cache bucket and request disagree' )
 ```
 
 

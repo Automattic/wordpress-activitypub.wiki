@@ -23,7 +23,7 @@ add_filter( 'activitypub_litespeed_cache_htaccess_file', 'my_activitypub_litespe
 
 ## Files
 
-- [integration/class-litespeed-cache.php:266](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-litespeed-cache.php#L266)
+- [integration/class-litespeed-cache.php:271](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-litespeed-cache.php#L271)
 ```php
 \apply_filters( 'activitypub_litespeed_cache_htaccess_file', $htaccess_file )
 ```
