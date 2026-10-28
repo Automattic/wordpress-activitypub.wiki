@@ -20,9 +20,12 @@
 
 - [~~`activitypub_inbox_post`~~](activitypub_inbox_post) **DEPRECATED** Use `activitypub_rest_inbox_post` instead
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filter the ActivityPub inbox array.
+- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_post`](activitypub_rest_inbox_post) Action triggered after the ActivityPub inbox has been created and sent to the client.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Action triggered prior to the ActivityPub inbox being created and sent to the client.
 - [`activitypub_rest_inbox_query`](activitypub_rest_inbox_query) Filters WP_Query arguments when querying Inbox items via the REST API.
+- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
+- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-actors.php
 
@@ -32,7 +35,6 @@
 ## class-announce.php
 
 - [`activitypub_handled_announce`](activitypub_handled_announce) Fires after an ActivityPub Announce activity has been handled.
-- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
 - [`activitypub_outbox_announce_sent`](activitypub_outbox_announce_sent) Fires after an outgoing Announce activity has been processed.
 
 ## class-app.php
@@ -58,8 +60,6 @@
 ## class-base.php
 
 - [`activitypub_attachment`](activitypub_attachment) Filter the attachment for a post.
-- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
-- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
 - [`activitypub_get_image_post`](activitypub_get_image_post) Hook into the image retrieval process. After image retrieval.
 - [`activitypub_get_image_pre`](activitypub_get_image_pre) Hook into the image retrieval process. Before image retrieval.
 - [`activitypub_image_exif`](activitypub_image_exif) Filter the EXIF data for an image attachment.
@@ -69,11 +69,12 @@
 
 ## class-blocked-actors.php
 
+- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when a domain or keyword is blocked.
 - [`activitypub_blocked_actors_row_actions`](activitypub_blocked_actors_row_actions) Filters the array of row action links on the Blocked Actors list table.
+- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when a domain or keyword is unblocked.
 
 ## class-blog.php
 
-- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 - [`activitypub_default_blog_username`](activitypub_default_blog_username) Filters the default blog username.
 
 ## class-blurhash.php
@@ -85,6 +86,13 @@
 - [`activitypub_register_caches`](activitypub_register_caches) Fires after all built-in cache handlers are registered.
 - [`activitypub_remote_cache_enabled`](activitypub_remote_cache_enabled) Filters whether remote media caching is enabled.
 - [~~`activitypub_sideloading_enabled`~~](activitypub_sideloading_enabled) **DEPRECATED** Use `activitypub_remote_cache_enabled` instead
+
+## class-cli.php
+
+- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
+- [`activitypub_inbox`](activitypub_inbox) ActivityPub inbox action.
+- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 
 ## class-client.php
 
@@ -110,7 +118,6 @@
 - [`activitypub_federation_warning`](activitypub_federation_warning) Filters the warning message shown to logged-in users without ActivityPub capability.
 - [`activitypub_hide_comments_for`](activitypub_hide_comments_for) Filters the list of post types to hide comments for.
 - [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
-- [`activitypub_the_content`](activitypub_the_content) Filters the post content after it was transformed for ActivityPub.
 
 ## class-create.php
 
@@ -140,7 +147,7 @@
 ## class-emoji.php
 
 - [`activitypub_pre_import_emoji`](activitypub_pre_import_emoji) Filters the result of emoji import before processing.
-- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote media URL before use.
+- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote video URL for caching.
 - [`activitypub_validate_emoji_src`](activitypub_validate_emoji_src) Filters whether a remote emoji URL is valid.
 
 ## class-enable-mastodon-apps.php
@@ -215,12 +222,8 @@
 
 - [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
 - [`activitypub_inbox_shared_{$type}`](activitypub_inbox_shared_{$type}) ActivityPub shared inbox action for specific activity types.
-- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 - [`activitypub_max_remote_recipient_fetches`](activitypub_max_remote_recipient_fetches) Filters the maximum number of remote recipient URLs that can be
 - [`activitypub_remote_recipient_fetch_cap_reached`](activitypub_remote_recipient_fetch_cap_reached) Fires when an incoming activity hits the remote recipient fetch cap.
-- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
-- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
-- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-interaction-controller.php
 
@@ -264,9 +267,7 @@
 ## class-moderation.php
 
 - [`activitypub_add_site_block`](activitypub_add_site_block) Fired when a domain or keyword is blocked site-wide.
-- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when an actor is blocked.
 - [`activitypub_remove_site_block`](activitypub_remove_site_block) Fired when a domain or keyword is unblocked site-wide.
-- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when an actor is unblocked.
 
 ## class-moderators-controller.php
 
@@ -312,9 +313,12 @@
 - [`activitypub_attachment_ids`](activitypub_attachment_ids) Filter the attachment IDs for a post.
 - [`activitypub_attachments`](activitypub_attachments) Filter the attachments for a post.
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
+- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the comment.
+- [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
 - [`activitypub_post_location`](activitypub_post_location) Filter the location Place object for a post.
 - [`activitypub_post_object_type`](activitypub_post_object_type) Filters the ActivityPub object type for a post.
+- [`activitypub_the_content`](activitypub_the_content) Filter the content of the comment.
 - [`filter_media_by_object_type`](filter_media_by_object_type) Filter the object type for media attachments.
 
 ## class-proxy.php
@@ -352,8 +356,6 @@
 ## class-scheduler.php
 
 - [`activitypub_cleanup_remote_actors_number`](activitypub_cleanup_remote_actors_number) Filter the number of remote Actors to clean up.
-- [`activitypub_handled_inbox`](activitypub_handled_inbox) Fires after an ActivityPub Inbox activity has been handled.
-- [`activitypub_handled_inbox_{$type}`](activitypub_handled_inbox_{$type}) Fires after an ActivityPub Inbox activity has been handled.
 - [`activitypub_register_schedulers`](activitypub_register_schedulers) Register additional schedulers.
 - [`activitypub_scheduler_async_batch_pause`](activitypub_scheduler_async_batch_pause) Filters the pause between async batches (in seconds).
 - [`activitypub_update_remote_actors_number`](activitypub_update_remote_actors_number) Filter the number of remote Actors to update.
@@ -398,6 +400,10 @@
 
 - [`activitypub_handled_update`](activitypub_handled_update) Fires after an ActivityPub Update activity has been handled.
 - [`activitypub_outbox_updated_post`](activitypub_outbox_updated_post) Fires after a post has been updated from an outgoing Update activity.
+
+## class-user.php
+
+- [`activitypub_construct_model_actor`](activitypub_construct_model_actor) Fires when a model actor is constructed.
 
 ## class-webfinger-controller.php
 
