@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_move', 'my_activitypub_handled_move_callback', 
 
 ## Files
 
-- [includes/handler/class-move.php:106](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-move.php#L106)
+- [includes/handler/class-move.php:132](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-move.php#L132)
 ```php
 \do_action( 'activitypub_handled_move', $activity, (array) $user_ids, $success, $result )
 ```
