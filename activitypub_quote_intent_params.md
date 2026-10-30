@@ -23,7 +23,7 @@ add_filter( 'activitypub_quote_intent_params', 'my_activitypub_quote_intent_para
 
 ## Files
 
-- [includes/functions-post.php:562](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L562)
+- [includes/functions-post.php:576](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L576)
 ```php
 \apply_filters( 'activitypub_quote_intent_params', array() )
 ```
