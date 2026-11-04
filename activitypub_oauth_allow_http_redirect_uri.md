@@ -24,7 +24,7 @@ add_filter( 'activitypub_oauth_allow_http_redirect_uri', 'my_activitypub_oauth_a
 
 ## Files
 
-- [includes/oauth/class-client.php:901](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/oauth/class-client.php#L901)
+- [includes/oauth/class-client.php:905](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/oauth/class-client.php#L905)
 ```php
 \apply_filters( 'activitypub_oauth_allow_http_redirect_uri', false, $uri, $parsed )
 ```
