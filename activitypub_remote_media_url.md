@@ -29,7 +29,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 ## Files
 
-- [includes/class-emoji.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L237)
+- [includes/class-emoji.php:250](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L250)
 ```php
 \apply_filters(
 				'activitypub_remote_media_url',

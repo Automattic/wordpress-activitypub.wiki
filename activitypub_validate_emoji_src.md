@@ -31,7 +31,7 @@ add_filter( 'activitypub_validate_emoji_src', 'my_activitypub_validate_emoji_src
 
 ## Files
 
-- [includes/class-emoji.php:167](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L167)
+- [includes/class-emoji.php:169](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L169)
 ```php
 \apply_filters( 'activitypub_validate_emoji_src', $allow_remote, $value )
 ```
