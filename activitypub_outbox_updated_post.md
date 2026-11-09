@@ -25,7 +25,7 @@ add_action( 'activitypub_outbox_updated_post', 'my_activitypub_outbox_updated_po
 
 ## Files
 
-- [includes/handler/outbox/class-update.php:112](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-update.php#L112)
+- [includes/handler/outbox/class-update.php:119](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/outbox/class-update.php#L119)
 ```php
 \do_action( 'activitypub_outbox_updated_post', $post->ID, $activity, $user_id )
 ```
