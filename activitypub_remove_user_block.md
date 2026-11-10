@@ -25,9 +25,9 @@ add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_c
 
 ## Files
 
-- [includes/collection/class-blocked-actors.php:77](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-blocked-actors.php#L77)
+- [includes/collection/class-blocked-actors.php:79](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-blocked-actors.php#L79)
 ```php
-\do_action( 'activitypub_remove_user_block', $actor_post->guid, Moderation::TYPE_ACTOR, $user_id )
+\do_action( 'activitypub_remove_user_block', unescape_guid( $actor_post->guid ), Moderation::TYPE_ACTOR, $user_id )
 ```
 
 - [includes/class-moderation.php:290](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L290)
