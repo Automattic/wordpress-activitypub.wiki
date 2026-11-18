@@ -29,7 +29,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 ## Files
 
-- [includes/class-blocks.php:645](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L645)
+- [includes/class-blocks.php:648](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L648)
 ```php
 \apply_filters(
 			'activitypub_remote_media_url',
@@ -40,17 +40,17 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 		)
 ```
 
-- [includes/class-blocks.php:698](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L698)
+- [includes/class-blocks.php:701](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L701)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, $cache_context, $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:781](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L781)
+- [includes/class-blocks.php:784](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L784)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'audio', $entity_id, array() )
 ```
 
-- [includes/class-blocks.php:822](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L822)
+- [includes/class-blocks.php:825](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-blocks.php#L825)
 ```php
 \apply_filters( 'activitypub_remote_media_url', $url, 'video', $entity_id, array() )
 ```
@@ -60,7 +60,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 \apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
 ```
 
-- [includes/class-emoji.php:250](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L250)
+- [includes/class-emoji.php:262](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L262)
 ```php
 \apply_filters(
 				'activitypub_remote_media_url',
