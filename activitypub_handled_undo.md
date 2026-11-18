@@ -10,9 +10,9 @@ Fires after an ActivityPub Undo activity has been handled.
  * @param array             $activity 
  * @param Activitypub\int[] $user_ids 
  * @param bool              $success 
- * @param WP_Comment|string $result 
+ * @param bool|\WP_Error    $result 
  */
-function my_activitypub_handled_undo_callback( array $activity, Activitypub\int[] $user_ids, bool $success, WP_Comment|string $result ) {
+function my_activitypub_handled_undo_callback( array $activity, Activitypub\int[] $user_ids, bool $success, bool|\WP_Error $result ) {
     // Your code here.
 }
 add_action( 'activitypub_handled_undo', 'my_activitypub_handled_undo_callback', 10, 4 );
@@ -23,11 +23,11 @@ add_action( 'activitypub_handled_undo', 'my_activitypub_handled_undo_callback', 
 - *`array`* `$activity` The ActivityPub activity data.
 - *`Activitypub\int[]`* `$user_ids` The local user IDs.
 - *`bool`* `$success` True on success, false on failure.
-- *`WP_Comment|string`* `$result` The target, based on the activity that is being undone.
+- *`bool|\WP_Error`* `$result` Whether the follower or the comment was removed, or the error why not.
 
 ## Files
 
-- [includes/handler/class-undo.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-undo.php#L69)
+- [includes/handler/class-undo.php:94](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-undo.php#L94)
 ```php
 \do_action( 'activitypub_handled_undo', $activity, (array) $user_ids, $success, $result )
 ```
