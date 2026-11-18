@@ -29,7 +29,7 @@ add_filter( 'activitypub_preserve_ap_post', 'my_activitypub_preserve_ap_post_cal
 
 ## Files
 
-- [includes/collection/class-remote-posts.php:718](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-posts.php#L718)
+- [includes/collection/class-remote-posts.php:716](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-posts.php#L716)
 ```php
 \apply_filters( 'activitypub_preserve_ap_post', false, $post_id )
 ```

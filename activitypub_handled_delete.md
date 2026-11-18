@@ -27,17 +27,17 @@ add_action( 'activitypub_handled_delete', 'my_activitypub_handled_delete_callbac
 
 ## Files
 
-- [includes/handler/class-delete.php:185](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L185)
+- [includes/handler/class-delete.php:204](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L204)
 ```php
 \do_action( 'activitypub_handled_delete', $activity, (array) $user_ids, true, $post )
 ```
 
-- [includes/handler/class-delete.php:215](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L215)
+- [includes/handler/class-delete.php:237](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L237)
 ```php
 \do_action( 'activitypub_handled_delete', $activity, (array) $user_ids, $success, $result )
 ```
 
-- [includes/handler/class-delete.php:238](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L238)
+- [includes/handler/class-delete.php:260](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-delete.php#L260)
 ```php
 \do_action( 'activitypub_handled_delete', $activity, (array) $user_ids, $success, $result )
 ```
