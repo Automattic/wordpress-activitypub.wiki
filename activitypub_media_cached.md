@@ -33,7 +33,7 @@ add_action( 'activitypub_media_cached', 'my_activitypub_media_cached_callback', 
 
 ## Files
 
-- [includes/cache/class-file.php:292](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L292)
+- [includes/cache/class-file.php:327](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L327)
 ```php
 \do_action( 'activitypub_media_cached', $local_url, $url, $entity_id, static::get_type(), $file_path )
 ```
