@@ -37,7 +37,7 @@ add_filter( 'activitypub_followers_row_actions', 'my_activitypub_followers_row_a
 
 ## Files
 
-- [includes/wp-admin/table/class-followers.php:457](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/table/class-followers.php#L457)
+- [includes/wp-admin/table/class-followers.php:462](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/wp-admin/table/class-followers.php#L462)
 ```php
 \apply_filters( 'activitypub_followers_row_actions', $actions, $item )
 ```
