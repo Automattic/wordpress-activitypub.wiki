@@ -7,6 +7,10 @@
 
 - [`activitypub_handled_accept`](activitypub_handled_accept) This action is documented in includes/handler/class-accept.php
 
+## class-activity-object.php
+
+- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
+
 ## class-actor-autocomplete-controller.php
 
 - [`activitypub_actor_autocomplete_min_length`](activitypub_actor_autocomplete_min_length) Filters the minimum number of characters required before actors are searched.
@@ -19,10 +23,14 @@
 ## class-actors-inbox-controller.php
 
 - [~~`activitypub_inbox_post`~~](activitypub_inbox_post) **DEPRECATED** Use `activitypub_rest_inbox_post` instead
+- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 - [`activitypub_rest_inbox_array`](activitypub_rest_inbox_array) Filter the ActivityPub inbox array.
+- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity for specific user.
 - [`activitypub_rest_inbox_post`](activitypub_rest_inbox_post) Action triggered after the ActivityPub inbox has been created and sent to the client.
 - [`activitypub_rest_inbox_pre`](activitypub_rest_inbox_pre) Action triggered prior to the ActivityPub inbox being created and sent to the client.
 - [`activitypub_rest_inbox_query`](activitypub_rest_inbox_query) Filters WP_Query arguments when querying Inbox items via the REST API.
+- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
+- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-actors.php
 
@@ -40,10 +48,6 @@
 - [`activitypub_app_boot_dependencies`](activitypub_app_boot_dependencies) Filters the ActivityPub app loader module dependencies.
 - [`activitypub_app_prerequisite_dependencies`](activitypub_app_prerequisite_dependencies) Filters the ActivityPub app prerequisite script dependencies.
 - [`activitypub_app_routes`](activitypub_app_routes) Filters the ActivityPub app route registry.
-
-## class-application-controller.php
-
-- [`activitypub_activity_object_array`](activitypub_activity_object_array) Filter the array of the ActivityPub object.
 
 ## class-arrive.php
 
@@ -71,7 +75,13 @@
 
 ## class-blocked-actors.php
 
+- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when a domain or keyword is blocked.
 - [`activitypub_blocked_actors_row_actions`](activitypub_blocked_actors_row_actions) Filters the array of row action links on the Blocked Actors list table.
+- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when a domain or keyword is unblocked.
+
+## class-blocks.php
+
+- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote media URL for caching.
 
 ## class-blog.php
 
@@ -108,7 +118,6 @@
 - [`activitypub_comment_attachments`](activitypub_comment_attachments) Filter the attachments for a comment.
 - [`activitypub_comment_reply_link`](activitypub_comment_reply_link) Filters the HTML markup for the ActivityPub remote comment reply container.
 - [`activitypub_excluded_comment_types`](activitypub_excluded_comment_types) Filters the comment types excluded from the comment count.
-- [`activitypub_extract_mentions`](activitypub_extract_mentions) Filter the mentions in the post content.
 - [`activitypub_federation_warning`](activitypub_federation_warning) Filters the warning message shown to logged-in users without ActivityPub capability.
 - [`activitypub_hide_comments_for`](activitypub_hide_comments_for) Filters the list of post types to hide comments for.
 - [`activitypub_max_image_attachments`](activitypub_max_image_attachments) Filters the maximum number of media attachments allowed in a post.
@@ -195,6 +204,7 @@
 
 ## class-generic-object.php
 
+- [`activitypub_activity_object_array`](activitypub_activity_object_array) This filter is documented in includes/activity/class-generic-object.php
 - [`activitypub_json_encode_options`](activitypub_json_encode_options) Options to be passed to json_encode().
 
 ## class-handler.php
@@ -215,12 +225,8 @@
 
 - [`activitypub_inbox_shared`](activitypub_inbox_shared) ActivityPub shared inbox action.
 - [`activitypub_inbox_shared_{$type}`](activitypub_inbox_shared_{$type}) ActivityPub shared inbox action for specific activity types.
-- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 - [`activitypub_max_remote_recipient_fetches`](activitypub_max_remote_recipient_fetches) Filters the maximum number of remote recipient URLs that can be
 - [`activitypub_remote_recipient_fetch_cap_reached`](activitypub_remote_recipient_fetch_cap_reached) Fires when an incoming activity hits the remote recipient fetch cap.
-- [`activitypub_rest_inbox_disallowed`](activitypub_rest_inbox_disallowed) ActivityPub inbox disallowed activity.
-- [`activitypub_skip_inbox_storage`](activitypub_skip_inbox_storage) Filter to skip inbox storage.
-- [`activitypub_validate_object`](activitypub_validate_object) Filter the ActivityPub object validation.
 
 ## class-interaction-controller.php
 
@@ -264,9 +270,7 @@
 ## class-moderation.php
 
 - [`activitypub_add_site_block`](activitypub_add_site_block) Fired when a domain or keyword is blocked site-wide.
-- [`activitypub_add_user_block`](activitypub_add_user_block) Fired when an actor is blocked.
 - [`activitypub_remove_site_block`](activitypub_remove_site_block) Fired when a domain or keyword is unblocked site-wide.
-- [`activitypub_remove_user_block`](activitypub_remove_user_block) Fired when an actor is unblocked.
 
 ## class-moderators-controller.php
 
@@ -337,10 +341,6 @@
 ## class-reject.php
 
 - [`activitypub_handled_reject`](activitypub_handled_reject) This action is documented in includes/handler/class-reject.php
-
-## class-remote-actors.php
-
-- [`activitypub_remote_media_url`](activitypub_remote_media_url) Filters a remote video URL for caching.
 
 ## class-remote-posts.php
 
