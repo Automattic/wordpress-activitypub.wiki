@@ -35,12 +35,12 @@ add_filter( 'activitypub_skip_inbox_storage', 'my_activitypub_skip_inbox_storage
 
 ## Files
 
-- [includes/rest/class-actors-inbox-controller.php:463](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L463)
+- [includes/rest/class-inbox-controller.php:258](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L258)
 ```php
 \apply_filters( 'activitypub_skip_inbox_storage', false, $data )
 ```
 
-- [includes/rest/class-inbox-controller.php:258](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-inbox-controller.php#L258)
+- [includes/rest/class-actors-inbox-controller.php:463](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-actors-inbox-controller.php#L463)
 ```php
 \apply_filters( 'activitypub_skip_inbox_storage', false, $data )
 ```
