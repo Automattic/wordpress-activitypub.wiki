@@ -27,7 +27,7 @@ add_filter( 'activitypub_proxy_cache_ttl', 'my_activitypub_proxy_cache_ttl_callb
 
 ## Files
 
-- [includes/class-proxy.php:159](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-proxy.php#L159)
+- [includes/class-proxy.php:161](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-proxy.php#L161)
 ```php
 \apply_filters( 'activitypub_proxy_cache_ttl', (int) $args['ttl'], $url, $object )
 ```

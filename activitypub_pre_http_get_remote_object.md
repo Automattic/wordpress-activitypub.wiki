@@ -29,7 +29,7 @@ add_filter( 'activitypub_pre_http_get_remote_object', 'my_activitypub_pre_http_g
 
 ## Files
 
-- [includes/class-proxy.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-proxy.php#L69)
+- [includes/class-proxy.php:71](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-proxy.php#L71)
 ```php
 \apply_filters( 'activitypub_pre_http_get_remote_object', null, $id )
 ```
