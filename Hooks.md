@@ -389,6 +389,10 @@
 
 - [`activitypub_surge_cache_config_file`](activitypub_surge_cache_config_file) Filter the config file path.
 
+## class-throttle.php
+
+- [`activitypub_rate_limit`](activitypub_rate_limit) Filters how many uses a caller has per window.
+
 ## class-tombstone.php
 
 - [`activitypub_pre_http_is_tombstone`](activitypub_pre_http_is_tombstone) Fires before checking if the URL is a tombstone.
@@ -522,10 +526,6 @@
 ## trait-language-map.php
 
 - [`activitypub_preferred_languages`](activitypub_preferred_languages) Filters the preferred language codes for language map resolution.
-
-## trait-rate-limit.php
-
-- [`activitypub_rate_limit`](activitypub_rate_limit) Filters how many requests a caller may make per minute.
 
 ## trait-verification.php
 
