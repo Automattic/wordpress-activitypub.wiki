@@ -23,7 +23,7 @@ add_filter( 'activitypub_actor_extra_fields_limit', 'my_activitypub_actor_extra_
 
 ## Files
 
-- [includes/collection/class-extra-fields.php:50](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L50)
+- [includes/collection/class-extra-fields.php:60](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L60)
 ```php
 \apply_filters( 'activitypub_actor_extra_fields_limit', 20 )
 ```

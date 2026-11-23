@@ -25,7 +25,7 @@ add_filter( 'activitypub_extra_field_content', 'my_activitypub_extra_field_conte
 
 ## Files
 
-- [includes/collection/class-extra-fields.php:95](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L95)
+- [includes/collection/class-extra-fields.php:105](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-extra-fields.php#L105)
 ```php
 \apply_filters( 'activitypub_extra_field_content', $content, $post )
 ```
