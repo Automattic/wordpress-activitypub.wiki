@@ -27,7 +27,7 @@ add_action( 'added_post_meta', 'my_added_post_meta_callback' );
 
 ## Files
 
-- [includes/class-migration.php:1107](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-migration.php#L1107)
+- [includes/class-migration.php:1112](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-migration.php#L1112)
 ```php
 \do_action( 'added_post_meta', ...$meta )
 ```
