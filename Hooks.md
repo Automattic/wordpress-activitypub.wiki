@@ -312,6 +312,8 @@
 - [`activitypub_attachment_ids`](activitypub_attachment_ids) Filter the attachment IDs for a post.
 - [`activitypub_attachments`](activitypub_attachments) Filter the attachments for a post.
 - [`activitypub_before_get_content`](activitypub_before_get_content) Provides an action hook so plugins can add their own hooks/filters before AP content is generated.
+- [`activitypub_block_class`](activitypub_block_class) Filters the class that tells that a block's own markup is in its output.
+- [`activitypub_block_media`](activitypub_block_media) Filters the media of a block, so that a plugin can add the media of its own blocks.
 - [`activitypub_get_image`](activitypub_get_image) Filter the image URL returned for each post.
 - [`activitypub_object_content_template`](activitypub_object_content_template) Filters the template used to generate ActivityPub object content.
 - [`activitypub_post_location`](activitypub_post_location) Filter the location Place object for a post.
