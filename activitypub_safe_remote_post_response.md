@@ -27,7 +27,7 @@ add_action( 'activitypub_safe_remote_post_response', 'my_activitypub_safe_remote
 
 ## Files
 
-- [includes/class-http.php:96](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L96)
+- [includes/class-http.php:110](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L110)
 ```php
 \do_action( 'activitypub_safe_remote_post_response', $response, $url, $body, $user_id )
 ```

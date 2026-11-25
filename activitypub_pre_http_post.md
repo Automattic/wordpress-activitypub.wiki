@@ -25,7 +25,7 @@ add_action( 'activitypub_pre_http_post', 'my_activitypub_pre_http_post_callback'
 
 ## Files
 
-- [includes/class-http.php:35](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L35)
+- [includes/class-http.php:49](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-http.php#L49)
 ```php
 \do_action( 'activitypub_pre_http_post', $url, $body, $user_id )
 ```
