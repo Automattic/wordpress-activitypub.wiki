@@ -23,7 +23,7 @@ add_action( 'activitypub_move_failed', 'my_activitypub_move_failed_callback', 10
 
 ## Files
 
-- [includes/class-move.php:384](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-move.php#L384)
+- [includes/class-move.php:421](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-move.php#L421)
 ```php
 \do_action( 'activitypub_move_failed', $result, $actor_id )
 ```
