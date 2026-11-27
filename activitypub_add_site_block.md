@@ -23,12 +23,12 @@ add_action( 'activitypub_add_site_block', 'my_activitypub_add_site_block_callbac
 
 ## Files
 
-- [includes/class-moderation.php:339](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L339)
+- [includes/class-moderation.php:340](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L340)
 ```php
 \do_action( 'activitypub_add_site_block', $value, $type )
 ```
 
-- [includes/class-moderation.php:377](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L377)
+- [includes/class-moderation.php:378](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L378)
 ```php
 \do_action( 'activitypub_add_site_block', $value, $type )
 ```

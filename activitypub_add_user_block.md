@@ -25,7 +25,7 @@ add_action( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callbac
 
 ## Files
 
-- [includes/class-moderation.php:253](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L253)
+- [includes/class-moderation.php:254](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L254)
 ```php
 \do_action( 'activitypub_add_user_block', $value, $type, $user_id )
 ```
