@@ -31,7 +31,7 @@ add_filter( 'activitypub_remote_media_url', 'my_activitypub_remote_media_url_cal
 
 - [includes/collection/class-remote-actors.php:1139](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-remote-actors.php#L1139)
 ```php
-\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', $id, array() )
+\apply_filters( 'activitypub_remote_media_url', $remote_avatar_url, 'avatar', unescape_guid( $post->guid ), array() )
 ```
 
 - [includes/class-emoji.php:262](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-emoji.php#L262)
