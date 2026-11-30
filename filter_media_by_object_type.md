@@ -29,7 +29,7 @@ add_filter( 'filter_media_by_object_type', 'my_filter_media_by_object_type_callb
 
 ## Files
 
-- [includes/transformer/class-post.php:1190](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1190)
+- [includes/transformer/class-post.php:1231](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1231)
 ```php
 \apply_filters( 'filter_media_by_object_type', \strtolower( $type ), $item )
 ```

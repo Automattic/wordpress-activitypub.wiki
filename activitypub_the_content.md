@@ -34,7 +34,7 @@ add_filter( 'activitypub_the_content', 'my_activitypub_the_content_callback', 10
 \apply_filters( 'activitypub_the_content', $content, $comment )
 ```
 
-- [includes/transformer/class-post.php:640](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L640)
+- [includes/transformer/class-post.php:681](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L681)
 ```php
 \apply_filters( 'activitypub_the_content', $content, $post )
 ```

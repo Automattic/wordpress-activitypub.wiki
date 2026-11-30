@@ -25,7 +25,7 @@ add_filter( 'activitypub_block_class', 'my_activitypub_block_class_callback', 10
 
 ## Files
 
-- [includes/transformer/class-post.php:997](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L997)
+- [includes/transformer/class-post.php:1038](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1038)
 ```php
 \apply_filters( 'activitypub_block_class', \wp_get_block_default_classname( $block['blockName'] ), $block['blockName'] )
 ```

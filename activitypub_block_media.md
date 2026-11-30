@@ -35,7 +35,7 @@ add_filter( 'activitypub_block_media', 'my_activitypub_block_media_callback', 10
 
 ## Files
 
-- [includes/transformer/class-post.php:1070](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1070)
+- [includes/transformer/class-post.php:1111](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L1111)
 ```php
 \apply_filters( 'activitypub_block_media', $media, $block )
 ```
