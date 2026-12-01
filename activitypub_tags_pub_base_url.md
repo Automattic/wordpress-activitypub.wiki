@@ -23,7 +23,7 @@ add_filter( 'activitypub_tags_pub_base_url', 'my_activitypub_tags_pub_base_url_c
 
 ## Files
 
-- [integration/class-enable-mastodon-apps.php:914](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-enable-mastodon-apps.php#L914)
+- [integration/class-enable-mastodon-apps.php:958](https://github.com/Automattic/wordpress-activitypub/blob/trunk/integration/class-enable-mastodon-apps.php#L958)
 ```php
 \apply_filters( 'activitypub_tags_pub_base_url', 'https://tags.pub' )
 ```
