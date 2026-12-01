@@ -23,7 +23,7 @@ add_filter( 'activitypub_quote_intent_url', 'my_activitypub_quote_intent_url_cal
 
 ## Files
 
-- [includes/functions-post.php:617](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L617)
+- [includes/functions-post.php:638](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L638)
 ```php
 \apply_filters( 'activitypub_quote_intent_url', $url )
 ```

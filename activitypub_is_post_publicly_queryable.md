@@ -25,7 +25,7 @@ add_filter( 'activitypub_is_post_publicly_queryable', 'my_activitypub_is_post_pu
 
 ## Files
 
-- [includes/functions-post.php:165](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L165)
+- [includes/functions-post.php:166](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions-post.php#L166)
 ```php
 \apply_filters( 'activitypub_is_post_publicly_queryable', $queryable, $post )
 ```
