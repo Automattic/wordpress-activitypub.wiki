@@ -23,7 +23,7 @@ add_filter( 'activitypub_is_importing', 'my_activitypub_is_importing_callback' )
 
 ## Files
 
-- [includes/functions.php:411](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L411)
+- [includes/functions.php:416](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L416)
 ```php
 \apply_filters( 'activitypub_is_importing', $importing )
 ```

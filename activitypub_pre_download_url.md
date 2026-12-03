@@ -35,7 +35,7 @@ add_filter( 'activitypub_pre_download_url', 'my_activitypub_pre_download_url_cal
 
 ## Files
 
-- [includes/cache/class-file.php:675](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L675)
+- [includes/cache/class-file.php:676](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L676)
 ```php
 \apply_filters( 'activitypub_pre_download_url', null, $url, $type )
 ```
