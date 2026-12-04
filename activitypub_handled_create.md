@@ -27,7 +27,7 @@ add_action( 'activitypub_handled_create', 'my_activitypub_handled_create_callbac
 
 ## Files
 
-- [includes/handler/class-create.php:69](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L69)
+- [includes/handler/class-create.php:74](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/handler/class-create.php#L74)
 ```php
 \do_action( 'activitypub_handled_create', $activity, (array) $user_ids, $success, $result )
 ```
