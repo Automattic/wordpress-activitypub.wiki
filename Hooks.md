@@ -391,10 +391,6 @@
 
 - [`activitypub_surge_cache_config_file`](activitypub_surge_cache_config_file) Filter the config file path.
 
-## class-throttle.php
-
-- [`activitypub_rate_limit`](activitypub_rate_limit) Filters how many uses a caller has per window.
-
 ## class-tombstone.php
 
 - [`activitypub_pre_http_is_tombstone`](activitypub_pre_http_is_tombstone) Fires before checking if the URL is a tombstone.
@@ -524,6 +520,10 @@
 ## trait-collection.php
 
 - [`activitypub_rest_collection_query_args`](activitypub_rest_collection_query_args) Filters the query arguments carried into a collection's id and page links.
+
+## trait-event-stream.php
+
+- [`activitypub_rate_limit`](activitypub_rate_limit) Filters how many uses a caller has per window.
 
 ## trait-language-map.php
 
