@@ -1,11 +1,17 @@
 
 Filters the list of post types to hide comments for.
 
+Comments on these post types are also closed, except for replies the inbox receives
+and replies local users send, which are approved without moderation.
+
 ## Auto-generated Example
 
 ```php
 /**
  * Filters the list of post types to hide comments for.
+ * 
+ * Comments on these post types are also closed, except for replies the inbox receives
+ * and replies local users send, which are approved without moderation.
  *
  * @param Activitypub\string[] $post_types 
  * @return Activitypub\string[] The filtered value.
@@ -23,7 +29,7 @@ add_filter( 'activitypub_hide_comments_for', 'my_activitypub_hide_comments_for_c
 
 ## Files
 
-- [includes/class-comment.php:1262](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L1262)
+- [includes/class-comment.php:1292](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-comment.php#L1292)
 ```php
 \apply_filters( 'activitypub_hide_comments_for', $post_types )
 ```
