@@ -25,7 +25,7 @@ add_filter( 'activitypub_comment_image_limit', 'my_activitypub_comment_image_lim
 
 ## Files
 
-- [includes/collection/class-interactions.php:574](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-interactions.php#L574)
+- [includes/collection/class-interactions.php:575](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-interactions.php#L575)
 ```php
 \apply_filters( 'activitypub_comment_image_limit', 3, $activity_object )
 ```
