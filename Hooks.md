@@ -127,6 +127,7 @@
 ## class-dispatcher.php
 
 - [`activitypub_additional_inboxes`](activitypub_additional_inboxes) Filters the list of inboxes to send the Activity to.
+- [`activitypub_delivery_inboxes`](activitypub_delivery_inboxes) Filters the inboxes an Activity is about to be sent to.
 - [`activitypub_dispatcher_batch_size`](activitypub_dispatcher_batch_size) Filters the batch size for processing outbox items.
 - [`activitypub_dispatcher_retry_delay`](activitypub_dispatcher_retry_delay) Filters the retry delay unit (in seconds).
 - [`activitypub_dispatcher_retry_error_codes`](activitypub_dispatcher_retry_error_codes) Filters the error codes that qualify for a retry.
