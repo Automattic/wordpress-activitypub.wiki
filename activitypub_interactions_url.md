@@ -35,7 +35,7 @@ add_filter( 'activitypub_interactions_url', 'my_activitypub_interactions_url_cal
 
 ## Files
 
-- [includes/rest/class-interaction-controller.php:241](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L241)
+- [includes/rest/class-interaction-controller.php:302](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/class-interaction-controller.php#L302)
 ```php
 \apply_filters( 'activitypub_interactions_url', $redirect_url, $uri, $object, $intent )
 ```
