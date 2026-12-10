@@ -21,7 +21,7 @@ add_action( 'activitypub_stats_report_email', 'my_activitypub_stats_report_email
 
 ## Files
 
-- [templates/emails/stats-report.php:226](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/stats-report.php#L226)
+- [templates/emails/stats-report.php:154](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/stats-report.php#L154)
 ```php
 do_action( 'activitypub_stats_report_email', $args )
 ```
