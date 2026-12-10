@@ -21,7 +21,7 @@ add_action( 'activitypub_new_mention_email', 'my_activitypub_new_mention_email_c
 
 ## Files
 
-- [templates/emails/new-mention.php:66](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-mention.php#L66)
+- [templates/emails/new-mention.php:67](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-mention.php#L67)
 ```php
 do_action( 'activitypub_new_mention_email', $args )
 ```

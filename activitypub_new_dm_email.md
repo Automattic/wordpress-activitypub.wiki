@@ -21,7 +21,7 @@ add_action( 'activitypub_new_dm_email', 'my_activitypub_new_dm_email_callback' )
 
 ## Files
 
-- [templates/emails/new-dm.php:46](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-dm.php#L46)
+- [templates/emails/new-dm.php:47](https://github.com/Automattic/wordpress-activitypub/blob/trunk/templates/emails/new-dm.php#L47)
 ```php
 do_action( 'activitypub_new_dm_email', $args )
 ```
