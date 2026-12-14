@@ -23,7 +23,7 @@ add_action( 'activitypub_get_image_pre', 'my_activitypub_get_image_pre_callback'
 
 ## Files
 
-- [includes/transformer/class-base.php:679](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L679)
+- [includes/transformer/class-base.php:640](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L640)
 ```php
 \do_action( 'activitypub_get_image_pre', $id, $image_size )
 ```
