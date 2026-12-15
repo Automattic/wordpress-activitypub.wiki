@@ -29,7 +29,7 @@ add_filter( 'activitypub_cache_allowed_mime_types', 'my_activitypub_cache_allowe
 
 ## Files
 
-- [includes/cache/class-file.php:641](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L641)
+- [includes/cache/class-file.php:695](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L695)
 ```php
 \apply_filters( 'activitypub_cache_allowed_mime_types', static::DEFAULT_ALLOWED_MIME_TYPES, $type )
 ```
