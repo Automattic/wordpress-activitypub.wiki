@@ -39,7 +39,7 @@ add_filter( 'activitypub_cache_is_safe_url', 'my_activitypub_cache_is_safe_url_c
 
 ## Files
 
-- [includes/cache/class-file.php:668](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L668)
+- [includes/cache/class-file.php:672](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/cache/class-file.php#L672)
 ```php
 \apply_filters( 'activitypub_cache_is_safe_url', null, $url )
 ```
