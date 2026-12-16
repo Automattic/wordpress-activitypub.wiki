@@ -39,7 +39,7 @@ add_filter( 'activitypub_rate_limit', 'my_activitypub_rate_limit_callback', 10, 
 
 ## Files
 
-- [includes/rest/trait-event-stream.php:109](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/trait-event-stream.php#L109)
+- [includes/rest/trait-event-stream.php:104](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/rest/trait-event-stream.php#L104)
 ```php
 \apply_filters( 'activitypub_rate_limit', 10, 'stream' )
 ```
