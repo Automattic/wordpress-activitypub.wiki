@@ -30,7 +30,7 @@ add_action( 'activitypub_remove_user_block', 'my_activitypub_remove_user_block_c
 \do_action( 'activitypub_remove_user_block', unescape_guid( $actor_post->guid ), Moderation::TYPE_ACTOR, $user_id )
 ```
 
-- [includes/class-moderation.php:291](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L291)
+- [includes/class-moderation.php:325](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L325)
 ```php
 \do_action( 'activitypub_remove_user_block', $value, $type, $user_id )
 ```
