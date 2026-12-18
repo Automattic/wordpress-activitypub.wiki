@@ -31,7 +31,7 @@ add_filter( 'activitypub_image_exif', 'my_activitypub_image_exif_callback', 10, 
 
 ## Files
 
-- [includes/transformer/class-base.php:782](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L782)
+- [includes/transformer/class-base.php:789](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-base.php#L789)
 ```php
 \apply_filters( 'activitypub_image_exif', $exif_data, $image_meta, $attachment_id )
 ```

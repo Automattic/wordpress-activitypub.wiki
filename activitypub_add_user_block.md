@@ -1,11 +1,11 @@
 
-Fired when an actor is blocked.
+Fired when a domain or keyword is blocked.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Fired when an actor is blocked.
+ * Fired when a domain or keyword is blocked.
  *
  * @param string $value 
  * @param string $type 
@@ -25,14 +25,14 @@ add_action( 'activitypub_add_user_block', 'my_activitypub_add_user_block_callbac
 
 ## Files
 
-- [includes/class-moderation.php:254](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L254)
-```php
-\do_action( 'activitypub_add_user_block', $value, $type, $user_id )
-```
-
 - [includes/collection/class-blocked-actors.php:42](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/collection/class-blocked-actors.php#L42)
 ```php
 \do_action( 'activitypub_add_user_block', unescape_guid( $actor_post->guid ), Moderation::TYPE_ACTOR, $user_id )
+```
+
+- [includes/class-moderation.php:254](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-moderation.php#L254)
+```php
+\do_action( 'activitypub_add_user_block', $value, $type, $user_id )
 ```
 
 
