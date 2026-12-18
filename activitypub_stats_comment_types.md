@@ -29,7 +29,7 @@ add_filter( 'activitypub_stats_comment_types', 'my_activitypub_stats_comment_typ
 
 ## Files
 
-- [includes/class-statistics.php:808](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-statistics.php#L808)
+- [includes/class-statistics.php:813](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/class-statistics.php#L813)
 ```php
 \apply_filters( 'activitypub_stats_comment_types', $result )
 ```

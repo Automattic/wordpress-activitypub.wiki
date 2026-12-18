@@ -1,17 +1,17 @@
 
-Filter the content of the comment.
+Filters the post content after it was transformed for ActivityPub.
 
 ## Auto-generated Example
 
 ```php
 /**
- * Filter the content of the comment.
+ * Filters the post content after it was transformed for ActivityPub.
  *
- * @param string     $content 
- * @param WP_Comment $comment 
- * @return string The filtered value.
+ * @param string  $content 
+ * @param WP_Post $post 
+ * @return string The filtered content of the comment.
  */
-function my_activitypub_the_content_callback( string $content, WP_Comment $comment ) {
+function my_activitypub_the_content_callback( string $content, WP_Post $post ) {
     // Your code here.
     return $content;
 }
@@ -20,19 +20,23 @@ add_filter( 'activitypub_the_content', 'my_activitypub_the_content_callback', 10
 
 ## Parameters
 
-- *`string`* `$content` The content of the comment.
-- *`WP_Comment`* `$comment` The comment object.
+- *`string`* `$content` The transformed post content.
+- *`WP_Post`* `$post` The post object being transformed.
+
+## Returns
+
+`string` The filtered content of the comment.
 
 ## Files
-
-- [includes/transformer/class-post.php:681](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L681)
-```php
-\apply_filters( 'activitypub_the_content', $content, $post )
-```
 
 - [includes/transformer/class-comment.php:160](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-comment.php#L160)
 ```php
 \apply_filters( 'activitypub_the_content', $content, $comment )
+```
+
+- [includes/transformer/class-post.php:681](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/transformer/class-post.php#L681)
+```php
+\apply_filters( 'activitypub_the_content', $content, $post )
 ```
 
 
