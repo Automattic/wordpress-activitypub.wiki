@@ -27,7 +27,7 @@ add_filter( 'activitypub_supported_taxonomies', 'my_activitypub_supported_taxono
 
 ## Files
 
-- [includes/functions.php:390](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L390)
+- [includes/functions.php:391](https://github.com/Automattic/wordpress-activitypub/blob/trunk/includes/functions.php#L391)
 ```php
 \apply_filters( 'activitypub_supported_taxonomies', array( 'category', 'post_tag' ) )
 ```
